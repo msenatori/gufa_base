@@ -1,7 +1,7 @@
 {
   "id": "programacion/02",
   "titulo": "Partir el problema",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "estado": "borrador",
   "objetivos": [
     "Predecir cuántos repartos hay para un importe chico y contrastarlos en papel.",
@@ -16,7 +16,7 @@
     {
       "ref": "banco",
       "grupo": "base",
-      "para_que": "En inglés. Después de la final, compará los datos de los problemas 6, 8, 12, 15 y 17 con tus hojas."
+      "para_que": "En inglés. Después de la final, compará tus datos con los problemas 6, 8, 12, 15, 17 y 20."
     },
     {
       "ref": "pasos",
@@ -38,7 +38,7 @@
     {
       "id": "previa",
       "tipo": "pregunta_previa",
-      "titulo": "En papel, sin ayuda · 5 min",
+      "titulo": "En papel · 5 min",
       "texto": "Si dos caminos te dan el mismo total, ¿cómo decidirías si encontraste una solución o dos? Anotá tu criterio y una prueba que podría hacerte cambiar de idea.",
       "sin_ia": true
     },
@@ -97,7 +97,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "Del dibujo al reparto · 180 min",
+      "titulo": "Del dibujo a la solución · 180 min",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"
@@ -112,7 +112,7 @@
     {
       "id": "final",
       "tipo": "autoevaluacion",
-      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "titulo": "Casos nuevos · 25 min",
       "archivo": "autoevaluacion.json",
       "sin_ia": true
     },
