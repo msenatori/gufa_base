@@ -1,0 +1,24 @@
+{
+  "original": "9d65fa4e77bb",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Our own fictional case. 5 min. A game has 4-point and 6-point tokens with no limit. You are asked for every way of adding up to exactly 30, regardless of order. The report says: “I added a 4-point token to each distribution for 26. My complete list is six 4s and one 6, or three 4s and three 6s.” Before choosing, put on paper your verdict, the list you would defend and the proof that no other way is missing. How many ways do you defend?",
+      "opciones": [
+        "2 ways",
+        "3 ways",
+        "6 ways"
+      ],
+      "explicacion": "There are 3 ways. I would not sign the report: using five 6-point tokens is missing. In the order (4-point tokens, 6-point tokens), the list is (6, 1), (3, 3) and (0, 5). The check from “Breaking a problem down” consists of splitting by the number of tokens of one value. With zero to five 6-point tokens, 30, 24, 18, 12, 6 and 0 points are left. Only 24, 12 and 0 allow 4s. The six rows are not six solutions. Adding a 4-point token never produces the distribution with five 6-point tokens."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. 8 min. Every midnight a harvest of magic beans doubles, and in the morning five are eaten. There are enough. Someone claims that every noon, including the first, the number ends in 5: “If today it ends in 5, tomorrow it will too.” Evaluate the argument. Show what can be defended and what piece of data you would ask for.",
+      "respuesta_modelo": "The step is correct: the double of a number ending in 5 ends in 0, and taking away five makes it end in 5. What is missing is knowing that on the first noon the number ended in 5. If there were 7 on the first noon, there are 9 on the next.",
+      "explicacion": "The step is valid, but it does not prove the promise. Doubling a number that ends in 5 gives one that ends in 0, and taking away five makes it end in 5 again. I would ask for the number on the first noon: if it was 7, there are 9 on the next. If it ended in 5, the same reason works every day."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. 12 min. A paper square can be divided into smaller squares, which may have different sizes, with no gaps or overlaps. The cuts are parallel to the sides and can stop before the edge. To get 6, use a 3-by-3 grid and leave a 2-by-2 corner whole; for 7, divide one of four equal quarters into four equal squares; for 8, use a 4-by-4 grid, leaving a 3-by-3 corner whole. Check the three drawings and decide whether any whole number from 6 on can be obtained. Defend your decision for a number you did not draw and for all the others.",
+      "respuesta_modelo": "The counts are 9 − 4 + 1 = 6, 3 + 4 = 7 and 16 − 9 + 1 = 8. I replace one square with four quarter squares: I gain three. For example, from 7 I go to 10 and to 13. From 6, 7 and 8 I get 9, 10 and 11, and each group of three gives the next one without gaps.",
+      "explicacion": "Yes, for any whole number from 6 on. The drawings give 9 − 4 + 1 = 6, 3 + 4 = 7 and 16 − 9 + 1 = 8. Dividing a square into four adds 3 because one is replaced. For example, 7 becomes 10 and then 13. When divided by 3, the starting numbers 6, 7 and 8 leave the three possible remainders: 0, 1 and 2. Each jump keeps the remainder, and there is always a square left to divide. That gives at least one way for each number from 6 on, not necessarily all of them.\n\nSources for this block · Adapted from: [Abelson and G. J. Sussman with J. Sussman, Counting change; version by Henz and Wrigstad with J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1); [Levin ©2013–2019, §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html), Exercises 1 and 29. Our own token game and new examples. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    }
+  }
+}

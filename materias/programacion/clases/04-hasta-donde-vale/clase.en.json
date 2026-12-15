@@ -1,0 +1,71 @@
+{
+  "original": "9b8af6736aa4",
+  "titulo": "How far the answer holds",
+  "objetivos": [
+    "Tell what several successes suggest apart from what can be justified for every case.",
+    "Justify a payment for each amount from the first payments and a way to continue without gaps.",
+    "Check whether a list includes every distribution and explain what changes when another condition is required."
+  ],
+  "bibliografia": {
+    "pasos": {
+      "para_que": "In English, after the final check. Review the last of the four steps at the start."
+    },
+    "patrones": {
+      "para_que": "In English, after the final check. Compare your rules with the ones that follow the circle problem."
+    },
+    "banco": {
+      "para_que": "In English, after the final check. Compare the grid in Problem 12, which sets the multiples of 3 apart, with its adaptation to turn numbers, and the stamps in Problem 15 with the ones in the review."
+    },
+    "cambio": {
+      "para_que": "In English, after the final check. Compare your list with the way “Counting change” splits the cases. The text only."
+    },
+    "induccion-sellos": {
+      "para_que": "In English, after the final check. Compare the postage at the end of the theory section and Exercises 1 and 29 with your proofs."
+    },
+    "induccion-es": {
+      "para_que": "After the class, use the ladder in the introduction to explain why two different things have to be justified."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Your first decision (5 min)",
+      "texto": "Fictional case. You checked every calculation on a list someone gave you. The other person insists they wrote down every way of filling the order. Would you sign the report? Explain what test would make you change your decision."
+    },
+    "repaso": {
+      "titulo": "Envelopes and turn numbers (5 min)"
+    },
+    "apertura": {
+      "titulo": "The fourth number (5 min)"
+    },
+    "lectura": {
+      "titulo": "A promise for every amount (6 min)"
+    },
+    "chequeo-1": {
+      "titulo": "The reach of the proof (4 min)"
+    },
+    "lectura-2": {
+      "titulo": "The first envelopes (6 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Another jump (4 min)"
+    },
+    "lectura-3": {
+      "titulo": "The order for 49 (6 min)"
+    },
+    "chequeo-3": {
+      "titulo": "The list from the counter (4 min)"
+    },
+    "practica": {
+      "titulo": "From the post office to the staircase (180 min)"
+    },
+    "error": {
+      "titulo": "Notes from the post office (20 min)"
+    },
+    "final": {
+      "titulo": "Three new cases (25 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision and its proof (30 min)"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "original": "a9a9e0c0f6bc",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. Go back to the report for 49. What decision did you make? Hand over the list you would defend and a proof that the order is closed.",
+      "respuesta_modelo": "I do not sign the original list. In the order (3s, 7s) they are (14, 1), (7, 4) and (0, 7). With zero to seven 7s, 49, 42, 35, 28, 21, 14, 7 and 0 are left. Only 42, 21 and 0 allow 3s.",
+      "explicacion": "I would not sign the report. The payments for 49 are (14, 1), (7, 4) and (0, 7), in the order (3s, 7s). Every payment with a 3 goes back to 46 when you remove it, and the list for 46 was complete. The only payment without 3s uses seven 7s: ending with a remainder of zero also counts."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. An envelope carries nine stamps of 3 or 7 cents. If you replace two 3s with two 7s, how many more cents is the envelope worth?",
+      "opciones": [
+        "6 cents",
+        "8 cents",
+        "4 cents"
+      ],
+      "explicacion": "14 go in and 6 come out: it goes up by 8. Four is the change for a single piece; six is what was removed. The number of pieces stays the same."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. A 23-cent receipt says it was paid exactly with whole 3-cent and 7-cent stamps, with no limit. Which value had to appear: the 3, the 7 or both? Prove it.",
+      "respuesta_modelo": "Both. With only 3s you go from 21 to 24, and with only 7s from 21 to 28. Three 3s and two 7s do give 23.",
+      "explicacion": "Both values had to appear. With zero, one, two or three 7s, 23, 16, 9 or 2 cents are left. Only 9 can be completed with 3s; four 7s already go over. The only payment is (3, 2): three 3s and two 7s give 9 + 14 = 23. Showing a mixed payment without ruling out the others would not prove that it was required.\n\nSources for this block · Adapted from: [Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/); [Abelson and G. J. Sussman with J. Sussman, Counting change; version by Henz and Wrigstad with J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). Our own report and conditions. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    }
+  }
+}

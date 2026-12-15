@@ -1,5 +1,5 @@
 {
-  "original": "c5e9e7fe8f4d",
+  "original": "357bca034591",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -76,6 +76,18 @@
     "multigrafo": {
       "titulo": "Multigraph (in Spanish)",
       "por_que": "The introduction tells multiple edges apart from loops and explains why not every definition allows loops."
+    },
+    "patrones": {
+      "titulo": "Mathematics for Elementary Teachers · Beware of Patterns!",
+      "por_que": "The example that starts with 2, 4, 8 lets you contrast several continuations."
+    },
+    "induccion-sellos": {
+      "titulo": "Discrete Mathematics: An Open Introduction, 3rd edition · 2.5 Induction",
+      "por_que": "At the end of the part on strong induction, the postage problem comes back with groups of consecutive amounts."
+    },
+    "induccion-es": {
+      "titulo": "Mathematical induction (in Spanish)",
+      "por_que": "The comparison with a ladder tells reaching the first rung apart from being able to keep climbing."
     }
   }
 }
