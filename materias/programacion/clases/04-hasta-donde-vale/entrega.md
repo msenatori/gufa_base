@@ -8,12 +8,12 @@ Copiá tu respuesta previa y las dos reglas de la tira. Completá: «Al principi
 
 Rúbrica propia. Marcá cada punto como **comprobado**, **incompleto** o **contradicho**. Citá la línea que permite decidir y repará una razón incompleta o probá una objeción nueva.
 
-- **Comienzo y avance.** ¿Mostré los primeros pagos y por qué el paso llega a cada importe prometido?
-- **Lista completa.** ¿Puedo reconstruir cada reparto y mostrar dónde se perdería uno al descartar antes?
+- **Comienzo y avance.** ¿Qué parte del informe de la escalera sostuve y cuál corregí? ¿Qué evidencia respalda cada decisión?
+- **Lista completa.** ¿Qué control del juego de fichas respalda mi lista de 30? ¿En qué se parece a mi control del correo y en qué cambia?
 - **Condiciones.** ¿Distinguí lo que lleva un sobre real de lo que se podría preparar con ese importe?
 - **Caso nuevo.** ¿Qué prueba de la final seguiría sirviendo al cambiar un dato? Indicá cuál cambiarías y mostrale el límite a quien revisa.
 
-Dejá anotada una decisión para volver a probar días después en la clase 5, con un recorrido en papel.
+Cerrá con la decisión que ahora defendés, la prueba más breve que la sostiene y algo que esa prueba no permite afirmar.
 
 ## Informe de verificación (10 min)
 

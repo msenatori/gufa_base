@@ -1,6 +1,6 @@
 # Cómo revisar las cinco hojas
 
-En estos casos ficticios, cada par indica primero los treses y después los sietes. En cada fila se prueban cero, uno, dos y más sietes hasta que el siguiente superaría el pedido. El resto tiene que poder completarse con treses. **Cero también sirve.**
+Casos ficticios. En los primeros cuatro tramos, cada par indica primero los treses y después los sietes. En cada fila se prueban cero, uno, dos y más sietes hasta que el siguiente superaría el pedido. El resto tiene que poder completarse con treses. **Cero también sirve.**
 
 ## 1. Otra lista del mostrador
 
@@ -56,12 +56,22 @@ Cada cantidad de sietes de cero a siete obliga a completar de una sola manera. E
 
 Sumar un tres a (1, 6) conserva las piezas originales y da 48, pero ahora son ocho. La tabla descarta 48 con siete. Cambiar el único tres por un siete conserva la cantidad y da 49. El cambio requiere que quede un tres; en (0, 7) ya no puedo repetirlo.
 
-## 5. Defensa del informe
+## 5. La escalera
 
-Ejemplo: 37 sí y 38 no. Desde 21, cada reemplazo de un tres por un siete aumenta cuatro. Cuatro cambios dan 37; cinco dan 41. Entre ambos no hay otra cantidad entera de cambios. El límite son siete cambios.
+Caso ficticio propio. **La cuenta para 20 es correcta. La promesa para todos los destinos desde 2 es falsa.**
 
-Objeción posible: hay un pago para cada importe desde 22, pero no si se exigen siete piezas. Ya falla 22, entre 21 y 25. Cambió la verdad de la promesa. Otra objeción: para los mixtos de 45 descartar antes deja incompleta la lista, aunque los dos pagos existan. Cambia el método que sirve, no la posibilidad de pagar.
+| Saltos de 5 | Escalones que faltan para 20 | Saltos de 2 |
+|---|---|---|
+| 0 | 20 | 10 |
+| 1 | 15 | No se completa |
+| 2 | 10 | 5 |
+| 3 | 5 | No se completa |
+| 4 | 0 | 0 |
 
-Si tu predicción fue distinta, marcá el primer salto o descarte que la contradice. Una lista en otro orden es válida si recuperás exactamente los mismos repartos.
+Cinco saltos de 5 ya pasan de 20. En cada fila el resto fija la cantidad de saltos de 2, si la hay. Conté tres maneras, sin distinguir órdenes. Si importara el orden, por ejemplo, empezar con un salto de 5 o con uno de 2 en la fila mixta daría recorridos distintos.
 
-Traducción y adaptación de [Michelle Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y de [H. Abelson y G. J. Sussman con J. Sussman, adaptación de M. Henz y T. Wrigstad con J. Sussman, Counting change](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) y de [Oscar Levin ©2013–2019, Induction §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Pedidos y restricciones nuevos. Tablas, pruebas y objeciones propias.
+El 2 se alcanza, pero el 3 no: un salto de 2 deja un escalón pendiente y tanto otro de 2 como uno de 5 se pasan. Eso basta para rechazar la promesa, no para descartar todos los destinos mayores.
+
+**Desde 4 sí se llega a todos.** Al 4 se llega con dos saltos de 2; al 5, con uno de 5. Sumando un salto de 2 a cada subida se obtienen 6 y 7, después 8 y 9, y así cada pareja siguiente sin huecos. Esto asegura una subida para cada destino desde 4, no cuántas hay para cada uno.
+
+Traducción y adaptación de [Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), [Abelson y G. J. Sussman con J. Sussman, Counting change; versión de Henz y Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) y [Levin ©2013–2019, §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tablas y pruebas propias. La escalera es un caso propio.

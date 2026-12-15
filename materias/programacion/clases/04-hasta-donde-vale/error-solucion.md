@@ -1,6 +1,6 @@
 # El control de las notas
 
-Fallan **B, C y G**. Casos ficticios. Cada par indica cantidades de treses y sietes en ese orden. Para controlar la lista, sacá sietes de a uno del importe y quedate con los restos divisibles por tres, incluido cero. Frená antes de pasar a un resto negativo.
+Fallan **B, C y E**. Casos ficticios. Cada par indica cantidades de treses y sietes en ese orden. Para controlar la lista, sacá sietes de a uno del importe y quedate con los restos divisibles por tres, incluido cero. Frená antes de pasar a un resto negativo.
 
 | Total | Repartos |
 |---|---|
@@ -9,17 +9,14 @@ Fallan **B, C y G**. Casos ficticios. Cada par indica cantidades de treses y sie
 | 54 | (18, 0), (11, 3), (4, 6) |
 | 55 | (16, 1), (9, 4), (2, 7) |
 | 56 | (14, 2), (7, 5), (0, 8) |
+| 58 | (17, 1), (10, 4), (3, 7) |
 | 59 | (15, 2), (8, 5), (1, 8) |
 | 60 | (20, 0), (13, 3), (6, 6) |
 
-**A y H** cuentan los tres repartos de cada importe. No se pide que sean mixtos. En 56 el resto cero con ocho sietes es un cierre válido.
+**B y E** confunden tres pagos con tres pagos mixtos. Para 51 hay que quitar (17, 0); para 56, (0, 8). En cada caso quedan **dos** mixtos. En **A y H**, en cambio, los tres pagos de 55 y los tres de 58 tienen los dos valores. Un resto cero cierra un pago, pero no garantiza que sea mixto.
 
-**B** cuenta también (17, 0). Quedan dos mixtos para 51, no tres. **E** sí deja fuera el único pago de un solo valor, (0, 8). Tener tres filas no garantiza tres mixtos.
+**C** deja afuera (1, 8). Al quitarle el tres quedan ocho sietes, que no pasan el requisito inicial. Si también admito (0, 8) al partir de 56, recupero las tres posibilidades de 59. En **F**, (18, 0) y (11, 3) dan 54. Uno no es mixto y el otro sí. La nota es correcta: guardar solo el total borra esa diferencia.
 
-**C** pierde (1, 8). Al quitarle el tres, los ocho sietes solos no pasan el control previo. Hay que admitir también ese inicio. En **F** los tres pagos de 55 tienen un siete para retirar. Recupero (16, 0), (9, 3) y (2, 6). A diferencia de C, no se exige que esos pagos sean mixtos.
+**D y G** piden dos ejemplos cada una. Para 52, (1, 7) lleva ocho piezas y (8, 4) lleva doce. Para 60, (6, 6) lleva doce y (13, 3) lleva dieciséis. Todos usan ambos valores. No hace falta que sean los únicos pagos posibles para sostener esas notas.
 
-**G** acierta con (6, 6). Los otros pagos tienen 20 y 16 piezas, no 14. Otra prueba: catorce treses dan 42 y cada reemplazo por un siete suma 4. De 58 se pasa a 62. Corregiría catorce por dieciséis. **D** se sostiene con (1, 7) y (8, 4); no dice que sean las únicas cantidades posibles.
-
-Si tu control coincidió en el total pero no en el veredicto, volvé al requisito de esa nota. En la clase 5, probá si una misma llegada alcanza para certificar una parada intermedia.
-
-Traducción y adaptación de [Michelle Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y de [H. Abelson y G. J. Sussman con J. Sussman, adaptación de M. Henz y T. Wrigstad con J. Sussman, Counting change](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Recuentos y argumentos propios para los nuevos pedidos.
+Traducción y adaptación de [Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y [Abelson y G. J. Sussman con J. Sussman, Counting change; versión de Henz y Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Recuentos y argumentos propios.

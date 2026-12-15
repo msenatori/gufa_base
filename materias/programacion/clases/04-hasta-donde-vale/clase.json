@@ -1,7 +1,7 @@
 {
   "id": "programacion/04",
   "titulo": "Hasta dónde vale la respuesta",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "estado": "borrador",
   "objetivos": [
     "Distinguir lo que sugieren varios aciertos de lo que se puede justificar para todos los casos.",
@@ -26,7 +26,7 @@
     {
       "ref": "banco",
       "grupo": "base",
-      "para_que": "En inglés, después de la final. Contrastá los problemas 12 y 15 con los pedidos del repaso."
+      "para_que": "En inglés, después de la final. Compará la retícula del problema 12, que separa los múltiplos de 3, con su adaptación a turnos y los sellos del 15 con los del repaso."
     },
     {
       "ref": "cambio",
@@ -36,7 +36,7 @@
     {
       "ref": "induccion-sellos",
       "grupo": "base",
-      "para_que": "En inglés, después de la final. Volvé al franqueo al final de la sección teórica, a la conjetura 2.5.4 y a los ejercicios 1 y 29."
+      "para_que": "En inglés, después de la final. Compará el franqueo del final de la sección teórica y los ejercicios 1 y 29 con tus pruebas."
     },
     {
       "ref": "induccion-es",
@@ -57,7 +57,7 @@
       "tipo": "autoevaluacion",
       "archivo": "repaso.json",
       "sin_ia": true,
-      "titulo": "Dos pedidos del correo (5 min)"
+      "titulo": "Sobres y turnos (5 min)"
     },
     {
       "id": "apertura",
@@ -107,7 +107,7 @@
     {
       "id": "practica",
       "tipo": "practica",
-      "titulo": "Tres condiciones de venta (180 min)",
+      "titulo": "Del correo a la escalera (180 min)",
       "archivo": "practica.md",
       "entrega": true,
       "solucion": "solucion-practica.md"

@@ -5,11 +5,11 @@
       "enunciado": "Caso ficticio. Recuperá el informe de 49. ¿Qué decisión tomaste? Entregá la lista que defenderías y una prueba de que el pedido queda cerrado.",
       "tipo": "abierta",
       "respuesta_modelo": "No firmo la lista original. En orden (treses, sietes) son (14, 1), (7, 4) y (0, 7). Con cero a siete sietes quedan 49, 42, 35, 28, 21, 14, 7 y 0. Solo 42, 21 y 0 admiten treses.",
-      "explicacion": "Los dos pagos anotados sirven. Todo pago que tenga un tres vuelve a 46 al quitarlo, pero siete sietes no tienen un tres que quitar. El resto cero también cierra un pago. Ocho sietes se pasan. En la clase 5, buscá una ruta que no salga de prolongar las anotadas.\n\nTraducción y adaptación de [Michelle Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y de [H. Abelson y G. J. Sussman con J. Sussman, adaptación de M. Henz y T. Wrigstad con J. Sussman, Counting change](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Lista y revisión propias."
+      "explicacion": "No firmaría el informe. Los pagos de 49 son (14, 1), (7, 4) y (0, 7), en orden (treses, sietes). Todo pago con un tres vuelve a 46 al quitarlo y la lista de 46 era completa. El único pago sin treses usa siete sietes: también vale terminar con resto cero."
     },
     {
       "id": "c3-2",
-      "enunciado": "Caso ficticio. Un sobre admite exactamente ocho sellos de 3 o de 7. Al reemplazar dos de 3 por dos de 7, ¿cuántos centavos más vale el sobre?",
+      "enunciado": "Caso ficticio. Un sobre lleva nueve sellos de 3 o de 7. Al reemplazar dos de 3 por dos de 7, ¿cuántos centavos más vale el sobre?",
       "tipo": "opcion",
       "opciones": [
         "6 centavos",
@@ -17,14 +17,14 @@
         "4 centavos"
       ],
       "correcta": 1,
-      "explicacion": "Entran 14 y salen 6: aumenta 8. Cuatro es el cambio por una sola pieza; seis es lo retirado. La cantidad de piezas se mantiene. En la clase 5, contrastá cambiar una orden con agregar otra.\n\nTraducción y adaptación de [Michelle Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cambio de dos piezas."
+      "explicacion": "Entran 14 y salen 6: aumenta 8. Cuatro es el cambio por una sola pieza; seis es lo retirado. La cantidad de piezas se mantiene."
     },
     {
       "id": "c3-3",
       "enunciado": "Caso ficticio. Un comprobante de 23 centavos dice que se pagó justo con sellos enteros de 3 y de 7, sin límite. ¿Qué valor tuvo que aparecer: el 3, el 7 o ambos? Probalo.",
       "tipo": "abierta",
       "respuesta_modelo": "Ambos. Con solo treses se pasa de 21 a 24 y con solo sietes de 21 a 28. Tres treses y dos sietes sí dan 23.",
-      "explicacion": "Mostrar un pago mixto no lo vuelve obligatorio. Hay que descartar cada alternativa de un solo valor y comprobar que el pedido sea posible. En la clase 5, decidí si una visita fue obligatoria.\n\nTraducción y adaptación de [Michelle Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Se cambió el total y se pide justificar una obligación."
+      "explicacion": "Tuvieron que aparecer ambos valores. Con cero, uno, dos o tres sietes quedan 23, 16, 9 o 2 centavos. Solo 9 se completa con treses; cuatro sietes ya se pasan. El único pago es (3, 2): tres treses y dos sietes dan 9 + 14 = 23. Mostrar un pago mixto sin descartar los demás no probaría que era obligatorio.\n\nFuentes del bloque · Traducción y adaptación: [Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/); [Abelson y G. J. Sussman con J. Sussman, Counting change; versión de Henz y Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). Informe y condiciones propios. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
     }
   ]
 }

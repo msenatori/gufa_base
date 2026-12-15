@@ -1,6 +1,6 @@
-**Ayuda permitida: sin ayuda.** Papel, lápiz y la clase. Casos ficticios. El correo dispone de sellos enteros de 3 y de 7 centavos sin límite. Se paga justo. Cada reparto se identifica por las cantidades de cada valor, no por el orden. Un pago mixto lleva al menos uno de cada valor.
+**Ayuda permitida: sin ayuda.** Papel, lápiz y la clase. Casos ficticios. En los tramos 1 a 4, el correo dispone de sellos enteros de 3 y de 7 centavos sin límite. Se paga justo. Cada reparto se identifica por las cantidades de cada valor, no por el orden. Un pago mixto lleva al menos uno de cada valor.
 
-Usá una hoja por tramo. **Antes de cada control** escribí qué esperás ver y qué te haría cambiar de opinión. Después anotá la evidencia, la primera diferencia y qué no prueba el resultado. Si te trabás, guardá el intento y volvé a las columnas de la primera lectura.
+Usá una hoja por tramo. **Antes de cada control** escribí qué esperás ver y qué te haría cambiar de opinión. Después anotá la evidencia, la primera diferencia y qué no prueba el resultado. Antes de guardar las cinco hojas en el sitio, anotá qué esperás que coincida con la solución. Después de guardar, abrí la solución y marcá las diferencias en papel. Si se plegó el bloque, volvé a abrirlo. Reservá los últimos cinco minutos del tramo 5 para esa comparación.
 
 ## 1. Otra lista del mostrador (35 min)
 
@@ -40,12 +40,16 @@ Ahora se admiten también pagos de un solo valor, pero cada sobre debe llevar ex
 - **El pedido de 45 (10 min).** Usá el catálogo y la lista de 45 del tramo 1. Contrastá «se puede preparar con siete piezas» con «el que se envió llevaba siete piezas». Elegí qué dato conservar para responder la segunda pregunta sin guardar el reparto entero.
 - **Cambio de pedido (15 min).** Partí del sobre de siete piezas que vale 45. El cliente pide 48 y luego 49, en pedidos separados. Decidí qué podés ofrecer para cada uno. Contrastá sumar una pieza con reemplazar una: qué conserva cada operación y cuándo se puede realizar.
 
-**Para retomar:** dejá anotados dos importes dentro del intervalo, uno admitido y otro rechazado, y tapá la tabla.
+**Para retomar:** guardá el catálogo y las decisiones de esta hoja. Seguí con una hoja nueva.
 
-## 5. Defensa del informe (30 min)
+## 5. La escalera (30 min)
 
-- **Reconstrucción (10 min).** Recuperá los dos importes sin mirar el catálogo. Defendé las dos decisiones con una regla que valga para cualquier sobre de siete piezas. Destapá la tabla y anotá cómo controlaste la regla.
-- **Objeción (10 min).** Elegí una de las promesas anteriores que sea cierta. Cambiá solo una condición para que la misma prueba deje de alcanzar. Mostrá un caso que lo haga visible. Aclará si cambió la verdad de la promesa o solo tu manera de defenderla.
-- **Comparación (10 min).** Antes de entregar, anotá qué esperás que coincida en cada hoja. Guardá en el sitio los cinco veredictos con una prueba y un límite por hoja. Abrí la solución después de guardar; si el bloque se plegó, volvé a abrirlo. Marcá en papel la primera diferencia y reparala; si todo coincide, comprobá una objeción distinta.
+Caso ficticio propio. Una ficha parte del escalón 0 y solo sube de a 2 o de a 5 escalones. Debe caer justo en el destino. Dos subidas cuentan como la misma si solo cambia el orden de los saltos.
 
-Traducción y adaptación de [Michelle Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y de [H. Abelson y G. J. Sussman con J. Sussman, adaptación de M. Henz y T. Wrigstad con J. Sussman, Counting change](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) y de [Oscar Levin ©2013–2019, Induction §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Sellos del problema 15, separación de repartos y avance por grupos. Importes, restricciones, informes y controles propios.
+> Informe: hay tres maneras de llegar al escalón 20. Desde el 0 se puede llegar a cualquier escalón entero mayor o igual que 2.
+
+Entregá tu veredicto, la prueba y el límite de tu conclusión.
+
+**Para retomar:** guardá tu hoja y marcá dónde seguir.
+
+Traducción y adaptación de [Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), [Abelson y G. J. Sussman con J. Sussman, Counting change; versión de Henz y Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) y [Levin ©2013–2019, §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Pedidos y condiciones nuevos. La escalera es un caso propio.

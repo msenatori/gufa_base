@@ -2,29 +2,29 @@
   "preguntas": [
     {
       "id": "final-1",
-      "enunciado": "Caso ficticio. 5 min. Una tableta de chocolate tiene dos filas de dos porciones. Cada vez elegís un solo trozo y lo partís en dos por una división recta entre porciones. No se apilan trozos. Antes de dibujar, estimá el resultado. ¿Cuántos quiebres hacen falta para separar las cuatro porciones?",
+      "enunciado": "Caso ficticio propio. 5 min. En un juego hay fichas de 4 y 6 puntos sin límite. Se piden todas las formas de sumar exactamente 30, sin distinguir el orden. El informe dice: «A cada reparto de 26 le agregué una ficha de 4. Mi lista completa es seis de 4 y una de 6, o tres de 4 y tres de 6». Antes de elegir, dejá en papel tu veredicto, la lista que defenderías y la prueba de que no falta otra forma. ¿Cuántas formas defendés?",
       "tipo": "opcion",
       "opciones": [
-        "2 quiebres",
-        "4 quiebres",
-        "3 quiebres"
+        "2 formas",
+        "3 formas",
+        "6 formas"
       ],
-      "correcta": 2,
-      "explicacion": "Son tres. Pasás de una pieza a dos, luego a tres y por fin a cuatro. Después del primer quiebre quedan dos tiras que hay que partir por separado. Dos cuenta las líneas del dibujo; cuatro cuenta los trozos finales. En la clase 5, revisá qué permite una sola orden.\n\nTraducción y adaptación de [Oscar Levin ©2013–2019, Induction §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Conjetura 2.5.4, caso de cuatro porciones y recuento propio."
+      "correcta": 1,
+      "explicacion": "Hay 3 formas. No firmaría el informe: falta usar cinco fichas de 6. En orden (fichas de 4, fichas de 6), la lista es (6, 1), (3, 3) y (0, 5). El control de «Partir el problema» consiste en separar por la cantidad de un valor. Con cero a cinco fichas de 6 quedan 30, 24, 18, 12, 6 y 0 puntos. Solo 24, 12 y 0 admiten cuatros. Las seis filas no son seis soluciones. Agregar una ficha de 4 nunca produce el reparto de cinco fichas de 6."
     },
     {
       "id": "final-2",
       "enunciado": "Caso ficticio. 8 min. Cada medianoche se duplica una cosecha de granos mágicos y a la mañana se comen cinco. Hay suficientes. Alguien afirma que todos los mediodías, incluido el primero, la cantidad termina en 5: «Si hoy termina en 5, mañana también». Evaluá el argumento. Mostrá qué se puede defender y qué dato pedirías.",
       "tipo": "abierta",
       "respuesta_modelo": "El paso es correcto: el doble de un número terminado en 5 termina en 0 y al quitar cinco termina en 5. Falta saber que el primer mediodía la cantidad terminaba en 5. Si el primer mediodía había 7, al siguiente hay 9.",
-      "explicacion": "Con seis granos al comienzo la promesa ya falla, aunque el paso condicional siga siendo cierto. Si el inicio termina en 5, el mismo razonamiento se repite cada día. En la clase 5, comprobá qué dato inicial necesita una ruta.\n\nTraducción y adaptación de [Oscar Levin ©2013–2019, Induction §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Ejercicio 1, se cambió la presentación y se añadió un inicio de contraste."
+      "explicacion": "El paso es válido, pero no prueba la promesa. Al duplicar una cantidad terminada en 5 se obtiene una terminada en 0 y al quitar cinco vuelve a terminar en 5. Pediría la cantidad del primer mediodía: si era 7, al siguiente hay 9. Si terminaba en 5, la misma razón sirve todos los días."
     },
     {
       "id": "final-3",
       "enunciado": "Caso ficticio. 12 min. Se puede dividir un cuadrado de papel en cuadrados más chicos que pueden tener tamaños distintos, sin huecos ni superposiciones. Los cortes son paralelos a los lados y pueden detenerse antes del borde. Para obtener 6, usá una cuadrícula de 3 por 3 y dejá entero un rincón de 2 por 2; para 7, dividí uno de cuatro cuartos iguales en cuatro cuadrados iguales; para 8, usá una cuadrícula de 4 por 4 dejando entero un rincón de 3 por 3. Comprobá los tres dibujos y decidí si se puede obtener cualquier cantidad entera desde 6. Defendé tu decisión para una cantidad que no dibujaste y para todas las demás.",
       "tipo": "abierta",
       "respuesta_modelo": "Los recuentos son 9 − 4 + 1 = 6, 3 + 4 = 7 y 16 − 9 + 1 = 8. Reemplazo un cuadrado por cuatro cuartos cuadrados: gano tres. Por ejemplo, de 7 paso a 10 y a 13. Desde 6, 7 y 8 obtengo 9, 10 y 11, y cada grupo de tres da el siguiente sin huecos.",
-      "explicacion": "Siempre queda un cuadrado que se puede volver a dividir. No se suman cuatro al total: se retira el que ocupaba ese lugar. La construcción asegura una forma para cada cantidad, no todas las formas. En la clase 5, revisá qué destinos cubren tres puntos de partida.\n\nTraducción y adaptación de [Oscar Levin ©2013–2019, Induction §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Ejercicio 29, construcciones iniciales expresadas en palabras y ejemplo propio."
+      "explicacion": "Sí, para cualquier cantidad entera desde 6. Los dibujos dan 9 − 4 + 1 = 6, 3 + 4 = 7 y 16 − 9 + 1 = 8. Dividir un cuadrado en cuatro suma 3 porque se reemplaza uno. Por ejemplo, 7 pasa a 10 y luego a 13. Al dividir por 3, los inicios 6, 7 y 8 dejan los tres restos posibles: 0, 1 y 2. Cada salto conserva el resto y siempre queda un cuadrado para dividir. Así se obtiene al menos una forma para cada cantidad desde 6, no necesariamente todas.\n\nFuentes del bloque · Traducción y adaptación: [Abelson y G. J. Sussman con J. Sussman, Counting change; versión de Henz y Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1); [Levin ©2013–2019, §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html), ejercicios 1 y 29. Juego de fichas propio y ejemplos nuevos. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
     }
   ]
 }
