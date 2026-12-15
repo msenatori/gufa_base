@@ -1,15 +1,17 @@
 {
-  "original": "1437e8b341b3",
+  "original": "c1f1f5b73ac5",
   "titulo": "Problem solving and programming",
-  "objetivo": "Solve problems and use code to express and check plans. Always predict by hand before checking. Spaced reviews of Logic and Critical thinking require no prior coursework.",
+  "objetivo": "Solve problems and use code to express and check plans. Always predict by hand before checking.",
   "contenidos": [
-    "Block 1 · Classes 1–4, unplugged. Pólya: understand, plan, carry out and look back.",
-    "Block 2 · 5–7, unplugged. Paper algorithms, CS Unplugged and Bebras-style puzzles.",
-    "Block 3 · 8–9. Toy machine, hand traces and simulation.",
-    "Block 4 · 10–13. PRIMM: predict, run, investigate, modify and make. Read and reorder existing code before writing. Python limited to variables, if, loops, functions, lists and dictionaries.",
-    "Block 5 · 14–16. Boundary tests, debugging and integrative review."
+    "1–4 · Solve on paper with Pólya: understand, plan, carry out and look back. Justify when the answer holds.",
+    "5–7 · Write instructions on paper and explain why they stop and what they preserve. CS Unplugged and Bebras-style puzzles.",
+    "8–11 · Trace Little Man Computer by hand before simulating. Predict and modify programs with variables and conditions.",
+    "12–15 · Break tasks into functions, trace loops and locate a bug using boundary tests and hypotheses.",
+    "16 · Integrative review outside the challenges: defend a plan, its trace and its correction on a new case.",
+    "PRIMM: predict, run, investigate, modify and make. Read and reorder existing code before writing. Python limited to variables, if, loops, functions, lists and dictionaries.",
+    "Spaced reviews of Logic and Critical thinking require no prior coursework."
   ],
-  "proyecto": "Without help, choose a problem from the shared list in gufa_base (comun/problemas.en.md): count greetings without repeating pairs, list distinct lengths using three pieces or make an amount with 3- and 7-cent stamps. Submit the plan and manual tests with predictions made before coding or receiving help, a short Python program and a look back: what changed, why and what limits remain. Include evidence for each test. If you received help, state what you asked for, what you rejected and why, and how you checked what you accepted. Two peers who passed the subject review it. To contribute outside class: optional local shell and Git rehearsal in comun/contribuir.en.md (create a file, record a version and review the diff).",
+  "proyecto": "Without help, choose a problem from the shared list in gufa_base (comun/problemas.en.md): find the neighbors of a base-four number, compare individual shares including ties or erase digits without reordering to get the greatest value. Submit the plan and manual tests with predictions made before coding or receiving help, a short Python program and a look back: what changed, why and what limits remain. Include evidence for each test. If you received help, state what you asked for, what you rejected and why, and how you checked what you accepted. Two peers who passed the subject review it. To contribute outside class: optional local shell and Git rehearsal in comun/contribuir.en.md (create a file, record a version and review the diff).",
   "evaluacion_sin_ia": "Without assistance, explain the plan, trace someone else’s code line by line by hand and write a variant. In the unassisted oral exam, solve part of a randomly chosen challenge with a new instance, justify a decision and predict the effect of a change before checking it. If you have passed at least two subjects, the oral exam includes questions from two of them.",
   "clases": {
     "1": {
@@ -74,7 +76,7 @@
     },
     "16": {
       "titulo": "Integrative review: a new problem",
-      "practica": "Without help, plan a new case, trace its program, expose a bug with tests and defend the fix. Revisit induction and complexity (Logic), evidence and uncertainty (Critical thinking). Predict a change before checking it."
+      "practica": "Without help, plan a new case, trace its program, expose a bug with tests and defend the fix. Revisit induction and complexity (Logic), evidence and uncertainty (Critical thinking). Predict a change before checking it. Interleave questions from all four units and rehearse the oral exam with another instance."
     }
   },
   "desafios": {
@@ -82,13 +84,13 @@
       "titulo": "Solve and explain with Pólya"
     },
     "2": {
-      "titulo": "Trace the machine by hand"
+      "titulo": "Write and justify instructions on paper"
     },
     "3": {
-      "titulo": "Predict and modify a program"
+      "titulo": "Trace the machine, predict and modify a program"
     },
     "4": {
-      "titulo": "Find a bug with tests"
+      "titulo": "Test and debug loops and functions"
     }
   }
 }

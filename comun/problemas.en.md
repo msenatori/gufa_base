@@ -1,14 +1,14 @@
 ---
-original: b1b3b6065db8
+original: 8b0d23d9ce3e
 ---
 # Shared problem list
 
-Choose a fictional case. Before coding, define valid inputs and output, draw your plan and record a typical case, a boundary and an attempted refutation on paper with expected results. Only then run the program. Keep the differences and explain what changed and what your tests miss.
+Choose one fictional case. Before coding, sketch the plan and write down a typical case, a boundary case and an attempt to refute your plan, with predicted results on paper. Only then run the program. Keep any discrepancies and explain what changed and what your tests do not cover.
 
-- **Meetings (14).** Given a nonnegative whole number of participants, count greetings if each pair greets exactly once. Check the program against a drawing. Also test no participants and one person.
-- **Lengths (20).** Given a list of available positive integer lengths, return the distinct totals possible with three pieces, allowing repeats. Decide what to show for an empty list. Check that repeating an input length does not change the set of results.
-- **Postage (15).** Given a nonnegative whole-cent amount, find an exact combination of 3- and 7-cent stamps or explain why none exists. Include zero and an impossible case. Check the total and the absence of negative counts.
+1. **The counter.** A display shows a nonnegative integer in base four. Each position is worth four times the one to its right and the last is worth one unit. You receive a nonempty list of digits from 0 to 3, most significant first, with no leading zeros except for zero itself. Return the immediately preceding and following numbers in that format without converting to another base. Return an empty list for the predecessor of zero.
+2. **Snack time.** Each group divides its pies equally among its members. All pies are the same size and can be cut into fractions. You receive a nonempty list of integer pairs (pies, people), with zero or more pies and at least one person per group. In which groups does each person get the most? Return all positions tied for the largest share, in input order, counting from 1. Compare exactly, without rounding.
+3. **The sign.** You receive a nonempty list of digits from 0 to 9 and an integer k from 0 to one less than the digit count. Erase exactly k digits without changing the order of the rest. Return the list representing the largest possible number. Keep any remaining leading zeros.
 
-The same sheet can help draw relationships in Logic, question evidence in Critical thinking or write a reproducible explanation in Writing. No prior coursework in these subjects is needed.
+In Logic you can represent the conditions, in Critical thinking discuss missing evidence and in Writing give a reproducible explanation. No prior coursework is required.
 
-> Adapted from Michelle Manes, [Mathematics for Elementary Teachers · Problem Bank 14, 20, 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), © 2018, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Generalized inputs and added tests.
+> Adapted from Michelle Manes, *Mathematics for Elementary Teachers*, © 2018: [counter, problem 28](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank-2/), [snack time, problem 6](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank-4/) and [sign, problem 42](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank-2/). Changed contexts and generalized inputs and outputs. Originals and adaptations: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

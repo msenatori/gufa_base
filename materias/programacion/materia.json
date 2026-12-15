@@ -1,17 +1,19 @@
 {
   "id": "programacion",
   "titulo": "Resolución de problemas y programación",
-  "version": "0.2.0",
-  "objetivo": "Resolver problemas y usar código para expresar y comprobar planes. Siempre predecí a mano antes de comprobar. Los repasos espaciados de Lógica y Pensamiento crítico no requieren haber cursado esas materias.",
+  "version": "0.3.0",
+  "objetivo": "Resolver problemas y usar código para expresar y comprobar planes. Siempre predecí a mano antes de comprobar.",
   "contenidos": [
-    "Bloque 1 · Clases 1–4, sin computadora. Pólya: entender, planear, ejecutar y mirar atrás.",
-    "Bloque 2 · 5–7, sin computadora. Algoritmos en papel, CS Unplugged y acertijos tipo Bebras.",
-    "Bloque 3 · 8–9. Máquina de juguete, trazas a mano y simulación.",
-    "Bloque 4 · 10–13. PRIMM: predecir, correr, investigar, modificar y crear. Leer y ordenar código ajeno antes de escribir. Python limitado a variables, if, bucles, funciones, listas y diccionarios.",
-    "Bloque 5 · 14–16. Pruebas de límites, depuración y repaso integrador."
+    "1–4 · Resolver en papel con Pólya: entender, planear, ejecutar y mirar atrás. Justificar dónde vale la respuesta.",
+    "5–7 · Dar instrucciones en papel y explicar por qué terminan y qué conservan. CS Unplugged y acertijos tipo Bebras.",
+    "8–11 · Trazar a mano Little Man Computer antes de simular. Predecir y modificar programas con variables y condiciones.",
+    "12–15 · Descomponer con funciones, seguir bucles y localizar un error con pruebas de límites e hipótesis.",
+    "16 · Repaso integrador fuera de los desafíos: defender un plan, su traza y su corrección en un caso nuevo.",
+    "PRIMM: predecir, correr, investigar, modificar y crear. Leer y ordenar código ajeno antes de escribir. Python limitado a variables, if, bucles, funciones, listas y diccionarios.",
+    "Los repasos espaciados de Lógica y Pensamiento crítico no requieren haber cursado esas materias."
   ],
   "horas": 80,
-  "proyecto": "Sin ayuda, elegí un problema de la lista común de gufa_base (comun/problemas.md): contar saludos sin repetir parejas, enumerar largos distintos con tres piezas o formar un importe con sellos de 3 y 7. Entregá el plan y las pruebas manuales con predicciones anteriores al código y a cualquier ayuda, un programa corto en Python y una mirada atrás: qué cambiaste, por qué y qué límites quedan. Incluí evidencia por prueba. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué y cómo comprobaste lo aceptado. Revisan dos pares que aprobaron la materia. Para contribuir fuera de clase: ensayo local optativo de terminal y Git en comun/contribuir.md (crear un archivo, registrar una versión y revisar la diferencia).",
+  "proyecto": "Sin ayuda, elegí un problema de la lista común de gufa_base (comun/problemas.md): obtener los vecinos de un número en base cuatro, comparar porciones individuales con empates o borrar cifras sin reordenar para lograr el mayor valor. Entregá el plan y las pruebas manuales con predicciones anteriores al código y a cualquier ayuda, un programa corto en Python y una mirada atrás: qué cambiaste, por qué y qué límites quedan. Incluí evidencia por prueba. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué y cómo comprobaste lo aceptado. Revisan dos pares que aprobaron la materia. Para contribuir fuera de clase: ensayo local optativo de terminal y Git en comun/contribuir.md (crear un archivo, registrar una versión y revisar la diferencia).",
   "evaluacion_sin_ia": "Sin asistencia, explicá el plan, trazá a mano código ajeno línea por línea y escribí una variante. En el oral sin asistencia, resolvé parte de un desafío al azar con una instancia nueva, justificá una decisión y predecí el efecto de un cambio antes de comprobarlo. Si ya aprobaste al menos dos materias, el oral incluye preguntas de dos de ellas.",
   "clases": [
     {
@@ -93,7 +95,7 @@
     {
       "numero": 16,
       "titulo": "Repaso integrador: un problema nuevo",
-      "practica": "Sin ayuda, planear un caso inédito, trazar su programa, detectar un error con pruebas y defender la corrección. Retomar inducción y complejidad (Lógica), evidencia e incertidumbre (Pensamiento crítico). Predecir el efecto de un cambio antes de comprobarlo."
+      "practica": "Sin ayuda, planear un caso inédito, trazar su programa, detectar un error con pruebas y defender la corrección. Retomar inducción y complejidad (Lógica), evidencia e incertidumbre (Pensamiento crítico). Predecir el efecto de un cambio antes de comprobarlo. Intercalar preguntas de las cuatro unidades y ensayar el oral con otra instancia."
     }
   ],
   "desafios": [
@@ -104,37 +106,36 @@
         1,
         2,
         3,
-        4,
+        4
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "Escribir y justificar instrucciones en papel",
+      "clases": [
         5,
         6,
         7
       ]
     },
     {
-      "numero": 2,
-      "titulo": "Seguir la máquina a mano",
+      "numero": 3,
+      "titulo": "Trazar la máquina, predecir y modificar un programa",
       "clases": [
         8,
-        9
-      ]
-    },
-    {
-      "numero": 3,
-      "titulo": "Predecir y modificar un programa",
-      "clases": [
+        9,
         10,
-        11,
-        12,
-        13
+        11
       ]
     },
     {
       "numero": 4,
-      "titulo": "Encontrar un error con pruebas",
+      "titulo": "Probar y depurar bucles y funciones",
       "clases": [
+        12,
+        13,
         14,
-        15,
-        16
+        15
       ]
     }
   ]
