@@ -1,0 +1,24 @@
+{
+  "original": "0073177f8bb4",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "In the fictional case of 17, complete your reason for keeping the 7 when 10 is left. Which payment would be lost?",
+      "respuesta_modelo": "I set one aside, not the only one. If I forbade another, I would lose 7 + 7 + 3.",
+      "explicacion": "The payment of two 7s and one 3 would be lost: 7 + 7 + 3 = 17. Setting the first 7 aside leaves 10 to cover and does not forbid using another. In class 3, test what changes when you erase a piece of data from the route.\n\nSource: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) and Abelson and Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: reservations."
+    },
+    "c2-2": {
+      "enunciado": "In a fictional request for 26 you set aside two 7-cent stamps. What do you now write down as the remainder?",
+      "opciones": [
+        "14 cents",
+        "19 cents",
+        "12 cents"
+      ],
+      "explicacion": "12 is left: 26 − 7 − 7. 14 measures what was set aside, and 19 would be the remainder after a single step. In class 4, rebuild a new payment from another one.\n\nSource: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) and Abelson and Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: remainder."
+    },
+    "c2-3": {
+      "enunciado": "In your drawing for 17 you reached a remainder of 3 and will use no more 7s. Which payment do you report on the way back, and why is writing “a 3” not enough?",
+      "respuesta_modelo": "I report one 3 and two 7s: 3 + 7 + 7 = 17. The 3 only completes the remainder.",
+      "explicacion": "The request was for 17: the 3 at the end has to be added to the two 7s set aside. Stopping using 7s for the remainder does not erase the earlier reservations. In class 4, rebuild a new payment from another one.\n\nSource: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) and Abelson and Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: way back."
+    }
+  }
+}

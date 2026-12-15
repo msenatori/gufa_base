@@ -1,0 +1,24 @@
+{
+  "original": "7cd6bad5df4e",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case (13 min). A cooperative ships exactly 45 jars in full boxes of 6 or 9. There are enough boxes of both sizes. Only the number of boxes of each size matters. Before testing, predict how many combinations there are and what would refute your prediction. Draw the decisions, justify each ending and rebuild the shipments. Argue why each possible combination reaches a single successful leaf and each successful leaf determines a single combination. Keep the drawing and one limit of your proof.",
+      "respuesta_modelo": "Prediction, before testing: two combinations. Three different ones, or a complete search with fewer than two, would refute it. Search: I decide between using no 9-boxes or setting one aside and deciding again. With zero to five 9-boxes, 45, 36, 27, 18, 9 and 0 jars are left. When closing with 6-boxes only 36, 18 and 0 work. Another 9-box would overshoot. On the way back I recover, as pairs (6-boxes, 9-boxes), (6, 1), (3, 3) and (0, 5). I check 36 + 9 = 18 + 27 = 0 + 45 = 45. Result: three combinations, not two. The prediction is refuted and I revise it. Each shipment must set aside a 9-box while it still has one left, and cannot take both branches. On exit, the remainder fixes the 6-boxes and the reservations fix the 9-boxes. I do not count loading orders.",
+      "explicacion": "There are three combinations: six boxes of 6 and one of 9; three of each size; or five of 9. With 0, 2 or 4 boxes of 9, 45, 27 or 9 jars are left, which do not fill boxes of 6. With 1, 3 or 5, 36, 18 or 0 are left. Do not lose the zero: the shipment is already complete. Each combination fixes how many times to reserve a box of 9 and each valid exit fixes how many boxes of 6 to add. In class 3, tell routes apart by their first split.\n\nSource: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) and Abelson and Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adapted to full boxes."
+    },
+    "final-2": {
+      "enunciado": "Fictional case (8 min). Of ten bags numbered 1 to 10, one holds only 1.1-ounce coins and the rest hold only 1-ounce coins. From each bag you take as many coins as its number and weigh all the chosen coins together. Before comparing, make a ten-row table: the bag you assume is heavy and the expected reading in ounces. Justify how the reading changes from row to row. Then check the table against the scale’s record: 55.7 ounces, exact to the tenth. Which bag holds the heavy coins? Verify with another calculation and keep the table.",
+      "respuesta_modelo": "I take 1 + 2 + … + 10 = 55 coins. If all weighed one ounce, they would give 55 ounces. Each heavy coin adds 0.1 ounces. Table (bag → ounces): 1 → 55.1; 2 → 55.2; 3 → 55.3; 4 → 55.4; 5 → 55.5; 6 → 55.6; 7 → 55.7; 8 → 55.8; 9 → 55.9; 10 → 56.0. The rows go up by a tenth because one heavy coin is added in place of a normal one. Only bag 7 matches. Check: 48 × 1 + 7 × 1.1 = 55.7 ounces.",
+      "explicacion": "It is bag 7. The base is 55 ounces and each heavy coin adds an extra tenth. The ten predictions, from 55.1 to 56.0 in steps of 0.1, are all different. Only the seventh gives 55.7: 48 normal coins plus seven of 1.1 ounces. Getting the number right without comparing the rows does not show that it is the only possibility. In class 3, test which data tell two routes apart.\n\nSource: Manes, [Problem Bank 8](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adapted with a table of predictions."
+    },
+    "final-3": {
+      "enunciado": "Fictional case (4 min). A machine records the coins that go in, in order. It receives exactly three, of 5 or 10 cents, for a total of 25 cents. Before listing the records, predict whether swapping two coins always changes the record. How many different sequences of values can there be? Keep the list and explain how you ruled out the other numbers.",
+      "opciones": [
+        "1",
+        "3",
+        "6"
+      ],
+      "explicacion": "There are 3: (5, 10, 10), (10, 5, 10) and (10, 10, 5). Only one 5-cent coin and two 10-cent coins give 25 with three pieces. Counting a single combination erases the position of the 5; counting six tells the two 10s apart, but swapping them does not change the record. In class 3, compare two routes that use the same steps in another order.\n\nSource: Abelson and Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: the source counts combinations without order; the contrast with order and the fixed number of coins are our own."
+    }
+  }
+}

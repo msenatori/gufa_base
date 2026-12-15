@@ -1,0 +1,24 @@
+{
+  "original": "83027bb8db0b",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "For the 20 cents in the fictional case, rebuild a payment and justify why there is no other.",
+      "respuesta_modelo": "With zero, one or two 7s, 20, 13 or 6 is left. Only 6 admits 3s: two of them. A third 7 overshoots. The payment is 7 + 7 + 3 + 3.",
+      "explicacion": "Only two 7s and two 3s work: 14 + 6 = 20. With no 7s or with one, 20 or 13 is left, neither divisible by 3. Three 7s already exceed 20. This way you rule out the other quantities instead of just checking the sum. In class 4, again tell an example apart from a proof that covers every case.\n\nSource: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) and Abelson and Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: ending."
+    },
+    "c3-2": {
+      "enunciado": "In another drawing for those 20 cents, the first decision is to reserve a 3 or use none. What is the remainder in the branch that reserved one?",
+      "opciones": [
+        "17 cents",
+        "13 cents",
+        "20 cents"
+      ],
+      "explicacion": "17 is left because you reserved a 3. Subtracting 7 would give 13, and excluding the 3 would leave 20; neither of those was your decision. In class 3, test what changes when you erase a piece of data from the route.\n\nSource: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) and Abelson and Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: change of value."
+    },
+    "c3-3": {
+      "enunciado": "Two leaves return the same stamps in different orders. Where would you look for a flaw in the drawing?",
+      "respuesta_modelo": "At the first split of their routes: I would check whether that same payment fits both labels.",
+      "explicacion": "Check the first fork where the routes differ. If the quantities per value are the same, the same payment went through both branches. Looking only at the total does not let you detect that duplicate. In class 3, look for two routes that the drawing confuses.\n\nSource: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) and Abelson and Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: duplicates."
+    }
+  }
+}

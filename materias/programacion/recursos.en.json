@@ -1,5 +1,5 @@
 {
-  "original": "1b7b5542a43c",
+  "original": "0f66353199a1",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -56,6 +56,14 @@
     "cs50p": {
       "titulo": "CS50’s Introduction to Programming with Python",
       "por_que": "Link only. In Unit Tests distinguish an expected case from one that exposes a bug. Test on paper."
+    },
+    "cambio": {
+      "titulo": "Structure and Interpretation of Computer Programs · Counting change",
+      "por_que": "The change-counting example lets you compare what is left to cover with the kinds still available. The text only; you do not need to read programs."
+    },
+    "suma-casos": {
+      "titulo": "Discrete Mathematics: An Open Introduction · Additive and Multiplicative Principles",
+      "por_que": "The additive principle lets you check when two counts can be added."
     }
   }
 }
