@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "En los caños ficticios, ¿qué dos ternas dan el mismo largo?",
+      "tipo": "opcion",
+      "opciones": [
+        "6, 6, 10 / 6, 8, 8",
+        "6, 8, 10 / 8, 8, 10",
+        "6, 6, 8 / 8, 8, 8"
+      ],
+      "correcta": 0,
+      "explicacion": "Ambas suman 22 pulgadas. Ordenar las medidas evita permutaciones pero no elimina todas las sumas repetidas."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "¿Cuántos largos obtuviste y cómo descartás que falte alguno?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Siete. Para 18, 20, 22, 24, 26, 28 y 30 uso 6+6+6, 6+6+8, 6+6+10, 6+8+10, 6+10+10, 8+10+10 y 10+10+10.",
+      "explicacion": "Tres tramos dan entre 18 y 30 y la suma de pares es par. Esas cotas excluyen otros valores; las ternas muestran que se alcanzan todos los candidatos."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "¿Por qué dividir por dos la cantidad de ternas ordenadas, como en los saludos, sería una mala regla?",
+      "tipo": "abierta",
+      "respuesta_modelo": "6, 6, 6 tiene un solo orden; 6, 8, 10 admite seis. No hay dos registros por largo.",
+      "explicacion": "En los saludos cada encuentro aparecía dos veces. Acá la multiplicidad cambia y hasta ternas con medidas distintas pueden empatar."
+    }
+  ]
+}

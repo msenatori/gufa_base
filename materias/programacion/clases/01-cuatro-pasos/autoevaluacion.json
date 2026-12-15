@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Sin apuntes ni ayuda · 22 min. Casos ficticios. A: en básquet, Elena anotó el doble que Tyler. Tyler hizo cuatro puntos menos que Noah. Noah anotó el triple que Mai, que hizo cinco puntos. ¿Cuánto anotó Elena? B: se duplicó la lectura numérica de un termómetro, bajó 10 grados y subió 40 hasta quedar en 16 grados. ¿Cuál era la lectura inicial? En A, identificá dato, incógnita, unidades y relaciones. Antes de calcular, predecí el signo o rango y justificá dirección, orden y operaciones. Mostrá las cuentas. Anticipá qué refutaría tu respuesta, comprobala contra el enunciado y señalá un límite. Si Mai hubiera hecho un punto más y las relaciones se mantuvieran, predecí cuánto cambiaría el resultado y probalo. En B, solo mostrá el cálculo y la comprobación. Compará brevemente ambas cadenas con distancias: ¿dónde está el dato conocido en cada una? Guardá todo antes de mirar la devolución.",
+      "tipo": "abierta",
+      "respuesta_modelo": "A. Conozco los 5 puntos de Mai y busco los de Elena. Espero más de 5. Como en distancias, avanzo desde el dato: triplico para obtener los puntos de Noah, resto 4 para Tyler y duplico para Elena. 5 → 15 → 11 → 22 puntos. Si la mitad de 22 no fuera 4 menos que el triple de 5, fallaría. Compruebo: 11 + 4 = 15 = 3 × 5. No conozco el resultado del partido. Cambio en A: espero 6 puntos más porque el punto extra se triplica, la resta fija no cambia la diferencia y el doble la duplica. Prueba: 6 → 18 → 14 → 28; 28 − 22 = 6. B. 16 − 40 = −24; −24 + 10 = −14; −14 ÷ 2 = −7 grados. Compruebo: −7 → −14 → −24 → 16. En distancias y A conozco el inicio de la cadena; en B conozco el final.",
+      "explicacion": "En A el dato inicia la cadena. En B la cierra: dividir primero desharía un paso que no fue el último. Esperá a terminar toda la final para abrir fuentes. Adaptación de Acertijos numéricos práctica 3: https://im.kendallhunt.com/MS_ES/students/3/4/1/practice.html. Illustrative Mathematics, IM 6–8 Math, © 2017–2019 Open Up Resources. Actualizaciones © 2019 Illustrative Mathematics. Traducción © 2019 Open Up Resources y, para las actualizaciones, Illustrative Mathematics. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Reformulación y contraste propios. Adaptación de Acertijos numéricos 1.2.1: https://im.kendallhunt.com/MS_ES/students/3/4/1/index.html. Illustrative Mathematics, IM 6–8 Math, © 2017–2019 Open Up Resources. Actualizaciones © 2019 Illustrative Mathematics. Traducción © 2019 Open Up Resources y, para las actualizaciones, Illustrative Mathematics. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Reformulación y contraste propios."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio · 4 min. Sumá las cifras de 98 y repetí con cada resultado hasta que quede una sola cifra. Antes de comprobar el registro «9 + 8 = 17; 1 + 7 = 9; fin», anotá tu predicción. ¿Qué parte falla primero?",
+      "tipo": "opcion",
+      "opciones": [
+        "El cálculo de la suma inicial",
+        "El cálculo de la segunda suma",
+        "La regla para detener el proceso"
+      ],
+      "correcta": 1,
+      "explicacion": "La primera suma da 17 y corresponde seguir porque tiene dos cifras. Después, 1 + 7 da 8, no 9. Detenerse con una cifra es correcto; cambiar esa regla no arregla la suma. Esperá a terminar toda la final para abrir fuentes. Traducción y adaptación de Michelle Manes, Mathematics for Elementary Teachers, Problem Bank 11 (https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), © 2018, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Se añadió una resolución para auditar."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio · 9 min. Un triángulo tiene una casilla en cada vértice y otra en el medio de cada lado. Hay que usar del 1 al 6 una vez cada uno y sumar 12 en cada lado. Una propuesta coloca 4, 5 y 6 en los vértices en sentido horario y, en los lados respectivos de 4 a 5, de 5 a 6 y de 6 a 4, coloca 3, 1 y 2. Predecí si sirve. ¿Alcanza revisar las sumas? Dibujá, comprobá y justificá con evidencia qué aceptarías y qué no queda demostrado.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Espero que sirva. Recorro el borde: 4, 3, 5, 1, 6, 2. Al tacharlos en la lista del 1 al 6 uso todos una vez. Las sumas dan 4 + 3 + 5 = 12, 5 + 1 + 6 = 12 y 6 + 2 + 4 = 12. Acepto la propuesta; no probé que sea única.",
+      "explicacion": "Las sumas no bastan: poner 4 en todas las casillas también da 12 por lado, pero repite una cifra. Contá cada vértice en dos lados y una sola vez en el inventario. Esperá a terminar toda la final para abrir fuentes. Traducción y adaptación de Michelle Manes, Mathematics for Elementary Teachers, Problem Bank 21 (https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), © 2018, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Se añadió una resolución para auditar."
+    }
+  ]
+}

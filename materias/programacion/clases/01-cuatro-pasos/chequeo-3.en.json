@@ -1,0 +1,24 @@
+{
+  "original": "58cd04464229",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "For the fictional pipes, which triples give the same length?",
+      "explicacion": "Both total 22 inches. Sorting the sections avoids permutations but does not remove all duplicate sums.",
+      "opciones": [
+        "6, 6, 10 / 6, 8, 8",
+        "6, 8, 10 / 8, 8, 10",
+        "6, 6, 8 / 8, 8, 8"
+      ]
+    },
+    "c3-2": {
+      "enunciado": "How many lengths did you find and how do you rule out missing one?",
+      "explicacion": "Three sections give 18 to 30 and even terms sum to an even result. Those bounds exclude other values; the triples reach every candidate.",
+      "respuesta_modelo": "Seven. For 18, 20, 22, 24, 26, 28 and 30 I use 6+6+6, 6+6+8, 6+6+10, 6+8+10, 6+10+10, 8+10+10 and 10+10+10."
+    },
+    "c3-3": {
+      "enunciado": "Why would halving the count of ordered triples, as with greetings, be a poor rule?",
+      "explicacion": "Each greeting appeared twice. Here multiplicities vary and even triples with different measurements can tie.",
+      "respuesta_modelo": "6, 6, 6 has one order; 6, 8, 10 has six. There are not two records per length."
+    }
+  }
+}

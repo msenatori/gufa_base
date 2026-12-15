@@ -1,29 +1,61 @@
 {
-  "original": "5f4d1ea36799",
+  "original": "1b7b5542a43c",
   "recursos": {
+    "puente-papel": {
+      "titulo": "Bridge and torch problem (in Spanish)",
+      "por_que": "After the final check, compare what changes with different crossing times. The article includes solutions."
+    },
+    "acertijos": {
+      "titulo": "Number Puzzles · Lesson 1",
+      "por_que": "After the final check, identify the given value in each case in 1.2. English edition: https://im.kendallhunt.com/MS/students/3/4/1/index.html"
+    },
+    "practica-im": {
+      "titulo": "Number Puzzles · Practice",
+      "por_que": "After the final check, compare your arrows with Problem 3. English edition: https://im.kendallhunt.com/MS/students/3/4/1/practice.html"
+    },
+    "pasos": {
+      "titulo": "Mathematics for Elementary Teachers · Problem Solving Strategies",
+      "por_que": "At the start, distinguish choosing a plan from carrying it out."
+    },
+    "banco": {
+      "titulo": "Mathematics for Elementary Teachers · Problem Bank",
+      "por_que": "Compare evidence for identifying a coin and ruling out an amount."
+    },
+    "polya": {
+      "titulo": "How to Solve It · publisher’s overview",
+      "por_que": "Read the overview of George Pólya’s work to identify what it suggests abstracting. This is not the book."
+    },
+    "unplugged": {
+      "titulo": "CS Unplugged",
+      "por_que": "In Binary Numbers, look for two ways of representing the same thing."
+    },
+    "bebras": {
+      "titulo": "Bebras PR · examples",
+      "por_que": "Compare strategies when a constraint changes. Link only."
+    },
+    "lmc": {
+      "titulo": "Little Man Computer",
+      "por_que": "Open the simulator and compare your table with Next. GPLv3 covers code only; examples and graphics are not redistributed."
+    },
+    "primm": {
+      "titulo": "Teaching computer programming with PRIMM",
+      "por_que": "Abstract: distinguish modifying an example from making a solution. Link only."
+    },
+    "parsons": {
+      "titulo": "Parsons Programming Puzzles",
+      "por_que": "Link only. At the start of the README distinguish ordering lines from choosing indentation. MIT for code."
+    },
     "python": {
-      "titulo": "El tutorial de Python (The Python Tutorial, 3.14)",
-      "por_que": "In Spanish (the card opens the Spanish edition; there is an official English edition, The Python Tutorial). Consult types and control flow in chapters 3 and 4, functions in 4 and data structures in 5. To read files and handle errors, follow chapters 7 and 8."
-    },
-    "cs50p": {
-      "titulo": "CS50’s Introduction to Programming with Python (no edition stated)",
-      "por_que": "Relate «Exceptions» to «File I/O» to decide what to do with an invalid line. In «Unit Tests», review how to automatically test a Python function."
-    },
-    "terminal": {
-      "titulo": "The Missing Semester of Your CS Education (2020)",
-      "por_que": "Use the January 13 and 14 sessions to practice the Linux command line with local files and the January 22 session to review Git."
-    },
-    "git": {
-      "titulo": "Pro Git (2nd edition)",
-      "por_que": "In Spanish (the card opens the Spanish edition; there is an official English edition of Pro Git). In chapter 2, review how to record changes in Git and look up the history to locate the version that passed the tests."
+      "titulo": "The Python Tutorial (3.14)",
+      "por_que": "Use chapters 3–5 to trace variables, conditions, loops, functions, lists and dictionaries."
     },
     "cs50x": {
-      "titulo": "CS50’s Introduction to Computer Science (CS50x 2026)",
-      "por_que": "Compare a C program from week 1 with its Python version from week 6. Go back to week 4 to follow a pointer in memory."
+      "titulo": "CS50x · Week 0",
+      "por_que": "Link only. Compare a decision in pseudocode with your diagram."
     },
-    "sistemas": {
-      "titulo": "Computer Systems: A Programmer’s Perspective (3rd edition)",
-      "por_que": "Draw the call stack of a C function with §3.7.1 and distinguish a pointer from the value it points to with §3.10.1. The authors' site offers the table of contents and the preface. The full book is paid."
+    "cs50p": {
+      "titulo": "CS50’s Introduction to Programming with Python",
+      "por_que": "Link only. In Unit Tests distinguish an expected case from one that exposes a bug. Test on paper."
     }
   }
 }

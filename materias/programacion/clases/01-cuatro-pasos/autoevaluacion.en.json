@@ -1,0 +1,24 @@
+{
+  "original": "edb80848764d",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "No notes or help · 22 min. Fictional cases. A: Elena scored twice as many basketball points as Tyler. Tyler scored four fewer than Noah. Noah scored three times as many as Mai, who scored five. How many did Elena score? B: a thermometer’s numerical reading doubled, fell 10 degrees and rose 40 to reach 16 degrees. What was the starting reading? For A, identify the given, unknown, units and relationships. Before calculating, predict the sign or range and justify the direction, order and operations. Show your arithmetic. State what would refute your answer, check it against the wording and name a limit. If Mai had scored one more point and the relationships held, predict how much the result would change and test it. For B, show only your calculation and check. Briefly compare both chains with distances: where is the given in each? Save everything before viewing feedback.",
+      "explicacion": "In A the given starts the chain. In B it ends it: halving first would undo a step that was not last. Wait until you finish the entire self-assessment before opening sources. Adapted from Number Puzzles Practice 3: https://im.kendallhunt.com/MS/students/3/4/1/practice.html. Illustrative Mathematics, IM 6–8 Math, © 2017–2019 Open Up Resources. Updates © 2019 Illustrative Mathematics. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Reworded with an added check. Adapted from Number Puzzles 1.2.1: https://im.kendallhunt.com/MS/students/3/4/1/index.html. Illustrative Mathematics, IM 6–8 Math, © 2017–2019 Open Up Resources. Updates © 2019 Illustrative Mathematics. CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Reworded with an added check.",
+      "respuesta_modelo": "A. I know Mai’s 5 points and want Elena’s. I expect more than 5. As in distances, I work forward from the given: triple for Noah, subtract 4 for Tyler and double for Elena. 5 → 15 → 11 → 22 points. If half of 22 were not 4 less than triple 5, the answer would fail. Check: 11 + 4 = 15 = 3 × 5. I cannot tell who won. Change in A: I expect 6 more points because the extra point triples, the fixed subtraction preserves the difference and doubling doubles it. Test: 6 → 18 → 14 → 28; 28 − 22 = 6. B. 16 − 40 = −24; −24 + 10 = −14; −14 ÷ 2 = −7 degrees. Check: −7 → −14 → −24 → 16. In distances and A I know the start of the chain; in B I know the end."
+    },
+    "final-2": {
+      "enunciado": "Fictional case · 4 min. Add the digits of 98 and repeat on each result until only one digit remains. Before checking the record “9 + 8 = 17; 1 + 7 = 9; stop,” write your prediction. Which part fails first?",
+      "explicacion": "The first sum is 17 and has two digits, so continue. Then 1 + 7 is 8, not 9. Stopping at one digit is correct; changing that rule will not fix the sum. Wait until you finish the entire self-assessment before opening sources. Adapted from Michelle Manes, Mathematics for Elementary Teachers, Problem Bank 11 (https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), © 2018, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Added a solution to audit.",
+      "opciones": [
+        "Computing the first digit sum",
+        "Computing the second digit sum",
+        "Applying the rule for stopping"
+      ]
+    },
+    "final-3": {
+      "enunciado": "Fictional case · 9 min. A triangle has one box at each vertex and another midway along each side. Use 1 through 6 once each and make each side total 12. A proposal places 4, 5 and 6 clockwise at the vertices and puts 3, 1 and 2 respectively on the sides from 4 to 5, 5 to 6 and 6 to 4. Predict whether it works. Is checking the sums enough? Draw, check and use evidence to justify what you accept and what remains unproven.",
+      "explicacion": "Sums alone are insufficient: putting 4 in every box also gives 12 per side but repeats a digit. Count each vertex on two sides but just once in the inventory. Wait until you finish the entire self-assessment before opening sources. Adapted from Michelle Manes, Mathematics for Elementary Teachers, Problem Bank 21 (https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), © 2018, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Added a solution to audit.",
+      "respuesta_modelo": "I expect it to work. Around the edge I read 4, 3, 5, 1, 6, 2. Crossing each off the list from 1 to 6 uses every digit once. The sums are 4 + 3 + 5 = 12, 5 + 1 + 6 = 12 and 6 + 2 + 4 = 12. I accept this arrangement; I have not proved uniqueness."
+    }
+  }
+}

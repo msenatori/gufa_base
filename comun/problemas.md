@@ -1,0 +1,11 @@
+# Lista común de problemas
+
+Elegí un caso ficticio. Antes de programar, dibujá el plan y anotá en papel un caso usual, un límite y un intento de refutación con sus resultados previstos. Ejecutá recién entonces. Conservá las diferencias y explicá qué cambiaste y qué no cubren tus pruebas.
+
+1. **El contador.** Un visor muestra un entero no negativo en base cuatro. Cada posición vale cuatro veces la de su derecha y la última vale una unidad. Recibís una lista no vacía de cifras de 0 a 3, de mayor a menor valor posicional, sin ceros iniciales salvo el cero mismo. Devolvé en ese formato el número inmediatamente anterior y el siguiente, sin convertir a otra base. Para el anterior de cero devolvé una lista vacía.
+2. **La merienda.** Cada grupo reparte sus tartas por igual entre sus integrantes. Todas las tartas son del mismo tamaño y se pueden fraccionar. Recibís una lista no vacía de pares de enteros (tartas, personas), con cero o más tartas y al menos una persona por grupo. ¿En qué grupos recibe más cada persona? Devolvé todas las posiciones empatadas en el máximo, en orden de entrada, contando desde 1. Compará de forma exacta, sin redondear.
+3. **El cartel.** Recibís una lista no vacía de cifras de 0 a 9 y un entero k desde 0 hasta uno menos que la cantidad de cifras. Borrá exactamente k cifras sin cambiar el orden de las demás. Devolvé la lista que representa el mayor número posible. Conservá todos los ceros iniciales que queden.
+
+En Lógica podés representar las condiciones, en Pensamiento crítico discutir qué evidencia falta y en Escritura redactar una explicación reproducible. No se requiere haber cursado esas materias.
+
+> Traducciones y adaptaciones de Michelle Manes, *Mathematics for Elementary Teachers*, © 2018: [contador, problema 28](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank-2/), [merienda, problema 6](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank-4/) y [cartel, problema 42](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank-2/). Se cambiaron los contextos y se generalizaron las entradas y salidas. Originales y adaptaciones: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

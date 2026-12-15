@@ -14,7 +14,7 @@ En el sitio, una materia común aparece dentro de cada carrera que la usa, con s
 | Materia | Correlativas en la base | Se cursa junto con |
 |---|---|---|
 | `pensamiento-critico` · Pensamiento crítico y argumentación | ninguna | Escritura |
-| `programacion` · Programación y computación | ninguna | |
+| `programacion` · Resolución de problemas y programación | ninguna | |
 | `logica` · Lógica y matemática discreta | ninguna | |
 | `escritura` · Escritura y comunicación técnica | Pensamiento crítico | Pensamiento crítico |
 
@@ -29,6 +29,11 @@ En su `carrera.json`, la carrera nombra la materia como cualquier otra, con su n
 ```
 
 La carrera no copia la carpeta de la materia. Tiene que pedir las correlativas que la materia tiene en `base.json` (por ejemplo, si usa Escritura, también Pensamiento crítico, directa o a través de otra materia), y puede pedir más. El formato completo está en la app: [docs/materias-comunes.md](https://github.com/msenatori/gufa/blob/main/docs/materias-comunes.md).
+
+## Material común · Shared material
+
+- [Lista de problemas](comun/problemas.md) · [Problem list](comun/problemas.en.md)
+- [Anexo práctico para contribuir](comun/contribuir.md) · [Contribution practice](comun/contribuir.en.md)
 
 ## Cómo contribuir
 
