@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "En el caso ficticio de 17, completá tu razón para mantener el 7 cuando faltan 10. ¿Qué reparto se perdería?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Aparté uno, no el único. Si prohibiera otro, perdería 7 + 7 + 3.",
+      "explicacion": "Se perdería el pago de dos sietes y un tres: 7 + 7 + 3 = 17. Apartar el primer 7 deja 10 por cubrir y no prohíbe usar otro. En la clase 3, probá qué cambia al borrar un dato del recorrido.\n\nFuente: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y Abelson y Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptación: reservas."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "En un pedido ficticio de 26 apartaste dos sellos de 7. ¿Qué anotás ahora como resto?",
+      "tipo": "opcion",
+      "opciones": [
+        "14 centavos",
+        "19 centavos",
+        "12 centavos"
+      ],
+      "correcta": 2,
+      "explicacion": "Faltan 12: 26 − 7 − 7. El 14 mide lo apartado y 19 sería el resto tras un solo paso. En la clase 4, reconstruí un pago nuevo a partir de otro.\n\nFuente: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y Abelson y Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptación: resto."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "En tu dibujo de 17 llegaste a un resto de 3 y ya no usarás más sietes. ¿Qué pago informás al volver y por qué no alcanza con anotar «un 3»?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Informo un 3 y dos sietes: 3 + 7 + 7 = 17. El 3 solo completa el resto.",
+      "explicacion": "El pedido era de 17: al 3 del final hay que sumarle los dos sietes apartados. Dejar de usar sietes en el resto no borra las reservas anteriores. En la clase 4, reconstruí un pago nuevo a partir de otro.\n\nFuente: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y Abelson y Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptación: regreso."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Para los 20 del caso ficticio, reconstruí un reparto y justificá por qué no hay otro.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con cero, uno o dos sietes quedan 20, 13 o 6. Solo 6 admite treses: dos. Un tercer siete se pasa. El pago es 7 + 7 + 3 + 3.",
+      "explicacion": "Solo sirven dos sietes y dos treses: 14 + 6 = 20. Sin sietes o con uno quedan 20 o 13, no divisibles por 3. Tres sietes ya exceden 20. Así descartás las demás cantidades, no solo verificás la suma. En la clase 4, volvé a distinguir un ejemplo de una prueba que cubre todos los casos.\n\nFuente: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y Abelson y Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptación: cierre."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "En otro dibujo de esos 20, la primera decisión es reservar un 3 o no usar ninguno. ¿Qué resto tiene la rama que reservó uno?",
+      "tipo": "opcion",
+      "opciones": [
+        "17 centavos",
+        "13 centavos",
+        "20 centavos"
+      ],
+      "correcta": 0,
+      "explicacion": "Quedan 17 porque reservaste un 3. Restar 7 daría 13 y excluir el 3 dejaría 20; ninguna de esas fue tu decisión. En la clase 3, probá qué cambia al borrar un dato del recorrido.\n\nFuente: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y Abelson y Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptación: cambio de valor."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Dos hojas devuelven los mismos sellos en órdenes distintos. ¿Dónde buscarías una falla del dibujo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "En la primera separación de sus rutas: comprobaría si ese mismo reparto cumple las dos etiquetas.",
+      "explicacion": "Revisá la primera bifurcación donde difieren las rutas. Si las cantidades por valor son iguales, el mismo reparto pasó por ambas ramas. Mirar solo el total no permite detectar ese duplicado. En la clase 3, buscá dos rutas que el dibujo confunda.\n\nFuente: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y Abelson y Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptación: duplicados."
+    }
+  ]
+}

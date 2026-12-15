@@ -25,7 +25,8 @@
     {
       "numero": 2,
       "titulo": "Partir el problema",
-      "practica": "Descomponer el reparto de sellos en decisiones. Predecir casos chicos, dibujar las opciones y recomponer una solución."
+      "practica": "Descomponer el reparto de sellos en decisiones. Predecir casos chicos, dibujar las opciones y recomponer una solución.",
+      "carpeta": "02-partir-el-problema"
     },
     {
       "numero": 3,
