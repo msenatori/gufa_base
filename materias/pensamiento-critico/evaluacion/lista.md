@@ -1,6 +1,6 @@
 # Lista para cotejar Pensamiento crítico
 
-Es la rúbrica de la materia, escrita como casillas que se pueden observar. Se usa sin IA, después de responder un caso de [casos.md](casos.md), una práctica con un caso nuevo o el [examinador](examinador.md):
+Es la rúbrica de la materia, escrita como casillas que se pueden observar. Se usa después de responder un caso de [casos.md](casos.md), una práctica con un caso nuevo o el [examinador](examinador.md):
 
 - **Solo o sola:** a partir de lo que escribiste o grabaste.
 - **Con otra persona:** ella te da un caso que no viste y marca las casillas mientras respondés, o después con la grabación o el texto.
@@ -90,7 +90,7 @@ Destacado:
 
 ## De dónde sale
 
-- Los cinco criterios salen de la evaluación sin IA de [`materia.json`](../materia.json) (desarmar un argumento nuevo, identificar sus premisas y explicar si justifican la conclusión; explicar una decisión, predecir el efecto de un cambio y comprobarlo) y de sus contenidos (fuentes primarias y secundarias, sesgos de confirmación y anclaje, respuestas de un modelo plausibles pero falsas, cómo expresar incertidumbre).
+- Los cinco criterios salen de la evaluación final de [`materia.json`](../materia.json) (desarmar un argumento nuevo, identificar sus premisas y explicar si justifican la conclusión; explicar una decisión, predecir el efecto de un cambio y comprobarlo) y de sus contenidos (fuentes primarias y secundarias, sesgos de confirmación y anclaje, respuestas de un modelo plausibles pero falsas, cómo expresar incertidumbre).
 - Los tres niveles y la regla de calificar solo lo demostrado son los de las rúbricas de los desafíos ([DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), sección 5). Sobre la confiabilidad y la validez de las rúbricas, ver la revisión de Jonsson y Svingby (2007), [The use of scoring rubrics](https://doi.org/10.1016/j.edurev.2007.05.002), que también cita DESAFIOS.md en su sección 6.
 - Pedir la frase que prueba cada casilla y anotar la confianza antes de comparar responde a un riesgo: una lista propia sin evidencia puede dar falsa seguridad. Es la regla del kit de validación de [DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), sección 10.
 - La devolución por criterio, que dice qué faltó y qué repasar en lugar de dar solo una nota, sigue a Hattie y Timperley (2007), [The Power of Feedback](https://doi.org/10.3102/003465430298487).

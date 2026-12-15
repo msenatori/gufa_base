@@ -1,10 +1,10 @@
 ---
-original: 04bbeb4130c3
+original: a2a07a301b85
 ---
 
 # Checklist for Critical Thinking
 
-It is the subject's rubric, written as boxes you can observe. Use it without AI, after answering a case from [casos.en.md](casos.en.md), a practice with a new case or the [examiner](examinador.en.md):
+It is the subject's rubric, written as boxes you can observe. Use it after answering a case from [casos.en.md](casos.en.md), a practice with a new case or the [examiner](examinador.en.md):
 
 - **On your own:** from what you wrote or recorded.
 - **With someone else:** they give you a case you have not seen and tick the boxes while you answer, or afterwards from the recording or the text.
@@ -94,7 +94,7 @@ Outstanding:
 
 ## Where it comes from
 
-- The five criteria come from the assessment without AI in [`materia.json`](../materia.json) (take apart a new argument, identify its premises and explain whether they justify the conclusion; explain a decision, predict the effect of a change and check it) and from its contents (primary and secondary sources, confirmation and anchoring biases, plausible but false model answers, how to express uncertainty).
+- The five criteria come from the final assessment in [`materia.json`](../materia.json) (take apart a new argument, identify its premises and explain whether they justify the conclusion; explain a decision, predict the effect of a change and check it) and from its contents (primary and secondary sources, confirmation and anchoring biases, plausible but false model answers, how to express uncertainty).
 - The three levels and the rule of grading only what was demonstrated are those of the challenge rubrics ([DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), section 5). On the reliability and validity of rubrics, see the review by Jonsson and Svingby (2007), [The use of scoring rubrics](https://doi.org/10.1016/j.edurev.2007.05.002), which DESAFIOS.md also cites in section 6.
 - Asking for the sentence that proves each box and writing down your confidence before comparing answers a risk: a checklist of your own without evidence can give false confidence. It is the rule of the validation kit in [DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), section 10.
 - Feedback per criterion, saying what was missing and what to review instead of giving only a mark, follows Hattie and Timperley (2007), [The Power of Feedback](https://doi.org/10.3102/003465430298487).
