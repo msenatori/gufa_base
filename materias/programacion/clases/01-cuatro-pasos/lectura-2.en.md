@@ -1,5 +1,5 @@
 ---
-original: 5199a26e9819
+original: 0e454316c6a1
 ---
 # What does one mark count?
 
@@ -16,4 +16,4 @@ Compare the counts. If they differ, look for where a mark stopped representing w
 
 **Leave source links until after the final self-assessment: they contain other cases from this class.**
 
-> Adapted from Michelle Manes, [Mathematics for Elementary Teachers · Problem Bank 14](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), © 2018, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Added sheets, a drawing and a missing reason.
+> Adapted from Michelle Manes, [Mathematics for Elementary Teachers · Problem Bank 14](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), © 2018, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Added sheets, a drawing and a missing reason. The cases in check 2 also adapt problem 14 by changing group sizes and rules.

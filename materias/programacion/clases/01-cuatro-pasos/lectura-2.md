@@ -13,4 +13,4 @@ Compará ambos conteos. Si difieren, buscá en qué momento una marca dejó de r
 
 **Dejá los enlaces de las fuentes para después de la autoevaluación final: contienen otros casos de la clase.**
 
-> Traducción y adaptación de Michelle Manes, [Mathematics for Elementary Teachers · Problem Bank 14](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), © 2018, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Se agregaron hojas, dibujo y una razón para completar.
+> Traducción y adaptación de Michelle Manes, [Mathematics for Elementary Teachers · Problem Bank 14](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), © 2018, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Se agregaron hojas, dibujo y una razón para completar. Los casos del chequeo 2 también adaptan el problema 14: cambian el tamaño y las reglas de los grupos.

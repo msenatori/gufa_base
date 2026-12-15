@@ -9,22 +9,22 @@
     },
     {
       "id": "c2-2",
-      "enunciado": "En el festejo ficticio completo de 26 personas, ¿cuántas líneas nuevas aportaría el segundo punto sin repetir conexiones?",
+      "enunciado": "En otra fiesta ficticia, 10 personas se saludan una vez por pareja. Antes de comprobar, estimá el total. ¿Cuántos saludos hay?",
       "tipo": "opcion",
       "opciones": [
-        "25 líneas",
-        "23 líneas",
-        "24 líneas"
+        "90 saludos",
+        "55 saludos",
+        "45 saludos"
       ],
       "correcta": 2,
-      "explicacion": "De los 25 saludos del segundo, uno ya figura en el primero. Restar dos excluiría otra persona sin motivo."
+      "explicacion": "Contá solo las personas que faltan por saludar: 9 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1 = 45. Empezar en 10 incluiría saludos a uno mismo."
     },
     {
       "id": "c2-3",
-      "enunciado": "¿Qué suma usarías para revisar el total sin dividir por dos?",
+      "enunciado": "Dos equipos ficticios de 3 y 8 personas se saludan. Cada persona saluda una vez a cada integrante del otro equipo y a nadie del propio. Predecí el total y justificalo sin omisiones ni repeticiones.",
       "tipo": "abierta",
-      "respuesta_modelo": "Para las 26 personas sumo 25 + 24 + … + 1 + 0. Al juntar 25 con 0, 24 con 1 y así sucesivamente, quedan 13 pares de 25: 325 saludos.",
-      "explicacion": "Con tres puntos los aportes son 2, 1 y 0. En cualquier grupo contás cada conexión en el primer extremo que visitás. El dibujo chico ilustra la regla; por sí solo no prueba el total."
+      "respuesta_modelo": "Espero 24. Hago una fila por integrante del equipo chico y una columna por integrante del grande. Las 3 filas tienen 8 casillas cada una.",
+      "explicacion": "Cada saludo permitido ocupa una sola casilla y cada casilla corresponde a un saludo permitido. No hay casillas para compañeros de equipo."
     }
   ]
 }

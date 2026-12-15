@@ -1,5 +1,5 @@
 ---
-original: 1e1dc775f0c5
+original: a38a62e920af
 ---
 # A decision you can now defend
 
@@ -9,18 +9,20 @@ Retrieve your answer to the preliminary question and your distance attempt, incl
 
 ## Review with this course rubric · 14 min
 
-Only for A and B in the first final question, spend 7 min on each case. Mark each step on your sheet: **correct**, **incorrect**, **incomplete** or **not observable**. Underline the evidence or note what is missing. Do not add points.
+Apply the four steps only to A in the first final question (10 min). Mark each step on your sheet: **correct**, **incorrect**, **incomplete** or **not observable**. Underline the evidence or note what is missing. Do not add points.
 
 1. **Understand:** I named the unknown, the given, units and relevant relationships.
-2. **Plan:** before calculating I predicted the result and justified order, direction and operations.
+2. **Plan:** before calculating I predicted the sign or range and justified order, direction and operations.
 3. **Carry out:** I recorded intermediate calculations and respected operations, units and signs.
-4. **Look back:** I checked against the wording, sought a refutation and explained a limit.
+4. **Look back:** I checked against the wording, sought a refutation and explained a limit. I predicted and checked the change in A.
 
-Separate plan from arithmetic. Choosing addition where subtraction was needed affects the plan. Subtracting incorrectly in a well-chosen operation affects arithmetic. Do not recount a propagated error. A lone number leaves the plan unobservable.
+For B review only the signed arithmetic and check (4 min). When comparing the three chains, locate the given in each.
+
+In A separate plan from arithmetic. Choosing addition where subtraction was needed affects the plan. Subtracting incorrectly in a well-chosen operation affects arithmetic. Do not recount a propagated error. A lone number leaves the plan unobservable.
 
 ## Verification report · 10 min
 
-- I did this unaided… I consulted… For each result I expected… I observed… This rules out… It does not prove…
+- I did this unaided… I consulted… Where I made a prediction I expected… I observed… This rules out… It does not prove…
 - If I received help, including from an assistant when not allowed, I record what I requested, what suggestion I rejected and why, and how I checked what I accepted. No conversations or personal details.
 - I used to decide… The specific test that changed my decision was… Now I decide… If the result stayed the same, identify how your check changed.
 - Which problem would you like to investigate further and why? Answer if you like. Confidence and interest are personal notes without automatic scores.

@@ -6,18 +6,20 @@ Recuperá tu respuesta a la pregunta previa y el intento de distancias, incluida
 
 ## Revisá con esta rúbrica propia · 14 min
 
-Solo para A y B de la primera pregunta final, dedicá 7 min a cada caso. Marcá cada paso en tu hoja: **correcto**, **incorrecto**, **incompleto** o **no observable**. Subrayá la evidencia o indicá qué falta. No sumes puntos.
+Aplicá los cuatro pasos solo a A de la primera pregunta final (10 min). Marcá cada paso en tu hoja: **correcto**, **incorrecto**, **incompleto** o **no observable**. Subrayá la evidencia o indicá qué falta. No sumes puntos.
 
 1. **Entender:** nombré la incógnita, el dato conocido, las unidades y las relaciones relevantes.
-2. **Planear:** antes de calcular predije el resultado y justifiqué el orden, la dirección y las operaciones.
+2. **Planear:** antes de calcular predije el signo o rango y justifiqué el orden, la dirección y las operaciones.
 3. **Ejecutar:** dejé las cuentas intermedias y respeté operaciones, unidades y signos.
-4. **Mirar atrás:** contrasté con el enunciado, busqué una refutación y expliqué un límite.
+4. **Mirar atrás:** contrasté con el enunciado, busqué una refutación y expliqué un límite. Predije y comprobé el cambio en A.
 
-Separá plan de cálculo. Elegir sumar donde había que restar afecta el plan. Restar mal en una operación bien elegida afecta el cálculo. No vuelvas a contar un error arrastrado. Con un número suelto el plan no es observable.
+En B revisá solo el cálculo con signos y la comprobación (4 min). Al comparar las tres cadenas, ubicá el dato conocido en cada una.
+
+En A separá plan de cálculo. Elegir sumar donde había que restar afecta el plan. Restar mal en una operación bien elegida afecta el cálculo. No vuelvas a contar un error arrastrado. Con un número suelto el plan no es observable.
 
 ## Informe de verificación · 10 min
 
-- Hice sin ayuda… Consulté… Para cada resultado esperaba… Observé… Esto descarta… No demuestra…
+- Hice sin ayuda… Consulté… Donde hice una predicción esperaba… Observé… Esto descarta… No demuestra…
 - Si recibí ayuda, incluso de un asistente cuando no estaba permitido, dejo anotado qué pedí, qué sugerencia descarté y por qué, y cómo comprobé lo aceptado. Sin conversaciones ni datos personales.
 - Antes decidía… La prueba concreta que cambió mi decisión fue… Ahora decido… Si el resultado se mantuvo, señalá qué cambió en la forma de verificarlo.
 - ¿Qué problema te interesaría seguir investigando y por qué? Respondé si querés. La confianza y el interés son notas personales, sin puntaje automático.

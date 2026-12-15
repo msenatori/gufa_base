@@ -1,5 +1,5 @@
 {
-  "original": "f742a58af7a7",
+  "original": "89c969223809",
   "preguntas": {
     "c2-1": {
       "enunciado": "In the fictional celebration, complete the reason for halving and compute the total.",
@@ -7,18 +7,18 @@
       "respuesta_modelo": "Each high five leaves a mark on each of two sheets. There are 26 × 25 ÷ 2 = 325 high fives."
     },
     "c2-2": {
-      "enunciado": "For all 26 people at the fictional celebration, how many new lines would the second dot contribute without repeats?",
-      "explicacion": "One of the second person’s 25 greetings already appears at the first dot. Subtracting two would exclude someone else for no reason.",
+      "enunciado": "At another fictional party, 10 people greet each other once per pair. Estimate before checking. How many greetings are there?",
+      "explicacion": "Count only those still to be greeted: 9 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1 = 45. Starting at 10 includes self-greetings.",
       "opciones": [
-        "25 lines",
-        "23 lines",
-        "24 lines"
+        "90 greetings",
+        "55 greetings",
+        "45 greetings"
       ]
     },
     "c2-3": {
-      "enunciado": "What sum would check the total without halving?",
-      "explicacion": "With three dots the counts are 2, 1 and 0. For any group, count a connection at the first endpoint you visit. The small drawing illustrates the rule; it does not prove the total by itself.",
-      "respuesta_modelo": "For all 26 people I add 25 + 24 + … + 1 + 0. Pairing 25 with 0, 24 with 1 and so on gives 13 pairs of 25: 325 greetings."
+      "enunciado": "Two fictional teams of 3 and 8 exchange greetings. Each person greets each member of the other team once and nobody on their own team. Predict the total and justify it without omissions or repeats.",
+      "explicacion": "Every allowed greeting occupies exactly one cell and every cell represents an allowed greeting. There are no cells for teammates.",
+      "respuesta_modelo": "I expect 24. I make a row for each member of the smaller team and a column for each member of the larger one. Each of the 3 rows has 8 cells."
     }
   }
 }
