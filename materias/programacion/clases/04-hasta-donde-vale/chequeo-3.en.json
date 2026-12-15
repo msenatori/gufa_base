@@ -2,7 +2,7 @@
   "original": "a9a9e0c0f6bc",
   "preguntas": {
     "c3-1": {
-      "enunciado": "Fictional case. Go back to the report for 49. What decision did you make? Hand over the list you would defend and a proof that the order is closed.",
+      "enunciado": "Fictional case. Go back to the report for 49. What decision did you make? Hand over the list you would defend and a proof that the request is closed.",
       "respuesta_modelo": "I do not sign the original list. In the order (3s, 7s) they are (14, 1), (7, 4) and (0, 7). With zero to seven 7s, 49, 42, 35, 28, 21, 14, 7 and 0 are left. Only 42, 21 and 0 allow 3s.",
       "explicacion": "I would not sign the report. The payments for 49 are (14, 1), (7, 4) and (0, 7), in the order (3s, 7s). Every payment with a 3 goes back to 46 when you remove it, and the list for 46 was complete. The only payment without 3s uses seven 7s: ending with a remainder of zero also counts."
     },

@@ -13,7 +13,7 @@ Fictional case. Another office works with **5-cent and 8-cent** stamps. There ar
 | 31 | 3 | 2 |
 | 32 | 0 | 4 |
 
-> I add a 5-cent stamp to each envelope. I can repeat it because they do not run out. That way I reach every order from 28 on because…
+> I add a 5-cent stamp to each envelope. I can repeat it because they do not run out. That way I reach every request from 28 on because…
 
 Finish the last sentence on paper. **Availability is already explained.** A reason about the amounts is missing. It is not enough that you managed to pay a large one.
 

@@ -3,11 +3,11 @@ original: d0064540619b
 ---
 # How to review the five sheets
 
-Fictional cases. In the first four parts, each pair gives the 3s first and then the 7s. In each row you try zero, one, two and more 7s until the next one would exceed the order. The remainder has to be completable with 3s. **Zero works too.**
+Fictional cases. In the first four parts, each pair gives the 3s first and then the 7s. In each row you try zero, one, two and more 7s until the next one would exceed the request. The remainder has to be completable with 3s. **Zero works too.**
 
 ## 1. Another list from the counter
 
-| Order | Remainders by increasing number of 7s | Distributions |
+| Request | Remainders by increasing number of 7s | Distributions |
 |---|---|---|
 | 45 | 45, 38, 31, 24, 17, 10, 3 | (15, 0), (8, 3), (1, 6) |
 | 48 | 48, 41, 34, 27, 20, 13, 6 | (16, 0), (9, 3), (2, 6) |
@@ -18,7 +18,7 @@ A payment made only of 7s is precisely the one that cannot come from adding a 3.
 
 ## 2. Only mixed payments are accepted
 
-| Order | Mixed distribution | Setting one 3 and one 7 apart |
+| Request | Mixed distribution | Setting one 3 and one 7 apart |
 |---|---|---|
 | 22 | (5, 1) | 12 |
 | 23 | (3, 2) | 13 |
@@ -26,9 +26,9 @@ A payment made only of 7s is precisely the one that cannot come from adding a 3.
 
 From each start I add 3s. The three neighbors become 25, 26 and 27, and so on, without losing either of the two values. For 53 I start at 23 and add ten 3s: (13, 2), because 39 + 14 = 53. I did not claim it is the only mixed payment.
 
-Another proof: to each payment from 12 on I add one 3 and one 7. That gives me a mixed one for every amount from 22 on. If 21 had a mixed one, removing those pieces would leave 11. With zero or one 7, 11 or 4 are missing, which do not allow 3s; two 7s go over. The payments for 21 are (7, 0) and (0, 3). I reject the extension, not the ordinary payment.
+Another proof: to each payment from 12 on I add one 3 and one 7. That gives me a mixed one for every amount from 22 on. If 21 had a mixed one, removing those pieces would leave 11. With zero or one 7, 11 or 4 are left, which do not allow 3s; two 7s go over. The payments for 21 are (7, 0) and (0, 3). I reject the extension, not the ordinary payment.
 
-## 3. Two ways of preparing an order
+## 3. Two ways of preparing a request
 
 For 42 the remainders are 42, 35, 28, 21, 14, 7 and 0. The difference is in the last row:
 

@@ -5,7 +5,7 @@ original: 8854d251217b
 
 **Allowed help: none.** Fictional case. Whole 3-cent and 7-cent stamps with no limit, exact payment, order does not matter. A mixed payment uses both values. The notes are independent of each other. There are **three errors**.
 
-Before checking, write down your tentative verdicts (2 min). For each note, leave a calculation or a drawing that lets someone review it (10 min). For each error, mark the evidence that refutes it, correct it and compare it with a valid note that reasons in a similar way. Explain how far each proof goes (6 min). Before saving, anticipate what will match the solution. Open it after saving and write down the differences (2 min). If the block folded up, open it again.
+Before checking, write down your tentative verdicts (2 min). For each note, leave a calculation or a drawing that lets someone review it (10 min). For each error, mark the evidence that refutes it, correct it and compare it with a valid note that reasons in a similar way. Explain how far each proof goes (6 min). Before saving, anticipate what will match the solution. Open it after saving and write down the differences (2 min). If the block collapsed, expand it again.
 
 - **A.** For 55, I find three distributions when both values are required.
 - **B.** For 51, I find three distributions when both values are required.

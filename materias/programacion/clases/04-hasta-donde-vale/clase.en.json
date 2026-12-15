@@ -29,7 +29,7 @@
   "pasos": {
     "previa": {
       "titulo": "Your first decision (5 min)",
-      "texto": "Fictional case. You checked every calculation on a list someone gave you. The other person insists they wrote down every way of filling the order. Would you sign the report? Explain what test would make you change your decision."
+      "texto": "Fictional case. You checked every calculation on a list someone gave you. The other person insists they wrote down every way of filling the request. Would you sign the report? Explain what proof would make you change your decision."
     },
     "repaso": {
       "titulo": "Envelopes and turn numbers (5 min)"
@@ -50,7 +50,7 @@
       "titulo": "Another jump (4 min)"
     },
     "lectura-3": {
-      "titulo": "The order for 49 (6 min)"
+      "titulo": "The request for 49 (6 min)"
     },
     "chequeo-3": {
       "titulo": "The list from the counter (4 min)"

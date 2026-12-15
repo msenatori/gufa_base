@@ -17,7 +17,7 @@ The promise is this: **for every whole amount from 12 cents on there is at least
 
 **Why I can keep going.** I have three neighbors. Adding 3 to each one gives me the three neighbors that come right after. No gap opens between columns. Besides, the new stamp is always available. Those two reasons work for any column, not only for the ones I drew.
 
-**How I find a distant column.** For 29 I go back three at a time: 26, 23, 20, 17, 14. I start from two 7s and add five 3s: 14 + 15 = 29. With any order above 14, each step back brings me closer to the start. The first time I go down to 14 or less I cannot land below 12: I came from at least 15.
+**How I find a distant column.** For 29 I go back three at a time: 26, 23, 20, 17, 14. I start from two 7s and add five 3s: 14 + 15 = 29. With any request above 14, each step back brings me closer to the start. The first time I go down to 14 or less I cannot land below 12: I came from at least 15.
 
 That is looking back: returning to what was promised and checking that the reason is enough. If someone asks me for **every** way of paying, the table does not certify them. For 28 I can hand over four 7s or one 7 and seven 3s. They are two different payments even though the table has a single place for 28.
 
