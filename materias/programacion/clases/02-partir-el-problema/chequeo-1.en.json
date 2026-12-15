@@ -1,0 +1,24 @@
+{
+  "original": "23f8680a1f5c",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "In the fictional counter case, which note tells the two 10-cent handovers apart if the sequence matters?",
+      "opciones": [
+        "The postage amount",
+        "The total number of stamps",
+        "The value of the first stamp"
+      ],
+      "explicacion": "The value of the first stamp tells the records apart: 3 in one, 7 in the other. The total of 10 and the count of two pieces are the same. In class 3, look for two routes that the drawing confuses.\n\nSource: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) and Abelson and Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: order."
+    },
+    "c1-2": {
+      "enunciado": "With those stamps, someone proposes separating “uses some 3” from “uses some 7.” Show the flaw with one handover.",
+      "respuesta_modelo": "A 3 and a 7 would fall into both groups.",
+      "explicacion": "A 3 and a 7 fit both labels. Covering every case is not enough: that same payment would be counted twice. In class 3, look for two routes that the drawing confuses.\n\nSource: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) and Abelson and Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: labels."
+    },
+    "c1-3": {
+      "enunciado": "In the drawing for 10 there are two points with 10 left. What tells them apart?",
+      "respuesta_modelo": "At the start, 3 and 7 are allowed. In the branch with no 7, only the 3 is left.",
+      "explicacion": "At the start 3 and 7 are allowed; in the branch that excluded the 7 only the 3 is allowed. Both have 10 left, but only the first allows paying with a 3 and a 7. In class 3, test what changes when you erase a piece of data from the route.\n\nSource: Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) and Abelson and Sussman, [SICP §1.2.2](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: branches."
+    }
+  }
+}
