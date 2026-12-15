@@ -1,6 +1,9 @@
 ---
-original: bb041480fdc2
+original: 7b86e5cebc49
 ---
+
+# First unaided attempt (10 min)
+
 **No help.** Spend ten minutes on this fictional case. Do not view the opening or follow any links yet.
 
 Lin ran twice Diego’s distance. Diego went 300 m farther than Jada. Jada covered one third of Noah’s distance. Noah ran 1200 m. How many meters did Lin run?

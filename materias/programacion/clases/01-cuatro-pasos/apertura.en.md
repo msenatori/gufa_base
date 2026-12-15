@@ -1,7 +1,7 @@
 ---
-original: 485b8009bfc5
+original: 1a1b6e6c7b91
 ---
-# What stays on each bank?
+# What stays on each bank? (5 min)
 
 Fictional case. A, B, C and D are at one end of a dark bridge. They take 1, 3, 6 and 9 minutes respectively to cross. They have 19 minutes to reach the opposite bank. On every trip, in either direction, one or two people cross carrying the only torch. A pair takes as long as its slower member. The torch cannot be thrown.
 

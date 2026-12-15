@@ -1,7 +1,7 @@
 ---
-original: 73ea0be216dd
+original: b74e69b6ecf5
 ---
-# Where do you start?
+# Where do you start? (7 min)
 
 Fictional distance case. Return to the first mark on your sheet. If you began with Lin, did you have the distance to double? If you began with Noah, which sentence let you proceed? If you wrote no calculation, underline what you did know. In the opening you had to track what constrained the next move. The same applies here.
 

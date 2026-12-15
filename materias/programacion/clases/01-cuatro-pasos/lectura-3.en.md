@@ -1,7 +1,7 @@
 ---
-original: 67b5474b7f8a
+original: 666effbf908c
 ---
-# What makes two answers different?
+# What makes two answers different? (7 min)
 
 Fictional case. Pipe sections come in lengths of 6, 8 and 10 inches. Join exactly three without losing length at the joints. You may repeat lengths. How many distinct total lengths can you make?
 

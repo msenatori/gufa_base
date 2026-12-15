@@ -1,4 +1,4 @@
-# ¿Por dónde empezar?
+# ¿Por dónde empezar? (7 min)
 
 Caso ficticio de distancias. Volvé al primer trazo de tu hoja. Si empezaste por Lin, ¿ya tenías la distancia que ibas a duplicar? Si empezaste por Noah, ¿qué frase te permitió avanzar? Si no escribiste una cuenta, subrayá lo que sí sabías. En la apertura importaba seguir lo que condiciona el próximo movimiento. Acá también.
 

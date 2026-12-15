@@ -1,4 +1,4 @@
-# ¿Qué cuenta una marca?
+# ¿Qué cuenta una marca? (7 min)
 
 Caso ficticio. Después de un examen, 25 estudiantes y una persona que enseña chocan las palmas para festejar. Cada participante saluda así una vez a cada otra persona. Queremos contar los choques, no las manos.
 

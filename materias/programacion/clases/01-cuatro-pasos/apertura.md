@@ -1,4 +1,4 @@
-# ¿Qué queda en cada orilla?
+# ¿Qué queda en cada orilla? (5 min)
 
 Caso ficticio. A, B, C y D esperan junto a un puente a oscuras. Tardan respectivamente 1, 3, 6 y 9 minutos en cruzar. Tienen 19 minutos para llegar a la otra orilla. En cada viaje, de ida o vuelta, cruzan una o dos personas con la única antorcha. Una pareja tarda lo que tarda la persona más lenta. No se puede lanzar la antorcha.
 

@@ -1,7 +1,7 @@
 ---
-original: 0e454316c6a1
+original: 232d2b44cb14
 ---
-# What does one mark count?
+# What does one mark count? (7 min)
 
 Fictional case. After an exam, 25 students and one teacher celebrate with high fives. Everyone high-fives everyone else exactly once. We want to count high fives, not hands.
 

@@ -1,7 +1,7 @@
 ---
-original: bd047a0058a5
+original: 87e3d504ef9f
 ---
-# Would you sign this report?
+# Would you sign this report? (20 min)
 
 No help. Fictional report on the same stamps. There is **one reasoning error**. Before checking, note what you expect to reconstruct from each claim. For each of the six, write your verdict on paper with a calculation or reason supporting it. Identify the faulty step, give evidence refuting it and repair it without discarding sound work. Distinguish a false conclusion from one with insufficient support.
 

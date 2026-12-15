@@ -1,4 +1,4 @@
-# ¿Qué hace distintas a dos respuestas?
+# ¿Qué hace distintas a dos respuestas? (7 min)
 
 Caso ficticio. Hay tramos de caño de 6, 8 y 10 pulgadas. Uní exactamente tres, sin perder largo en las uniones. Podés repetir medidas. ¿Cuántos largos totales distintos podés obtener?
 

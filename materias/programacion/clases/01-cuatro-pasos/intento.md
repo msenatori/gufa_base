@@ -1,3 +1,5 @@
+# Primer intento sin ayuda (10 min)
+
 **Sin ayuda.** Dedicá diez minutos a este caso ficticio. No mires la apertura ni abras enlaces todavía.
 
 Lin corrió el doble que Diego. Diego recorrió 300 m más que Jada. Jada recorrió un tercio de lo que corrió Noah. Noah hizo 1200 m. ¿Cuántos metros corrió Lin?
