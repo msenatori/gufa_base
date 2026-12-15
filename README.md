@@ -14,7 +14,7 @@ En el sitio, una materia común aparece dentro de cada carrera que la usa, con s
 | Materia | Correlativas en la base | Se cursa junto con |
 |---|---|---|
 | `pensamiento-critico` · Pensamiento crítico y argumentación | ninguna | Escritura |
-| `programacion` · Programación y computación | ninguna | |
+| `programacion` · Resolución de problemas y programación | ninguna | |
 | `logica` · Lógica y matemática discreta | ninguna | |
 | `escritura` · Escritura y comunicación técnica | Pensamiento crítico | Pensamiento crítico |
 

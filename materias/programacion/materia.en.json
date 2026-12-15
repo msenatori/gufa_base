@@ -1,88 +1,94 @@
 {
-  "original": "7393a19189e1",
-  "titulo": "Programming and computing",
-  "objetivo": "Write and read small programs without help and understand what the machine does.",
+  "original": "1437e8b341b3",
+  "titulo": "Problem solving and programming",
+  "objetivo": "Solve problems and use code to express and check plans. Always predict by hand before checking. Spaced reviews of Logic and Critical thinking require no prior coursework.",
   "contenidos": [
-    "Types, control flow and functions in Python",
-    "Files and error handling in Python",
-    "Linux command line",
-    "Version control with Git",
-    "Basic data structures",
-    "Basics of C and memory: pointers and the stack",
-    "Automated tests"
+    "Block 1 · Classes 1–4, unplugged. Pólya: understand, plan, carry out and look back.",
+    "Block 2 · 5–7, unplugged. Paper algorithms, CS Unplugged and Bebras-style puzzles.",
+    "Block 3 · 8–9. Toy machine, hand traces and simulation.",
+    "Block 4 · 10–13. PRIMM: predict, run, investigate, modify and make. Read and reorder existing code before writing. Python limited to variables, if, loops, functions, lists and dictionaries.",
+    "Block 5 · 14–16. Boundary tests, debugging and integrative review."
   ],
-  "proyecto": "A log analyzer in Python with automated tests. Write both the program and the tests by hand before using any help. Publish the project in a repository with a verification report that details the evidence for each result. If you got help, state what you asked for, what you discarded and why, and how you checked what you accepted. It is reviewed by two peers who have already passed the subject.",
-  "evaluacion_sin_ia": "Without assistance, program on a machine and explain someone else's code line by line. In the oral exam without assistance, solve part of a randomly chosen challenge with a new instance, explain a decision, predict the effect of a change and check it. If at least two subjects have already been passed, the oral exam includes questions from two of them.",
+  "proyecto": "Without help, choose a problem from the shared list in gufa_base (comun/problemas.en.md): count greetings without repeating pairs, list distinct lengths using three pieces or make an amount with 3- and 7-cent stamps. Submit the plan and manual tests with predictions made before coding or receiving help, a short Python program and a look back: what changed, why and what limits remain. Include evidence for each test. If you received help, state what you asked for, what you rejected and why, and how you checked what you accepted. Two peers who passed the subject review it. To contribute outside class: optional local shell and Git rehearsal in comun/contribuir.en.md (create a file, record a version and review the diff).",
+  "evaluacion_sin_ia": "Without assistance, explain the plan, trace someone else’s code line by line by hand and write a variant. In the unassisted oral exam, solve part of a randomly chosen challenge with a new instance, justify a decision and predict the effect of a change before checking it. If you have passed at least two subjects, the oral exam includes questions from two of them.",
   "clases": {
     "1": {
-      "titulo": "The Linux terminal",
-      "practica": "Find how to move through directories in «Course Overview + The Shell» from The Missing Semester, in English. Locate and read local files or files from the first levels of OverTheWire Bandit."
+      "titulo": "Four steps for an unfamiliar problem",
+      "practica": "Solve puzzles with Pólya’s steps. Compare your first attempt with a test that could refute it."
     },
     "2": {
-      "titulo": "Files under version control",
-      "practica": "Consult «Version Control (Git)» from The Missing Semester, in English, to record your own notes on a local file exercise or a picoCTF General Skills challenge different from the ones in Introduction. Do not publish solutions."
+      "titulo": "Breaking a problem down",
+      "practica": "Break the stamp problem into decisions. Predict small cases, draw the options and put a solution together."
     },
     "3": {
-      "titulo": "What type each piece of data has",
-      "practica": "Identify the data types in «Functions, Variables» from CS50P, in English, and convert a numeric field of a fictional record in Python."
+      "titulo": "Which data matter",
+      "practica": "Draw a graph of routes in a Bebras-style puzzle. Remove one detail and look for two routes you can no longer tell apart. Logic review: points and connections."
     },
     "4": {
-      "titulo": "Decisions in the program",
-      "practica": "Review «Conditionals» from CS50P, in English, to classify entries by status and anticipate the output for an unknown value."
+      "titulo": "How far the answer holds",
+      "practica": "Return to stamps: justify the starting cases and how to reach others by adding a stamp (induction, Logic). In Critical thinking terms, distinguish evidence from a conjecture and identify what remains uncertain."
     },
     "5": {
-      "titulo": "Loops and counters",
-      "practica": "Find in «Loops» from CS50P, in English, how to go through a list. Count the entries and compare with the total counted by hand."
+      "titulo": "A robot that follows instructions literally",
+      "practica": "Write a paper route in the style of CS Unplugged. Predict the destination, follow each instruction with a token and fix an ambiguity."
     },
     "6": {
-      "titulo": "A function to read a line",
-      "practica": "Recognize parameters and return values in «Functions, Variables» from CS50P, in English. Separate reading the fields from counting."
+      "titulo": "Choosing and repeating",
+      "practica": "Express the route in pseudocode or a diagram: sequence, selection and repetition. Revisit the graph and mark where each path ends."
     },
     "7": {
-      "titulo": "Lists and dictionaries",
-      "practica": "Compare lists and dictionaries in «Loops» from CS50P, in English. Choose how to store the records and count occurrences by category."
+      "titulo": "Searching and sorting cards",
+      "practica": "Search a deck and sort it by insertion. Mark what stays sorted after each step (invariant) and what decreases until you stop. Review complexity with Logic: count comparisons when the deck doubles."
     },
     "8": {
-      "titulo": "A file from start to finish",
-      "practica": "Locate how lines are read in «File I/O» from CS50P, in English. Process a local file and repeat with an empty one."
+      "titulo": "A machine made of mailboxes",
+      "practica": "Follow instructions in Wellingborough’s Little Man Computer (wellingborough.github.io/LMC/). Before each step in the free software simulator, fill in a paper row: program counter, instruction, accumulator and memory change."
     },
     "9": {
-      "titulo": "Reading and format errors",
-      "practica": "Identify in «Exceptions» from CS50P, in English, how to tell errors apart. Decide what to report for a missing file and an incomplete line."
+      "titulo": "Which instruction comes next",
+      "practica": "Predict two traces by hand, one taking a branch and one falling through. Check against the simulator and explain the first difference. Recall the robot’s stopping condition."
     },
     "10": {
-      "titulo": "Automated tests in Python",
-      "practica": "Read «Unit Tests» from CS50P, in English, to recognize what a test checks. Write tests for a valid entry, an incomplete one and an empty one."
+      "titulo": "Tracing variables",
+      "practica": "Predict a trace of someone else’s Python and run it. Investigate which value changes, reorder mixed lines (Parsons), modify an assignment and create a variant. Compare with machine memory."
     },
     "11": {
-      "titulo": "First version of the analyzer",
-      "practica": "Review in «File I/O» from CS50P, in English, how fields are split. Integrate the reader and the counters by hand and run the tests without help."
+      "titulo": "Conditions as propositions",
+      "practica": "Reorder someone else’s if statement before writing another. Negate a compound condition using De Morgan’s laws and check the branches against a truth table (Logic)."
     },
     "12": {
-      "titulo": "A version that can be checked",
-      "practica": "Find how to identify a revision in «Version Control (Git)» from The Missing Semester, in English. Run the tests on a copy of the repository and associate the result with that version."
+      "titulo": "Loops and counters",
+      "practica": "Trace someone else’s count over a list, reorder the lines and modify it to count by category with a dictionary. Recall the card invariant and termination argument."
     },
     "13": {
-      "titulo": "What the machine does with a C program",
-      "practica": "Contrast the CS50x examples from weeks 1 and 6, in English. Compile a counter in C and compare the output with its Python version."
+      "titulo": "Breaking problems into functions",
+      "practica": "Reconstruct someone else’s function before splitting your own plan. Test each part by hand and then combine them. Review dependency graphs and the cost of scanning a list twice (Logic)."
     },
     "14": {
-      "titulo": "Addresses and pointers",
-      "practica": "Read «Pointers» from CS50x, in English, week 4. Draw where a variable is stored and what a pointer to it contains."
+      "titulo": "Tests that seek counterexamples",
+      "practica": "Question someone else’s code or a suggested solution (Critical thinking). Predict outputs at and around a boundary, seek a counterexample and note what remains untested."
     },
     "15": {
-      "titulo": "The call stack",
-      "practica": "Locate the stack in the CS50x memory diagram, in English, week 4. Follow two calls and write down when each local variable stops existing."
+      "titulo": "Debugging with hypotheses",
+      "practica": "Locate a planted bug: compare expected and actual traces halfway through the suspect interval and narrow it by halves. Record which hypothesis each case rules out and repeat after the fix."
     },
     "16": {
-      "titulo": "Integrative review",
-      "practica": "Identify in «Unit Tests» from CS50P, in English, what result is expected from a function and explain a failure in someone else's code. Interleave questions from all units with new cases and rehearse the oral exam without help with another instance."
+      "titulo": "Integrative review: a new problem",
+      "practica": "Without help, plan a new case, trace its program, expose a bug with tests and defend the fix. Revisit induction and complexity (Logic), evidence and uncertainty (Critical thinking). Predict a change before checking it."
     }
   },
   "desafios": {
-    "1": { "titulo": "Classify records from the terminal and save the changes in Git" },
-    "2": { "titulo": "Process a file with functions and handle errors" },
-    "3": { "titulo": "Verify a version of the analyzer with automated tests" },
-    "4": { "titulo": "Follow the pointers and the stack of a C program" }
+    "1": {
+      "titulo": "Solve and explain with Pólya"
+    },
+    "2": {
+      "titulo": "Trace the machine by hand"
+    },
+    "3": {
+      "titulo": "Predict and modify a program"
+    },
+    "4": {
+      "titulo": "Find a bug with tests"
+    }
   }
 }

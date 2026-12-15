@@ -1,5 +1,5 @@
 {
-  "original": "828b72e3ab8c",
+  "original": "8e7a1a9b0cff",
   "titulo": "GUFA common subjects",
   "descripcion": "The subjects that serve more than one program. Each program adds them to its plan at the step where they belong, and the progress someone makes in one of them counts in every program that uses it.",
   "materias": {
@@ -7,7 +7,7 @@
       "titulo": "Critical thinking and argumentation"
     },
     "programacion": {
-      "titulo": "Programming and computing"
+      "titulo": "Problem solving and programming"
     },
     "logica": {
       "titulo": "Logic and discrete mathematics"
