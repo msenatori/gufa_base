@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "En el festejo ficticio, completá la razón de dividir por dos y calculá el total.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Cada choque deja una marca en cada una de dos hojas. Hay 26 × 25 ÷ 2 = 325 choques.",
+      "explicacion": "No dividimos porque haya dos manos sino porque el registro duplica cada encuentro. Un registro por pareja no exigiría dividir."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "En el festejo ficticio completo de 26 personas, ¿cuántas líneas nuevas aportaría el segundo punto sin repetir conexiones?",
+      "tipo": "opcion",
+      "opciones": [
+        "25 líneas",
+        "23 líneas",
+        "24 líneas"
+      ],
+      "correcta": 2,
+      "explicacion": "De los 25 saludos del segundo, uno ya figura en el primero. Restar dos excluiría otra persona sin motivo."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "¿Qué suma usarías para revisar el total sin dividir por dos?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Para las 26 personas sumo 25 + 24 + … + 1 + 0. Al juntar 25 con 0, 24 con 1 y así sucesivamente, quedan 13 pares de 25: 325 saludos.",
+      "explicacion": "Con tres puntos los aportes son 2, 1 y 0. En cualquier grupo contás cada conexión en el primer extremo que visitás. El dibujo chico ilustra la regla; por sí solo no prueba el total."
+    }
+  ]
+}

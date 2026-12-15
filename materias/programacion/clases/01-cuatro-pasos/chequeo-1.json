@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Sin mirar, retomá la vía que elegiste en la apertura. ¿Qué restricción podría invalidar un movimiento que parece posible?",
+      "tipo": "abierta",
+      "respuesta_modelo": "En papel, no puedo duplicar la distancia de Noah para obtener la de Lin: el doble se aplica a Diego. En el video, necesito ubicar también el objeto para el próximo cruce.",
+      "explicacion": "Al seguir solo al protagonista se pierde una dependencia. Nombrá el dato o el objeto que necesitás antes de avanzar."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Distancias, caso ficticio. ¿Qué operación da directamente los metros de Diego?",
+      "tipo": "opcion",
+      "opciones": [
+        "Noah + 300 m",
+        "Jada + 300 m",
+        "Lin + 300 m"
+      ],
+      "correcta": 1,
+      "explicacion": "El número más accesible es el de Noah, pero el texto compara a Diego con Jada. Primero necesitás su distancia."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Si recuperás el dato inicial al volver por tus flechas, ¿qué podría seguir mal?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Pude haber aplicado los 300 m a otra persona y deshacer después esa misma operación.",
+      "explicacion": "Invertir una cuenta comprueba coherencia, no la lectura de la frase. Contrastá cada flecha con los nombres."
+    }
+  ]
+}

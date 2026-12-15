@@ -1,0 +1,24 @@
+{
+  "original": "f742a58af7a7",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "In the fictional celebration, complete the reason for halving and compute the total.",
+      "explicacion": "We divide because the record duplicates every meeting, not because there are two hands. One record per pair needs no division.",
+      "respuesta_modelo": "Each high five leaves a mark on each of two sheets. There are 26 × 25 ÷ 2 = 325 high fives."
+    },
+    "c2-2": {
+      "enunciado": "For all 26 people at the fictional celebration, how many new lines would the second dot contribute without repeats?",
+      "explicacion": "One of the second person’s 25 greetings already appears at the first dot. Subtracting two would exclude someone else for no reason.",
+      "opciones": [
+        "25 lines",
+        "23 lines",
+        "24 lines"
+      ]
+    },
+    "c2-3": {
+      "enunciado": "What sum would check the total without halving?",
+      "explicacion": "With three dots the counts are 2, 1 and 0. For any group, count a connection at the first endpoint you visit. The small drawing illustrates the rule; it does not prove the total by itself.",
+      "respuesta_modelo": "For all 26 people I add 25 + 24 + … + 1 + 0. Pairing 25 with 0, 24 with 1 and so on gives 13 pairs of 25: 325 greetings."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "original": "98fcb06fe21f",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "From memory, use your opening route. What constraint could invalidate a seemingly possible move?",
+      "explicacion": "Tracking only the main character loses a dependency. Name the value or object needed before proceeding.",
+      "respuesta_modelo": "On paper, doubling Noah’s distance cannot give Lin’s: the doubling applies to Diego. In the video, I also need to locate the object for the next crossing."
+    },
+    "c1-2": {
+      "enunciado": "Distances, fictional case. Which operation directly gives Diego’s distance?",
+      "explicacion": "Noah’s number is readily available, but the text compares Diego with Jada. You need her distance first.",
+      "opciones": [
+        "Noah + 300 m",
+        "Jada + 300 m",
+        "Lin + 300 m"
+      ]
+    },
+    "c1-3": {
+      "enunciado": "If reversing your arrows recovers the starting value, what could still be wrong?",
+      "explicacion": "Reversal checks consistency, not interpretation. Match each arrow to the names.",
+      "respuesta_modelo": "I might have applied the 300 m to the wrong person, then undone that very operation."
+    }
+  }
+}

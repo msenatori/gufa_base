@@ -17,7 +17,8 @@
     {
       "numero": 1,
       "titulo": "Cuatro pasos para un problema que no conocés",
-      "practica": "Resolver acertijos con los pasos de Pólya. Contrastar el primer intento con una prueba que podría refutarlo."
+      "practica": "Resolver acertijos con los pasos de Pólya. Contrastar el primer intento con una prueba que podría refutarlo.",
+      "carpeta": "01-cuatro-pasos"
     },
     {
       "numero": 2,

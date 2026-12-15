@@ -1,0 +1,72 @@
+{
+  "original": "8cd557cc58c0",
+  "titulo": "Four steps for an unfamiliar problem",
+  "objetivos": [
+    "Represent the givens and unknown without confusing narrative order with plan order.",
+    "Solve a puzzle in four steps and check the prediction against paper evidence.",
+    "Distinguish a flawed plan from a calculation error and justify a revision."
+  ],
+  "bibliografia": {
+    "puente": {
+      "para_que": "In English, to track positions in the opening."
+    },
+    "acertijos": {
+      "para_que": "After the final check: compare your starting points with 1.2."
+    },
+    "practica-im": {
+      "para_que": "After the final check: review the order in Problem 3."
+    },
+    "pasos": {
+      "para_que": "In English. After your attempt, compare your decisions with the four steps at the start."
+    },
+    "banco": {
+      "para_que": "In English. Open only after the final check to compare your records with Problems 6, 11, 14, 15, 19, 20 and 21."
+    },
+    "polya": {
+      "para_que": "In English. After class, explore Pólya’s approach in the publisher’s overview."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "On paper without help or sources · 5 min",
+      "texto": "What do you do first when a problem looks unlike anything you have seen?"
+    },
+    "intento": {
+      "titulo": "First unaided attempt · 10 min"
+    },
+    "apertura": {
+      "titulo": "What moves · 5 min",
+      "para_que": "On paper, reread the distances and circle a relationship you cannot omit. Video option under review: in the full video, pause at 2 min and track the people and the object they need. Either way, note which constraint determines your first move and what ignoring it would cost."
+    },
+    "lectura": {
+      "titulo": "Choosing a starting point · 7 min"
+    },
+    "chequeo-1": {
+      "titulo": "From memory · 3 min"
+    },
+    "lectura-2": {
+      "titulo": "A missing reason · 7 min"
+    },
+    "chequeo-2": {
+      "titulo": "From memory · 3 min"
+    },
+    "lectura-3": {
+      "titulo": "Your own decision · 7 min"
+    },
+    "chequeo-3": {
+      "titulo": "From memory · 3 min"
+    },
+    "practica": {
+      "titulo": "Coins and stamps · 165 min"
+    },
+    "error": {
+      "titulo": "Review an argument · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 35 min"
+    },
+    "entrega": {
+      "titulo": "Your decision and the test · 30 min"
+    }
+  }
+}
