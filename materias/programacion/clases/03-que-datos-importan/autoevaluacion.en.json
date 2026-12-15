@@ -1,0 +1,24 @@
+{
+  "original": "8d44cb4940f9",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Fictional case. Of 52 different cards, 26 are red and 12 are face cards. There are 6 red face cards. A card is accepted if it is red, a face card or both. How many different cards qualify? Before choosing, write down what you would count only once. (6 min)",
+      "opciones": [
+        "38 cards",
+        "32 cards",
+        "26 cards"
+      ],
+      "explicacion": "32 qualify. Take the 26 red cards and add the 6 face cards that are not red. Adding 12 counts the red face cards twice; stopping at 26 loses the other face cards. In class 4, check whether two lists of payments overlap.\n\nSource: [Levin ©2013–2017, §1.1](https://discrete.openmathbooks.org/dmoi2/sec_counting-addmult.html#p-483) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: inclusion criterion."
+    },
+    "final-2": {
+      "enunciado": "Fictional case. Five people pass a note along between mutual friends. Al and Cam are friends; so are Bob and Dan. Euler is friends with the other four. There are no other friendships. It was recorded that the note left Al and reached Bob in three passes, without repeating people. Can you tell whether it went through Cam? Draw the network and justify with complete records that meet every condition. Say what you would keep to settle only that doubt. (12 min)",
+      "respuesta_modelo": "You cannot tell. Compare Al–Cam–Euler–Bob with Al–Euler–Dan–Bob. I would keep a mark for passing through Cam.",
+      "explicacion": "No. The six lines are Al–Cam, Bob–Dan and the four that join Euler with each other person. Al–Cam–Euler–Bob includes Cam; Al–Euler–Dan–Bob does not. Both use three passes and four different people. It is enough to keep whether Cam received the note. Showing one possible route is not enough, and neither is using one with two passes. In class 4, keep the total fixed and test whether a condition tells two distributions apart.\n\nSource: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: Example 4.0.1 with passes of a note."
+    },
+    "final-3": {
+      "enunciado": "Fictional case. There are 9 different shirts and 5 different pairs of pants. Any shirt goes with any pair of pants. An outfit has exactly one item of each kind. Someone says there are 14 outfits because they counted all the items. Would you accept the report? Choose how to check it and justify that no outfit is missing or repeated. (7 min)",
+      "respuesta_modelo": "I do not accept 14: it counts single items. I make a table with 9 rows, one per shirt, and 5 columns, one per pair of pants. Each cell gives an outfit and each outfit takes up a single cell because its two items fix the row and the column. That way I count the 45 with no omissions or repetitions.",
+      "explicacion": "No. There are 45 outfits. I make one row per shirt and one column per pair of pants. Each crossing gives an outfit and each outfit determines a single row and a single column. Fourteen counts single items, not combinations. A sample of outfits does not justify the total. In class 4, choose how to prove that your plan covers every required case.\n\nSource: [Levin ©2013–2017, §1.1](https://discrete.openmathbooks.org/dmoi2/sec_counting-addmult.html#p-483) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: an audit of outfits."
+    }
+  }
+}

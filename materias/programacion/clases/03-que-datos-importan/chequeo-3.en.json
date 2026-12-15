@@ -1,0 +1,28 @@
+{
+  "original": "1bf6f4f17b73",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. Only the areas in order are kept: J,N,I. The available bridges are b between N and I, e between J and N, and a between I and N. Which piece of data can be confirmed?",
+      "opciones": [
+        "The use of e",
+        "The use of b",
+        "The use of a"
+      ],
+      "explicacion": "The first crossing forces the use of e. For the second, both a and b work. In class 4, check whether a remainder forces the choice of a stamp value.\n\nSource: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: partial identification."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. The notebook keeps only J,S,J. Between J and S there is a single two-way bridge, f. Repeating is allowed. Is the copy enough to know whether the same bridge was used twice? Justify your decision.",
+      "respuesta_modelo": "Yes, f was repeated. To go from J to S and to come back from S to J you have to cross by f. The only possible list is f,f.",
+      "explicacion": "Yes. The first crossing requires f and so does the way back, so only f,f fits. What settles it is not coming back to the start, but that there is no other bridge for that stretch. In class 4, check which restriction forces the use of a stamp value.\n\nSource: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: there and back over a single connection."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. In a network of areas, L and M are each connected to both P and Q. The records of two trips are L,P,M and L,Q,M. Which piece of data tells them apart?",
+      "opciones": [
+        "Third area",
+        "Second area",
+        "First area"
+      ],
+      "explicacion": "The second area is P in one trip and Q in the other. Both start at L and end at M. In class 4, compare two distributions with the same total and look for the choice that separates them.\n\nSource: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: Example 4.0.2 reduced to four areas; comparison of records."
+    }
+  }
+}
