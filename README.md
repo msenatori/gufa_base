@@ -37,6 +37,7 @@ Cualquiera puede sumar o mejorar una clase, un laboratorio o un desafío de esta
 - [COMO-ARMAR-UNA-CLASE.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/COMO-ARMAR-UNA-CLASE.md): la forma de una clase, qué controla el validador y qué mira una persona.
 - [DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md): qué es un desafío, cómo se arma y cómo se corrige.
 - [Idiomas](https://github.com/msenatori/gufa/blob/main/docs/idiomas.md): cada traducción va al lado de su original y anota de qué versión sale.
+- **Evaluación de cada materia**: en `materias/<id>/evaluacion/` van un examinador para pegar en el asistente propio, la misma rúbrica como lista de casillas y un banco de verdadero o falso. El modelo es [el de Pensamiento crítico](materias/pensamiento-critico/evaluacion/README.md).
 
 Lo que cambia acá:
 

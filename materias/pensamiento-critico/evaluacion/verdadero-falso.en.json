@@ -1,0 +1,455 @@
+{
+  "original": "28153061e8cc",
+  "preguntas": {
+    "vf-rec-01": {
+      "enunciado": "“It rained all night, so the pitch will be muddy; therefore the match is called off.” The final conclusion is “the pitch will be muddy”.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "That is an intermediate conclusion: it follows from the rain and serves as a premise for the final one, “the match is called off”. Class 2."
+    },
+    "vf-rec-02": {
+      "enunciado": "“Juan is a doctor, so he knows about nutrition.” One implicit premise is that doctors know about nutrition.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Without that premise, “is a doctor” does not lead to “knows about nutrition”. The argument takes it for granted, and it is exactly the one to check. Class 2."
+    },
+    "vf-rec-03": {
+      "enunciado": "“The manager signed the report, therefore it is correct.” This argument has no implicit premises: everything it needs is stated.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It assumes that whatever the manager signs is correct. That premise is unstated, and it is the weak one. Class 2."
+    },
+    "vf-rec-04": {
+      "enunciado": "In “The temperature dropped, and that is why the pipe froze”, “the temperature dropped” works as a premise.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It is the reason given, and “the pipe froze” is what the speaker wants to support. Class 2."
+    },
+    "vf-rec-05": {
+      "enunciado": "“If the server responds, the network works. The network works. So the server responds.” To reconstruct this argument it is enough to copy the three sentences in order, without marking the conclusion.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Reconstructing means separating premises from the conclusion. Without marking the conclusion you cannot judge whether it follows (here it does not). Classes 2 and 3."
+    },
+    "vf-rec-06": {
+      "enunciado": "A rhetorical question such as “Who is going to trust someone who showed up late?” can work as a premise or a conclusion of an argument.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It asserts something without stating it as a claim: “nobody should trust someone who showed up late”. When reconstructing, rewrite it that way. Class 2."
+    },
+    "vf-rec-07": {
+      "enunciado": "“Sales went up after the campaign. So the campaign worked.” The implicit premise is that sales went up.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "That is stated: it is an explicit premise. The implicit one is that what happens after the campaign was caused by it, or that nothing else changed. Class 2."
+    },
+    "vf-rec-08": {
+      "enunciado": "Finding the implicit premise tells you what needs checking, because the argument depends on it even though it does not state it.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "What is not said does not get questioned, and it is often the weakest part of the argument. Class 2."
+    },
+    "vf-rec-09": {
+      "enunciado": "“All new employees received the training. Ana is new.” These two premises are enough to conclude that Ana received the training.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If both premises are true, the conclusion cannot be false: it follows. Whether the premises are true is a separate check. Classes 2 and 3."
+    },
+    "vf-rec-10": {
+      "enunciado": "“Three players are missing, therefore there are no substitutes; therefore we should ask for a postponement.” Both parts that start with “therefore” are final conclusions.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "“There are no substitutes” is intermediate: it follows from the absences and supports the final one, “we should ask for a postponement”. Class 2."
+    },
+    "vf-jus-01": {
+      "enunciado": "An argument can have a conclusion that follows from its premises and still have a false premise.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Whether the conclusion follows is one question; whether the premises are true is another. Both need checking. Class 3."
+    },
+    "vf-jus-02": {
+      "enunciado": "If all the premises of an argument are true, the conclusion is justified.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The premises can be true and the conclusion still not follow from them, as in “it rains on Tuesdays; today is Tuesday; so it will rain tomorrow”. Class 3."
+    },
+    "vf-jus-03": {
+      "enunciado": "“The councillor proposes lowering the speed limit, but she crashes her car all the time, so the proposal is bad.” This attacks the person instead of her argument.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "How the councillor drives says nothing about whether a lower speed limit works. It is an attack on the person (ad hominem). Class 3."
+    },
+    "vf-jus-04": {
+      "enunciado": "“Three customers complained about the new product, so the new product is worse than the old one.” If the three complaints are real, the conclusion is well justified.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Real complaints are not enough: we do not know how many customers use it or how many complaints the old one had. It generalises from too few cases. Class 3."
+    },
+    "vf-jus-05": {
+      "enunciado": "A single well-built counterexample is enough: it shows that the conclusion does not follow from the premises.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If there is a case with the same premises true and the conclusion false, the premises do not guarantee the conclusion. Class 3."
+    },
+    "vf-jus-06": {
+      "enunciado": "“If it rains, the street gets wet. The street is wet. So it rained.” The conclusion follows from the premises.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The street can be wet for another reason (a street cleaner, a leak). It is affirming the consequent. Class 3."
+    },
+    "vf-jus-07": {
+      "enunciado": "“Either we close the shop or we go bankrupt.” If there are other options, such as shorter hours or moving, the argument presents a false dilemma.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It presents two ways out as if they were the only ones. Class 3."
+    },
+    "vf-jus-08": {
+      "enunciado": "If the conclusion of an argument is true, that shows the argument is good.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "You can reach something true with bad reasons. You assess the path, not only where it ends. Class 3."
+    },
+    "vf-jus-09": {
+      "enunciado": "“Since we started using the new system there are fewer errors, so the system reduced the errors.” For the conclusion to follow, other changes in the same period must be ruled out.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If something else changed in the same period (more staff, less work), it could explain the drop. Classes 3 and 7."
+    },
+    "vf-jus-10": {
+      "enunciado": "“Nobody has shown that the method does not work, so it works.” The lack of evidence against it supports the conclusion.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "No evidence against is not evidence for. It is an appeal to ignorance. Class 3."
+    },
+    "vf-evi-01": {
+      "enunciado": "To answer “what time did the service go down?”, the system's technical log is a primary source.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It was produced when the event happened, with no intermediary. Class 4."
+    },
+    "vf-evi-02": {
+      "enunciado": "A news article that reports what the company said is a primary source for knowing what time the service went down.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "For that question it is secondary: it relays what someone else reported. It would be primary for knowing what that newspaper published. Class 4."
+    },
+    "vf-evi-03": {
+      "enunciado": "The same source can be primary for one question and secondary for another.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Primary or secondary depends on the question being asked, not only on the source. Class 4."
+    },
+    "vf-evi-04": {
+      "enunciado": "“The new schedule starts at 8” and “the new schedule is more convenient” are equally verifiable claims.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The first is checked with a fact. The second is a judgement: you would have to define “convenient” and for whom before measuring it. Class 1."
+    },
+    "vf-evi-05": {
+      "enunciado": "If a claim rests on a single testimony with nothing contradicting it, it is more accurate to call it probable or say data are missing than to call it confirmed.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "One unchecked testimony does not confirm. Saying how much certainty the evidence gives is part of the answer. Class 12."
+    },
+    "vf-evi-06": {
+      "enunciado": "If many web pages repeat the same figure, it is confirmed, even if they all copied it from the same article.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "If they all come from the same article, there is one source repeated. You need to find the origin. Classes 4 and 11."
+    },
+    "vf-evi-07": {
+      "enunciado": "When assessing a claim, it helps to say in advance what evidence would rule it out.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "That way you know what to look for and do not bend the conclusion to whatever turns up. Classes 13 and 14."
+    },
+    "vf-evi-08": {
+      "enunciado": "A timeline with times taken from logs proves the order of events better than a witness's memory days later.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The log was written at the time. Memory is rebuilt and can mix up the order. Class 6."
+    },
+    "vf-evi-09": {
+      "enunciado": "If the primary source does not mention an event, that shows the event did not happen.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "“Not recorded” is not “did not happen”. The source may simply not have recorded it. Classes 6 and 14."
+    },
+    "vf-evi-10": {
+      "enunciado": "“The update may have caused the outage” expresses more certainty than “the update caused the outage”.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It is the other way round: “may have” marks a possible explanation, not a proven cause. Class 12."
+    },
+    "vf-ses-01": {
+      "enunciado": "Looking only for data that confirm your first explanation of a problem is an example of confirmation bias.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Confirmation bias means seeking, remembering or weighting more what matches what you already believe. Class 8."
+    },
+    "vf-ses-02": {
+      "enunciado": "A shop shows “was $10,000, now $6,000”. If that makes $6,000 seem cheap without comparing other shops, there is an anchoring effect.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The first number acts as a reference point and pulls the judgement towards it. Class 9."
+    },
+    "vf-ses-03": {
+      "enunciado": "If an AI model's answer cites authors, dates and precise figures, you can accept it without checking.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Precise details make an answer sound credible, but a model can make them up. Check them against the source. Classes 10 and 11."
+    },
+    "vf-ses-04": {
+      "enunciado": "Anchoring bias means remembering best whatever you read last.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Anchoring is staying tied to a first value or reference point when estimating or deciding. Class 9."
+    },
+    "vf-ses-05": {
+      "enunciado": "To check a quotation a model gave you, it is enough to ask the same model whether the quotation is real.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The model may simply repeat the claim. Check it in the original source. Class 11."
+    },
+    "vf-ses-06": {
+      "enunciado": "Deliberately looking for the evidence that would refute your own hypothesis helps counter confirmation bias.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It forces you to look at what the bias tends to leave out. Class 8."
+    },
+    "vf-ses-07": {
+      "enunciado": "An answer can sound confident and be well written and still be false: being convincing and being true are assessed separately.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Plausibility is not truthfulness. Class 10."
+    },
+    "vf-ses-08": {
+      "enunciado": "If an early impact estimate turned out to be exaggerated, correcting it with the final report is falling for anchoring.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "It is the opposite: anchoring would be staying close to the early figure despite the report. Class 9."
+    },
+    "vf-ses-09": {
+      "enunciado": "Knowing that confirmation bias exists is enough to avoid it.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Knowing about it does not switch it off. You need concrete practices, such as looking for the evidence against. Class 8."
+    },
+    "vf-ses-10": {
+      "enunciado": "When checking a model's answer, it is best to start with the claims the conclusion depends on.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "An error in those claims changes the conclusion. A wrong side detail matters less. Classes 10 and 11."
+    },
+    "vf-dec-01": {
+      "enunciado": "Writing the prediction down before seeing the result keeps you from adjusting the explanation to what happened.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "After seeing the result, any explanation looks obvious. A prediction written beforehand can be tested. Class 13."
+    },
+    "vf-dec-02": {
+      "enunciado": "If a prediction fails, that shows the decision made earlier was bad.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The decision may have been reasonable with the data available. The miss tells you which assumption to revisit, not that deciding that way was wrong. Class 15."
+    },
+    "vf-dec-03": {
+      "enunciado": "A team won 3 of 4 matches with a new formation. That is enough to predict confidently that it will win the next one.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Four matches are few and we do not know who the opponents were. You can predict with low confidence, not with certainty. Classes 12 and 13."
+    },
+    "vf-dec-04": {
+      "enunciado": "When a condition in the case changes, a good prediction states the expected result and the data it rests on.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "That way it can be checked afterwards to see which part of the reasoning failed or held. Class 13."
+    },
+    "vf-dec-05": {
+      "enunciado": "If a prediction comes true, the explanation behind it is proven.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Other explanations may predict the same thing. A hit supports the explanation but does not prove it. Class 15."
+    },
+    "vf-dec-06": {
+      "enunciado": "If two situations differ in only one condition and the result changes, that is better evidence that the condition matters than comparing situations that differ in many ways.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "With only one difference there are fewer possible explanations for the change. Class 7."
+    },
+    "vf-dec-07": {
+      "enunciado": "A decision made with little data can be reasonable if it states how much confidence it carries and what evidence would change it.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Sometimes you have to decide before you have everything. What makes it reasonable is not presenting it as more certain than it is. Classes 12 and 15."
+    },
+    "vf-dec-08": {
+      "enunciado": "“Complaints fell from 40 to 30 a week after the change.” This proves the change reduced complaints.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "We still need to know whether complaints were already falling, whether something else changed, or whether it was an unusual week. Classes 3 and 7."
+    },
+    "vf-dec-09": {
+      "enunciado": "If, when you check, the result does not match the prediction, that shows some assumption failed, and it is better to explain which one than to discard the data.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "The mismatching result is the one that teaches most. Discarding it is a form of confirmation bias. Classes 8 and 15."
+    },
+    "vf-dec-10": {
+      "enunciado": "To choose between two suppliers, comparing only the month in which one of them had its best result is a fair comparison.",
+      "opciones": [
+        "True",
+        "False",
+        "I don't know"
+      ],
+      "explicacion": "Picking one supplier's best month favours that supplier. Compare the same period for both. Class 7."
+    }
+  }
+}
