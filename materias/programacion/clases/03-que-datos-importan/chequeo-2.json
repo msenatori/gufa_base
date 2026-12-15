@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Desde S hay dos puentes c y d hasta I. De I a J solo está g. Completá la razón pendiente: ¿qué tienen en común c,g y d,g y por qué la lista de zonas no dice si se usó c?",
+      "tipo": "abierta",
+      "respuesta_modelo": "La copia S,I,J corresponde a ambos recorridos.",
+      "explicacion": "Los dos dejan S,I,J. La primera transición admite c o d y el final por g es el mismo, así que no queda una señal que distinga el uso de c. Una llegada compartida no bastaba: había que comparar toda la lista visible. En la clase 4, buscá dos pagos del mismo total que respondan distinto a una condición.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: dos registros."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Entre N e I están a y b; entre I y S, c y d. Se puede repetir. Solo quedó N,I,S. ¿Cuántas listas de puentes encajan?",
+      "tipo": "opcion",
+      "opciones": [
+        "2 listas",
+        "3 listas",
+        "4 listas"
+      ],
+      "correcta": 2,
+      "explicacion": "Son cuatro: a,c; a,d; b,c; b,d. Elegir el primero no fija el segundo. En la clase 4, separá los pagos por cantidad de sietes antes de afirmar que no falta ninguno.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: reconstrucción."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Entre J y S solo está f; entre I y J solo está g. Para la copia I,J,S, ¿qué orden de puentes se recupera?",
+      "tipo": "opcion",
+      "opciones": [
+        "f, g",
+        "g, g",
+        "g, f"
+      ],
+      "correcta": 2,
+      "explicacion": "Se recupera g, f: cada par sucesivo fija una única línea. Empezar con f no sale de I y repetir g volvería a I. En la clase 4, comprobá cuándo las condiciones fuerzan un único pago.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: cruces únicos."
+    }
+  ]
+}

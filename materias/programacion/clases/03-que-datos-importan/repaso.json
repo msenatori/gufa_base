@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Para pagar 36 centavos exactos con sellos de 3 y 7, sin límite, piden todos los repartos sin distinguir el orden. Alguien presenta doce de 3 y da por cerrado el trabajo. Elegí cómo revisar el informe y defendé tu elección. ¿Aceptarías el cierre? Mostrá una prueba y explicá qué demuestra la suma presentada. (2 min)",
+      "tipo": "abierta",
+      "respuesta_modelo": "Revisaría el pedido de todos los repartos. Doce treses dan 36, pero eso solo prueba que existe un pago. Rechazo el cierre: cinco treses y tres sietes dan 15 + 21 = 36 y no figuran.",
+      "explicacion": "Revisaría si cubrió todas las posibilidades. La cuenta da 36, pero cinco de 3 y tres de 7 también: 15 + 21 = 36. Rechazo el cierre. Volvé al pedido antes de repetir la suma. Con cero a cinco sietes quedan 36, 29, 22, 15, 8 y 1; solo 36 y 15 se cubren con treses. En la clase 4, decidí si una prueba alcanza para todos los importes prometidos.\n\nFuente: [Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y [Abelson y Sussman, con J. Sussman; adaptación de Henz y Wrigstad con J. Sussman, Counting change](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: importe y control de cobertura."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Para pagar 34 centavos exactos con sellos de 3 y 7, sin límite ni vuelto, ya apartaste uno de 7. Dos notas dicen «faltan 27». Una permite seguir con ambos valores y la otra solo con treses. ¿Se pueden fusionar si hay que saber qué sello está permitido poner ahora? Probá tu decisión con un solo paso, sin terminar el pago. (2 min)",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Si agrego un 7, quedan 20. Ese paso está permitido en la primera nota y prohibido en la segunda, aunque ambas parten del mismo saldo.",
+      "explicacion": "No se pueden fusionar. Desde 27, pasar a 20 con un 7 está permitido solo en la primera nota. Pasar a 24 con un 3 sirve en ambas, pero esa coincidencia no recupera el permiso perdido. En la clase 4, revisá qué condición debe seguir cumpliéndose al agregar un sello.\n\nFuente: [Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y [Abelson y Sussman, con J. Sussman; adaptación de Henz y Wrigstad con J. Sussman, Counting change](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: importe y permisos."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Escribís los enteros positivos de menor a mayor, sin dejar huecos en cada fila. Los múltiplos de 3 van arriba y los demás abajo. ¿Qué número queda justo a la derecha de 101 en la fila de abajo? (1 min)",
+      "tipo": "opcion",
+      "opciones": [
+        "103",
+        "102",
+        "104"
+      ],
+      "correcta": 0,
+      "explicacion": "El 103. El 102 va arriba porque es 3 × 34. El 103 va abajo y aparece antes que el 104. El siguiente entero no siempre ocupa el siguiente lugar de la fila. En la clase 4, comprobá si el paso que proponés llega al siguiente caso que necesitás.\n\nFuente: [Manes ©2018, Problem Bank 12](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: regla verbal y nuevo punto de partida."
+    }
+  ]
+}

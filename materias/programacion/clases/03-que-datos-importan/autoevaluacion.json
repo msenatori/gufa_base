@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. De 52 cartas distintas, 26 son rojas y 12 son figuras. Hay 6 figuras rojas. Se admite una carta si es roja, figura o ambas cosas. ¿Cuántas cartas distintas sirven? Antes de elegir, anotá qué contarías una sola vez. (6 min)",
+      "tipo": "opcion",
+      "opciones": [
+        "38 cartas",
+        "32 cartas",
+        "26 cartas"
+      ],
+      "correcta": 1,
+      "explicacion": "Sirven 32. Tomá las 26 rojas y agregá las 6 figuras no rojas. Sumar 12 cuenta dos veces las figuras rojas; quedarse con 26 pierde las otras figuras. En la clase 4, comprobá si dos listas de pagos se superponen.\n\nFuente: [Levin ©2013–2017, §1.1](https://discrete.openmathbooks.org/dmoi2/sec_counting-addmult.html#p-483) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: criterio de inclusión."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. Cinco personas se pasan una nota entre amistades mutuas. Al y Cam son amigos; Bob y Dan también. Euler es amigo de los otros cuatro. No hay más amistades. Quedó anotado que la nota salió de Al y llegó a Bob en tres pases, sin repetir personas. ¿Se puede saber si pasó por Cam? Dibujá la red y justificá con registros completos que respeten todas las condiciones. Indicá qué conservarías para resolver solo esa duda. (12 min)",
+      "tipo": "abierta",
+      "respuesta_modelo": "No se sabe. Compará Al–Cam–Euler–Bob con Al–Euler–Dan–Bob. Guardaría una marca de paso por Cam.",
+      "explicacion": "No. Las seis líneas son Al–Cam, Bob–Dan y las cuatro que unen a Euler con cada otra persona. Al–Cam–Euler–Bob incluye a Cam; Al–Euler–Dan–Bob no. Ambos usan tres pases y cuatro personas distintas. Basta guardar si Cam recibió la nota. No alcanza con mostrar una ruta posible ni con usar una de dos pases. En la clase 4, mantené fijo el total y probá si una condición distingue dos repartos.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: ejemplo 4.0.1 con pases de una nota."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Hay 9 camisas diferentes y 5 pantalones diferentes. Cualquier camisa combina con cualquier pantalón. Un conjunto lleva exactamente una prenda de cada tipo. Alguien dice que hay 14 conjuntos porque contó todas las prendas. ¿Aceptarías el informe? Elegí cómo comprobarlo y justificá que no falte ni se repita ningún conjunto. (7 min)",
+      "tipo": "abierta",
+      "respuesta_modelo": "No acepto 14: cuenta prendas sueltas. Armo una tabla con 9 filas, una por camisa, y 5 columnas, una por pantalón. Cada casilla da un conjunto y cada conjunto ocupa una única casilla porque sus dos prendas fijan la fila y la columna. Así cuento los 45 sin omisiones ni repeticiones.",
+      "explicacion": "No. Hay 45 conjuntos. Hago una fila por camisa y una columna por pantalón. Cada cruce da un conjunto y cada conjunto determina una única fila y una única columna. Catorce cuenta prendas sueltas, no combinaciones. Una muestra de conjuntos no justifica el total. En la clase 4, elegí cómo probar que tu plan cubre todos los casos requeridos.\n\nFuente: [Levin ©2013–2017, §1.1](https://discrete.openmathbooks.org/dmoi2/sec_counting-addmult.html#p-483) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: auditoría de conjuntos."
+    }
+  ]
+}

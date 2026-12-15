@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Se guardan solo las zonas en orden: J,N,I. Los puentes disponibles son b entre N e I, e entre J y N y a entre I y N. ¿Qué dato se puede confirmar?",
+      "tipo": "opcion",
+      "opciones": [
+        "El uso de e",
+        "El uso de b",
+        "El uso de a"
+      ],
+      "correcta": 0,
+      "explicacion": "El primer cruce obliga a usar e. Para el segundo sirven tanto a como b. En la clase 4, revisá si un resto obliga a elegir un valor de sello.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: identificación parcial."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Entre I y N están a y b, ambos de ida y vuelta. Se puede repetir. Al quedar solo I,N,I, ¿se sabe si se usó dos veces el mismo puente? Defendé la decisión del bloque con dos registros.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No se sabe: son posibles tanto a,a como a,b.",
+      "explicacion": "No: a,a repite y a,b no. Ambos salen de I, pasan por N y vuelven a I. Volver a una zona no implica volver por la misma línea. En la clase 4, buscá qué dato del reparto hace falta para comprobar una restricción adicional.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: ida y vuelta."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Desde J se llega a N por e o a S por f. Dos registros son J,N,J y J,S,J. ¿Qué dato distingue estos paseos?",
+      "tipo": "opcion",
+      "opciones": [
+        "Tercera zona",
+        "Segunda zona",
+        "Primera zona"
+      ],
+      "correcta": 1,
+      "explicacion": "Pasan por N y S respectivamente. Los dos empiezan y terminan en J. En la clase 4, compará dos repartos con el mismo total y buscá qué elección los separa.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: comparación de escalas."
+    }
+  ]
+}
