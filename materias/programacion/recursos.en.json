@@ -1,5 +1,5 @@
 {
-  "original": "0f66353199a1",
+  "original": "c5e9e7fe8f4d",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -64,6 +64,18 @@
     "suma-casos": {
       "titulo": "Discrete Mathematics: An Open Introduction · Additive and Multiplicative Principles",
       "por_que": "The additive principle lets you check when two counts can be added."
+    },
+    "red-puentes": {
+      "titulo": "Discrete Mathematics: An Open Introduction, 3rd edition · Graph Theory",
+      "por_que": "Lets you check which connections the drawing of the seven bridges keeps and compare another network."
+    },
+    "torre": {
+      "titulo": "Discrete Mathematics: An Open Introduction, 3rd edition · Binomial Coefficients",
+      "por_que": "The rook lets you contrast a count of moves with the order in which they were made."
+    },
+    "multigrafo": {
+      "titulo": "Multigraph (in Spanish)",
+      "por_que": "The introduction tells multiple edges apart from loops and explains why not every definition allows loops."
     }
   }
 }

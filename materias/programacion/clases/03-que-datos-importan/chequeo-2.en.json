@@ -1,0 +1,28 @@
+{
+  "original": "26cab99d654b",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. Between P and Q there is a single path, m. Between Q and R there are two, n and t. From P, someone walked m,n or m,t. Only the places in order were left in the record. Can you tell whether n was used? Justify by comparing the two copies.",
+      "respuesta_modelo": "No. Both m,n and m,t leave P,Q,R. The last stretch can be n or t, and only the first walk uses n.",
+      "explicacion": "You cannot tell. From P, both walks use m to Q and end at R. The two copies say P,Q,R, but one corresponds to path n and the other to t on the second stretch. Comparing the destinations is not enough. In class 4, look for two payments with the same total that answer a condition differently.\n\nSource: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: a three-place network with parallel paths at the end."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. Between N and I are a and b; between I and S, c and d. Repeating is allowed. Only N,I,S was left. How many lists of bridges fit?",
+      "opciones": [
+        "2 lists",
+        "3 lists",
+        "4 lists"
+      ],
+      "explicacion": "There are four: a,c; a,d; b,c; b,d. Choosing the first does not fix the second. In class 4, separate the payments by number of 7s before claiming that none is missing.\n\nSource: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: reconstruction."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A circuit has three two-way stretches: u joins B and C, v joins C and A, w joins A and B. Only A,C,B was left. Which stretches were used, in order?",
+      "opciones": [
+        "u, v",
+        "w, u",
+        "v, u"
+      ],
+      "explicacion": "v, u were used: v goes from A to C and u goes from C to B. Starting with u does not let you leave A; starting with w leads to B too early. In class 4, check when a condition forces a single choice.\n\nSource: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: a three-area circuit built from three connections on the map."
+    }
+  }
+}

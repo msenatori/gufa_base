@@ -1,0 +1,24 @@
+{
+  "original": "bf9575f830d1",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. You are asked for every exact payment of 36 cents with 3-cent and 7-cent stamps, unlimited and with no change. Each pair gives (number of 3s, number of 7s). The order of the handover does not matter. Report A: (12, 0) → 12 × 3 = 36; (5, 3) → 5 × 3 + 3 × 7 = 37. Report B: (12, 0) → 12 × 3 = 36. What would you review in each report and why? Justify the corrections and prove that your final list is complete without taking either report as a guarantee. (3 min)",
+      "respuesta_modelo": "In A I review the calculation: 15 + 21 = 36, not 37. I keep both pairs. In B the sum is correct, but (5, 3) is missing. With zero to five 7s, 36, 29, 22, 15, 8 and 1 are left. Only 36 and 15 allow 3s, and six 7s already exceed 36. So I get only (12, 0) and (5, 3).",
+      "explicacion": "In A you have to correct the result, not discard the pair: 5 × 3 + 3 × 7 = 15 + 21 = 36. In B, adding again does not detect the missing payment. To review the list, try zero to five 7s: 36, 29, 22, 15, 8 and 1 are left. Only 36 and 15 are multiples of 3, and they fix twelve and five 3s, respectively. Six 7s already add up to 42. That is why A includes all the pairs and B is missing (5, 3). In class 4, tell a correct calculation apart from a proof that covers every case.\n\nSource: [Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) and [Abelson and Sussman, with J. Sussman; adapted by Henz and Wrigstad with J. Sussman, Counting change](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: two reports and a proof of coverage."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. To pay exactly 34 cents with 3-cent and 7-cent stamps, unlimited and with no change, you have already set one 7 aside. Two notes say “27 left.” One allows you to go on with both values and the other only with 3s. Can they be merged if you need to know which stamp you are allowed to stick on now? Test your decision with a single step, without finishing the payment. (1 min)",
+      "respuesta_modelo": "No. If I add a 7, 20 is left. That step is allowed in the first note and forbidden in the second, even though both start from the same balance.",
+      "explicacion": "They cannot be merged. From 27, going to 20 with a 7 is allowed only in the first note. Going to 24 with a 3 works in both, but that coincidence does not recover the lost permission. In class 4, check which condition must still hold when you add a stamp.\n\nSource: [Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) and [Abelson and Sussman, with J. Sussman; adapted by Henz and Wrigstad with J. Sussman, Counting change](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: amount and permissions."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. A printer processes the pages of a book in order, starting from page 1. It sends each page whose number is a multiple of 3 to binding and the rest to proofreading. After page 11, which page does the proofreader receive next? (1 min)",
+      "opciones": [
+        "13",
+        "12",
+        "14"
+      ],
+      "explicacion": "They receive page 13. Page 12 comes next out of the printer, but it goes to binding because 12 = 3 × 4. Page 14 also goes to proofreading, but it arrives after 13. In class 4, check whether a step reaches the next case the rule calls for.\n\nSource: [Manes ©2018, Problem Bank 12](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: selecting pages by destination."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "1e6454238495",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. Two banks and two islands. One island has two bridges to each bank and one to the other island. That other island also has one to each bank. How many lines leave the first island if you draw one per bridge?",
+      "opciones": [
+        "3 lines",
+        "5 lines",
+        "7 lines"
+      ],
+      "explicacion": "Five leave it: 2 + 2 + 1. Three counts destinations; seven includes bridges that do not touch that island. In class 4, tell options apart from results when you add a stamp.\n\nSource: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: local count."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. Two different bridges join an island with the same bank. A drawing shows two points, a single line and no marks. From the drawing alone, what can you confirm and what can you not confirm about those crossings?",
+      "respuesta_modelo": "I can confirm the connection, not how many bridges there are.",
+      "explicacion": "I can see that it is possible to go between the two areas, but not that there are two bridges. The same drawing would work if there were only one. Two points do not count the available ways across. In class 4, test whether the same sum hides two distributions.\n\nSource: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: a cut-down network."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. Each house A, B and C is connected to each utility X, Y and Z. There are no other lines. You can follow them in both directions. Which walk can be traced without lifting the pencil?",
+      "opciones": [
+        "A, X, B, Y",
+        "A, B, X, Y",
+        "A, X, Y, B"
+      ],
+      "explicacion": "A, X, B, Y uses three existing lines: A–X, X–B and B–Y. There is no line between houses A and B or between utilities X and Y. In class 4, check whether each step starts from an allowed case.\n\nSource: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Adaptation: Example 4.0.2, letters and continuity."
+    }
+  }
+}
