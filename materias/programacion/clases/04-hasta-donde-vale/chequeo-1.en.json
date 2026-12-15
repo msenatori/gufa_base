@@ -1,0 +1,28 @@
+{
+  "original": "6d3a4789d167",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. Go back to the strip 2, 4, 8. Must 16 come next? Defend your answer with two rules and six numbers per rule.",
+      "respuesta_modelo": "No. Doubling gives 2, 4, 8, 16, 32, 64. Adding 2, 4, 6, 8 and 10 gives 2, 4, 8, 14, 22, 32. Any pair of rules that respects the first three numbers and gives different fourth numbers works.",
+      "explicacion": "16 does not have to come next. Doubling gives 2, 4, 8, 16, 32, 64. Adding the even numbers from 2 on gives 2, 4, 8, 14, 22, 32. Repeating 2, 4, 8 also works. Accept any rule that respects the three given numbers and holds for the six numbers written. To show that there is no single continuation, the two rules must differ in the fourth number."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. On a sheet, each column has three consecutive amounts and the next one is obtained by adding 3 to each. One column shows 31, 32, 33. Which column is two places earlier?",
+      "opciones": [
+        "37, 38, 39",
+        "25, 26, 27",
+        "28, 29, 30"
+      ],
+      "explicacion": "Going back twice subtracts 6 from each amount: 25, 26, 27. Subtracting 3 goes back one column; adding 6 goes forward two."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. There were only two 3-cent stamps and two 7-cent stamps. Two 3s and one 7 were taken from them for an exact payment of 13. Without taking it apart, how many more 3-cent stamps can you add with that stock?",
+      "opciones": [
+        "0",
+        "1",
+        "2"
+      ],
+      "explicacion": "None: both 3s are already on the envelope. One 7 is left, which is no use for that jump.\n\nSources for this block · Adapted from: [Manes ©2018, Beware of Patterns!](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/beware-of-patterns/); [Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/); [Levin ©2013–2019, §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html). Variants of the strip and of the postage. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    }
+  }
+}

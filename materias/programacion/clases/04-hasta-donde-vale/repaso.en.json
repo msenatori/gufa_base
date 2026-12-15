@@ -1,0 +1,24 @@
+{
+  "original": "36f1a2fa0984",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. Two 37-cent envelopes carry ten 3-cent stamps and one 7-cent stamp, or three 3s and four 7s. Only the amount was kept from the envelope that went out. Can you certify that it carried seven pieces? Justify your answer and propose the smallest mark you would have kept for that question.",
+      "respuesta_modelo": "No. 30 + 7 and 9 + 28 both give 37, but they use 11 or 7 pieces. I would keep a yes-or-no mark for “exactly seven.”",
+      "explicacion": "No. Ten 3s and one 7 add up to 37 with eleven pieces. Three 3s and four 7s also add up to 37, but with seven pieces. I would keep “exactly seven: yes or no.” Writing down the number of pieces also works, although it gives more information than needed."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. There are whole 3-cent and 7-cent stamps with no limit. To pay exactly 40, the record shows eleven 3s and one 7. Every distribution was requested, regardless of order. Would you close the request? Do the appropriate check and justify your decision.",
+      "respuesta_modelo": "No. In the order (3s, 7s), the two distributions are (11, 1) and (4, 4). For zero to five 7s, 40, 33, 26, 19, 12 and 5 are left. Only 33 and 12 can be completed with 3s.",
+      "explicacion": "I would not close it. Eleven 3s and one 7 give 40, but so do four 3s and four 7s. In the order (3s, 7s), they are (11, 1) and (4, 4). They are the only ones: with zero to five 7s, 40, 33, 26, 19, 12 and 5 are left. Only 33 and 12 allow 3s, and six 7s already go over."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. There are 24 turn numbers, from 1 to 24. Window A accepts all of them except the multiples of 3. Window B accepts all of them except the multiples of 4. Each person has a different number and can choose any window that accepts it. How many different numbers work at at least one window? Justify your count on paper.",
+      "opciones": [
+        "22 numbers",
+        "16 numbers",
+        "18 numbers"
+      ],
+      "explicacion": "22 numbers work. Only 12 and 24 are left out of both windows. The 16 that A accepts and the 18 that B accepts are not enough separately. Nor can they simply be added: number 1, for example, would be counted twice.\n\nSources for this block · Adapted from: [Manes ©2018, Problem Bank 12 and 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/); [Abelson and G. J. Sussman with J. Sussman, Counting change; version by Henz and Wrigstad with J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). From the grid in Problem 12 we keep the separation of the multiples of 3. It was adapted to turn numbers with two windows. New amounts. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    }
+  }
+}

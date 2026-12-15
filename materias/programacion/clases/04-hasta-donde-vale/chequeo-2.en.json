@@ -1,0 +1,28 @@
+{
+  "original": "4ede19de0705",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. Rebuild the reason of the office with 5s and 8s. With payments from 28 to 32 and unlimited stamps, why does adding 5 over and over let you pay every whole amount from 28 on?",
+      "respuesta_modelo": "The five neighbors 28 to 32 become 33 to 37. Since the jump is the same as the number of neighbors, each group starts right after the previous one and again has five neighbors.",
+      "explicacion": "Adding 5 to the payments from 28 to 32 gives the ones from 33 to 37. Each group again has five neighbors and starts right after the previous one. For any request above 32, subtracting 5 until you get down to 32 or less ends between 28 and 32. Undo each subtraction with a stamp."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. You start only from envelopes of 50, 51, 53 and 54 cents. You can add as many 5-cent stamps as you like to each envelope. What is the first whole amount greater than 54 that cannot be reached this way?",
+      "opciones": [
+        "55 cents",
+        "56 cents",
+        "57 cents"
+      ],
+      "explicacion": "57 is missing. One more stamp gives 55, 56, 58 and 59. To reach 57 with a single stamp you would have to start at 52, which is not listed. With two or more stamps the smallest total is 60. This limits the procedure, not every possible payment."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A 34-cent envelope carries two 5-cent stamps and three 8-cent stamps. Only 5-cent stamps are added until it reaches 39. How many 5-cent pieces are there at the end?",
+      "opciones": [
+        "1",
+        "6",
+        "3"
+      ],
+      "explicacion": "The difference is 5: I added one 5 to the two I started with. Now there are three 5-cent stamps. Six counts every piece, including the three 8s.\n\nSources for this block · Adapted from: [Levin ©2013–2019, §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html). Changes to the amounts and starting points. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    }
+  }
+}
