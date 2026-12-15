@@ -1,5 +1,5 @@
 ---
-original: f56f966262cc
+original: 2f1c86299c78
 ---
 
 # Cases to check yourself in Critical Thinking
@@ -74,7 +74,7 @@ The attendance office log records absences for stomach upsets: week 1, 6; week 2
 
 ## Case B · The shift system
 
-In a call centre with 40 people, the morning team tried a new system for assigning shifts for two weeks. The manager wrote: “In the internal survey, 8 of the 10 people who answered say they are more tired. The new system makes people tired. Either we drop it or we will have resignations.”
+In a call centre with 40 people, the morning team tried a new system for assigning shifts for two weeks. The manager wrote: “In the survey of the morning team, 8 of the 10 people who answered say they are more tired. The new system makes people tired. Either we drop it or we will have resignations.”
 
 On the first day, the head of staff estimated in a meeting: “This could cost us 20 resignations.” Since then everyone has been arguing about whether it will be 15 or 25. An AI assistant that was consulted answered: “Studies show that automated shift systems increase burnout by 35%.”
 

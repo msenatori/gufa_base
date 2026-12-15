@@ -70,7 +70,7 @@ El registro de preceptoría anota las faltas por malestar estomacal: semana 1, 6
 
 ## Caso B · El sistema de turnos
 
-En un centro de atención telefónica de 40 personas, el equipo de la mañana probó durante dos semanas un sistema nuevo para asignar turnos. La gerenta escribió: «En la encuesta interna, 8 de las 10 personas que respondieron dicen que están más cansadas. El sistema nuevo cansa a la gente. O lo sacamos o vamos a tener renuncias.»
+En un centro de atención telefónica de 40 personas, el equipo de la mañana probó durante dos semanas un sistema nuevo para asignar turnos. La gerenta escribió: «En la encuesta al equipo de la mañana, 8 de las 10 personas que respondieron dicen que están más cansadas. El sistema nuevo cansa a la gente. O lo sacamos o vamos a tener renuncias.»
 
 El primer día, el jefe de personal estimó en una reunión: «Esto nos puede costar 20 renuncias.» Desde entonces todos discuten si serán 15 o 25. Un asistente de IA consultado respondió: «Los estudios muestran que los sistemas automáticos de turnos aumentan un 35 % el agotamiento.»
 
