@@ -1,5 +1,5 @@
 ---
-original: 1c1548de49f5
+original: 9e59490fba15
 ---
 # Review your record, not just the answer
 
@@ -33,6 +33,8 @@ All eight sequences differ and each decision recovers the assumption. Two ties c
 | 19 | 2 | 5 | Not a multiple of 3 |
 
 Two 7-cent stamps exceed 11 and three exceed 19. The remainders 11, 4, 19 and 5 fall between consecutive multiples of 3. There is no way to pay 11; for 19 use 7 + 4 × 3. Return to your records. Check both the remainder and the decision in each row; a matching answer alone does not validate the method. To check each table, cover one row: what part of your reasoning could you recover without that row?
+
+In “Review an argument,” write down your verdicts first. Then check the solution for that step.
 
 **Sources: open after the final check.**
 

@@ -1,7 +1,7 @@
 {
   "id": "programacion/01",
   "titulo": "Cuatro pasos para un problema que no conocés",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "estado": "borrador",
   "objetivos": [
     "Representar los datos y la incógnita sin confundir el orden del relato con el del plan.",
