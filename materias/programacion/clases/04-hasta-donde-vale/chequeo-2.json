@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Reconstruí la razón de la oficina de 5 y 8. Con pagos de 28 a 32 y sellos ilimitados, ¿por qué sumar 5 una y otra vez permite pagar cada entero desde 28?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Los cinco vecinos 28 a 32 pasan a 33 a 37. Como el salto vale lo mismo que la cantidad de vecinos, cada grupo empieza justo después del anterior y vuelve a tener cinco vecinos.",
+      "explicacion": "No basta repetir que hay sellos. Para cualquier pedido mayor que 32 puedo restar 5 hasta llegar por primera vez a 32 o menos. Como venía de 33 o más, llego al menos a 28. Deshago cada resta con un sello. En la clase 5, comprobá qué lugares alcanza una marcha de saltos iguales.\n\nTraducción y adaptación de [Oscar Levin ©2013–2019, Induction §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Se pide reconstruir el paso del franqueo."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Solo se parte de pagos de 50 a 54 inclusive. A cada uno se le van agregando sellos de 8 sin límite. ¿Cuál es el primer entero mayor que 54 que no se alcanza de esa manera?",
+      "tipo": "opcion",
+      "opciones": [
+        "55 centavos",
+        "57 centavos",
+        "58 centavos"
+      ],
+      "correcta": 0,
+      "explicacion": "El salto más corto desde el grupo termina en 58. Faltan 55, 56 y 57; el primero es 55. No significa que 55 sea impagable: once sellos de 5 sirven si se admite empezar de nuevo. En la clase 5, distinguí un lugar omitido de uno inaccesible.\n\nTraducción y adaptación de [Oscar Levin ©2013–2019, Induction §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Se cambiaron el inicio y el salto."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Un sobre de 34 centavos lleva dos sellos de 5 y tres de 8. Solo se le agregan sellos de 5 hasta llegar a 39. ¿Cuántas piezas de 5 hay al final?",
+      "tipo": "opcion",
+      "opciones": [
+        "1",
+        "6",
+        "3"
+      ],
+      "correcta": 2,
+      "explicacion": "La diferencia es 5: agregué un cinco a los dos de partida. Ahora hay tres sellos de 5. Seis cuenta todas las piezas, incluidos los tres ochos. En la clase 5, distinguí lo que cambia al girar de lo que queda igual.\n\nTraducción y adaptación de [Oscar Levin ©2013–2019, Induction §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Nuevas cantidades y pregunta sobre el registro."
+    }
+  ]
+}
