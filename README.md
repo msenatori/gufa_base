@@ -30,6 +30,11 @@ En su `carrera.json`, la carrera nombra la materia como cualquier otra, con su n
 
 La carrera no copia la carpeta de la materia. Tiene que pedir las correlativas que la materia tiene en `base.json` (por ejemplo, si usa Escritura, también Pensamiento crítico, directa o a través de otra materia), y puede pedir más. El formato completo está en la app: [docs/materias-comunes.md](https://github.com/msenatori/gufa/blob/main/docs/materias-comunes.md).
 
+## Material común · Shared material
+
+- [Lista de problemas](comun/problemas.md) · [Problem list](comun/problemas.en.md)
+- [Anexo práctico para contribuir](comun/contribuir.md) · [Contribution practice](comun/contribuir.en.md)
+
 ## Cómo contribuir
 
 Cualquiera puede sumar o mejorar una clase, un laboratorio o un desafío de estas materias por pull request. Las reglas son las mismas que en las carreras y están escritas en el repo de ciberseguridad:
