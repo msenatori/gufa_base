@@ -31,6 +31,8 @@ Las ocho secuencias son distintas y la decisión recupera cada supuesto. Dos emp
 
 Dos sellos de 7 exceden 11 y tres exceden 19. Los restos 11, 4, 19 y 5 quedan entre múltiplos consecutivos de 3. No hay forma de pagar 11; para 19 basta 7 + 4 × 3. Volvé a tus registros. En cada fila, comprobá tanto el resto como la decisión; que coincida una respuesta no valida por sí solo el método. Para revisar cada tabla, tapá una fila: ¿qué parte del razonamiento podrías recuperar sin esa fila?
 
+En «Revisar un argumento», anotá primero tus veredictos. Después, consultá la solución de ese paso.
+
 **Fuentes: abrir después de la final.**
 
 > Traducción y adaptación de Michelle Manes, [Mathematics for Elementary Teachers · Problem Bank 6, 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), © 2018, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tablas y razonamiento propios.
