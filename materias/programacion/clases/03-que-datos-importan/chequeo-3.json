@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Se guardan solo las zonas en orden: J,N,I. Los puentes disponibles son b entre N e I, e entre J y N y a entre I y N. ¿Qué dato se puede confirmar?",
+      "tipo": "opcion",
+      "opciones": [
+        "El uso de e",
+        "El uso de b",
+        "El uso de a"
+      ],
+      "correcta": 0,
+      "explicacion": "El primer cruce obliga a usar e. Para el segundo sirven tanto a como b. En la clase 4, revisá si un resto obliga a elegir un valor de sello.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: identificación parcial."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. El cuaderno conserva solo J,S,J. Entre J y S hay un único puente, f, de ida y vuelta. Se permite repetir. ¿Alcanza la copia para saber si se usó dos veces el mismo puente? Justificá tu decisión.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Sí, se repitió f. Para ir de J a S y para volver de S a J hay que cruzar por f. La única lista posible es f,f.",
+      "explicacion": "Sí. El primer cruce exige f y la vuelta también, así que solo encaja f,f. Lo decisivo no es volver al inicio, sino que no hay otro puente para ese tramo. En la clase 4, comprobá qué restricción obliga a usar un valor de sello.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: ida y vuelta por una conexión única."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. En una red de zonas, L y M están conectadas tanto con P como con Q. Los registros de dos viajes son L,P,M y L,Q,M. ¿Qué dato permite distinguirlos?",
+      "tipo": "opcion",
+      "opciones": [
+        "Tercera zona",
+        "Segunda zona",
+        "Primera zona"
+      ],
+      "correcta": 1,
+      "explicacion": "La segunda zona es P en un viaje y Q en el otro. Ambos empiezan en L y terminan en M. En la clase 4, compará dos repartos con el mismo total y buscá qué elección los separa.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: ejemplo 4.0.2 reducido a cuatro zonas; comparación de registros."
+    }
+  ]
+}

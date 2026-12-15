@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Entre P y Q hay un solo camino, m. Entre Q y R hay dos, n y t. Desde P se recorrió m,n o m,t. En el registro solo quedaron los lugares en orden. ¿Se puede saber si se usó n? Justificá comparando las dos copias.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Tanto m,n como m,t dejan P,Q,R. El último tramo puede ser n o t, y solo el primer recorrido usa n.",
+      "explicacion": "No se puede saber. Desde P, ambos recorridos usan m hasta Q y terminan en R. Las dos copias dicen P,Q,R, pero una corresponde al camino n y la otra al t en el segundo tramo. No basta con comparar los destinos. En la clase 4, buscá dos pagos del mismo total que respondan distinto a una condición.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: red de tres lugares con caminos paralelos al final."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Entre N e I están a y b; entre I y S, c y d. Se puede repetir. Solo quedó N,I,S. ¿Cuántas listas de puentes encajan?",
+      "tipo": "opcion",
+      "opciones": [
+        "2 listas",
+        "3 listas",
+        "4 listas"
+      ],
+      "correcta": 2,
+      "explicacion": "Son cuatro: a,c; a,d; b,c; b,d. Elegir el primero no fija el segundo. En la clase 4, separá los pagos por cantidad de sietes antes de afirmar que no falta ninguno.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: reconstrucción."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Un circuito tiene tres tramos de ida y vuelta: u une B y C, v une C y A, w une A y B. Solo quedó A,C,B. ¿Qué tramos se usaron en orden?",
+      "tipo": "opcion",
+      "opciones": [
+        "u, v",
+        "w, u",
+        "v, u"
+      ],
+      "correcta": 2,
+      "explicacion": "Se usaron v, u: de A a C va v y de C a B va u. Empezar por u no permite salir de A; empezar por w lleva a B antes de tiempo. En la clase 4, comprobá cuándo una condición fuerza una única elección.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: circuito de tres zonas a partir de tres conexiones del mapa."
+    }
+  ]
+}

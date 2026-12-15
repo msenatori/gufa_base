@@ -175,6 +175,39 @@
       "por_que": "El principio aditivo permite revisar cuándo se pueden sumar dos conteos.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "red-puentes",
+      "titulo": "Discrete Mathematics: An Open Introduction, 3rd edition · Graph Theory",
+      "autor": "Oscar Levin",
+      "url": "https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Permite comprobar qué conexiones conserva el dibujo de los siete puentes y comparar otra red.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "torre",
+      "titulo": "Discrete Mathematics: An Open Introduction, 3rd edition · Binomial Coefficients",
+      "autor": "Oscar Levin",
+      "url": "https://discrete.openmathbooks.org/dmoi3/sec_counting-binom.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "La torre permite contrastar una cuenta de movimientos con el orden en que se hicieron.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "multigrafo",
+      "titulo": "Multigrafo",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Multigrafo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "La introducción distingue las aristas múltiples de los bucles y explica por qué no todas las definiciones admiten estos últimos.",
+      "tipo": "documento",
+      "revisado": null
     }
   ]
 }

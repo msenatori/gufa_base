@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Dos orillas y dos islas. Una isla tiene dos puentes a cada orilla y uno a la otra isla. Esta última también tiene uno a cada orilla. ¿Cuántas líneas salen de la primera isla si se dibuja una por puente?",
+      "tipo": "opcion",
+      "opciones": [
+        "3 líneas",
+        "5 líneas",
+        "7 líneas"
+      ],
+      "correcta": 1,
+      "explicacion": "Salen cinco: 2 + 2 + 1. Tres cuenta destinos; siete incluye puentes que no tocan esa isla. En la clase 4, distinguí opciones de resultados al sumar un sello.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: recuento local."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. Dos puentes distintos unen una isla con la misma orilla. Un dibujo pone dos puntos, una sola línea y ninguna marca. Solo a partir del dibujo, ¿qué podés confirmar y qué no sobre esos cruces?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Puedo confirmar la conexión, no cuántos puentes hay.",
+      "explicacion": "Veo que se puede pasar entre las dos zonas, pero no que haya dos puentes. El mismo dibujo serviría si hubiera uno solo. Dos puntos no cuentan los pasos disponibles. En la clase 4, probá si una misma suma oculta dos repartos.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: recorte de la red."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Cada casa A, B y C está conectada a cada servicio X, Y y Z. No hay otras líneas. Podés seguirlas en ambos sentidos. ¿Qué recorrido se puede trazar sin levantar el lápiz?",
+      "tipo": "opcion",
+      "opciones": [
+        "A, X, B, Y",
+        "A, B, X, Y",
+        "A, X, Y, B"
+      ],
+      "correcta": 0,
+      "explicacion": "A, X, B, Y usa tres líneas existentes: A–X, X–B y B–Y. No hay línea entre las casas A y B ni entre los servicios X e Y. En la clase 4, comprobá si cada paso parte de un caso permitido.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: ejemplo 4.0.2, letras y continuidad."
+    }
+  ]
+}

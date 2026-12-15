@@ -31,7 +31,8 @@
     {
       "numero": 3,
       "titulo": "Qué datos importan",
-      "practica": "Dibujar como grafo una red de caminos en un acertijo tipo Bebras. Quitar un dato y buscar dos recorridos que ahora se confundan. Repaso de Lógica: puntos y conexiones."
+      "practica": "Dibujar como grafo una red de caminos en un acertijo tipo Bebras. Quitar un dato y buscar dos recorridos que ahora se confundan. Repaso de Lógica: puntos y conexiones.",
+      "carpeta": "03-que-datos-importan"
     },
     {
       "numero": 4,
