@@ -1,5 +1,5 @@
 {
-  "original": "8cd557cc58c0",
+  "original": "9c1c3c21c233",
   "titulo": "Four steps for an unfamiliar problem",
   "objetivos": [
     "Represent the givens and unknown without confusing narrative order with plan order.",
@@ -7,8 +7,8 @@
     "Distinguish a flawed plan from a calculation error and justify a revision."
   ],
   "bibliografia": {
-    "puente": {
-      "para_que": "In English, to track positions in the opening."
+    "puente-papel": {
+      "para_que": "In Spanish. Only after the final check: compare crossing times with your record."
     },
     "acertijos": {
       "para_que": "After the final check: compare your starting points with 1.2."
@@ -35,8 +35,7 @@
       "titulo": "First unaided attempt · 10 min"
     },
     "apertura": {
-      "titulo": "What moves · 5 min",
-      "para_que": "On paper, reread the distances and circle a relationship you cannot omit. Video option under review: in the full video, pause at 2 min and track the people and the object they need. Either way, note which constraint determines your first move and what ignoring it would cost."
+      "titulo": "What moves · 5 min"
     },
     "lectura": {
       "titulo": "Choosing a starting point · 7 min"

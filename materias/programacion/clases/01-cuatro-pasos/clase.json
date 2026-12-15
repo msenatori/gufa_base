@@ -1,7 +1,7 @@
 {
   "id": "programacion/01",
   "titulo": "Cuatro pasos para un problema que no conocés",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "estado": "borrador",
   "objetivos": [
     "Representar los datos y la incógnita sin confundir el orden del relato con el del plan.",
@@ -12,9 +12,9 @@
   "minutos": 300,
   "bibliografia": [
     {
-      "ref": "puente",
+      "ref": "puente-papel",
       "grupo": "base",
-      "para_que": "En inglés, para seguir las posiciones durante la apertura."
+      "para_que": "Solo después de la final: contrastá los tiempos del puente con tu registro."
     },
     {
       "ref": "acertijos",
@@ -58,12 +58,9 @@
     },
     {
       "id": "apertura",
-      "tipo": "recurso",
+      "tipo": "lectura",
       "titulo": "Qué cambia de lugar · 5 min",
-      "ref": "puente",
-      "desde": "00:00",
-      "hasta": "02:00",
-      "para_que": "En papel, releé las distancias y rodeá una relación que no podés omitir. Opción audiovisual en revisión: en el enlace íntegro, pausá a los 2 min y seguí las posiciones de las personas y del objeto que necesitan. En cualquiera de las dos vías, anotá qué restricción decide tu primer movimiento y qué se perdería al ignorarla."
+      "archivo": "apertura.md"
     },
     {
       "id": "lectura",

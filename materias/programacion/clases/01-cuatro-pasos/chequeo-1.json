@@ -2,10 +2,10 @@
   "preguntas": [
     {
       "id": "c1-1",
-      "enunciado": "Sin mirar, retomá la vía que elegiste en la apertura. ¿Qué restricción podría invalidar un movimiento que parece posible?",
+      "enunciado": "Sin mirar, recordá el puente. ¿Qué restricción podría invalidar un viaje que parece posible? Mostrá un ejemplo.",
       "tipo": "abierta",
-      "respuesta_modelo": "En papel, no puedo duplicar la distancia de Noah para obtener la de Lin: el doble se aplica a Diego. En el video, necesito ubicar también el objeto para el próximo cruce.",
-      "explicacion": "Al seguir solo al protagonista se pierde una dependencia. Nombrá el dato o el objeto que necesitás antes de avanzar."
+      "respuesta_modelo": "Si A y B cruzan con la antorcha, C y D no pueden salir de inmediato: les falta la luz.",
+      "explicacion": "No basta con ubicar a las personas. Comprobá de qué lado está la antorcha antes de cada viaje."
     },
     {
       "id": "c1-2",

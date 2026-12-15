@@ -1,17 +1,15 @@
 {
   "recursos": [
     {
-      "id": "puente",
-      "titulo": "Can you solve the bridge riddle?",
-      "autor": "Alex Gendler · TED-Ed",
-      "url": "https://www.ted.com/talks/alex_gendler_can_you_solve_the_bridge_riddle",
-      "licencia": "sin-licencia-abierta",
-      "idioma": "en",
-      "por_que": "Propuesta para el borrador. Antes de publicar, una persona debe comprobar créditos, fidelidad y sincronía de ambas pistas con el audio y confirmar que la pausa no adelanta la solución. Solo enlace íntegro; política de TED: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy",
-      "tipo": "video",
-      "revisado": null,
-      "embebible": false,
-      "subtitulos": []
+      "id": "puente-papel",
+      "titulo": "Acertijo del puente y la antorcha",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Acertijo_del_puente_y_la_antorcha",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Después de la final, compará qué cambia al variar los tiempos. El artículo incluye soluciones.",
+      "tipo": "documento",
+      "revisado": null
     },
     {
       "id": "acertijos",

@@ -1,10 +1,10 @@
 {
-  "original": "98fcb06fe21f",
+  "original": "2f94954a4404",
   "preguntas": {
     "c1-1": {
-      "enunciado": "From memory, use your opening route. What constraint could invalidate a seemingly possible move?",
-      "explicacion": "Tracking only the main character loses a dependency. Name the value or object needed before proceeding.",
-      "respuesta_modelo": "On paper, doubling Noah’s distance cannot give Lin’s: the doubling applies to Diego. In the video, I also need to locate the object for the next crossing."
+      "enunciado": "Without looking back, recall the bridge. Which constraint could rule out a seemingly possible trip? Give an example.",
+      "explicacion": "Locating the people is not enough. Check which side the torch is on before every trip.",
+      "respuesta_modelo": "If A and B cross with the torch, C and D cannot set off immediately: they lack the light."
     },
     "c1-2": {
       "enunciado": "Distances, fictional case. Which operation directly gives Diego’s distance?",

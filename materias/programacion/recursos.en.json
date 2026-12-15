@@ -1,9 +1,9 @@
 {
-  "original": "41b6f186b2f6",
+  "original": "1b7b5542a43c",
   "recursos": {
-    "puente": {
-      "titulo": "Can you solve the bridge riddle?",
-      "por_que": "Draft proposal. Before publication, a person must check credits, verify both tracks against the audio for accuracy and timing and confirm that the pause does not reveal the solution. Full link only; TED policy: https://www.ted.com/about/our-organization/our-policies-terms/ted-talks-usage-policy"
+    "puente-papel": {
+      "titulo": "Bridge and torch problem (in Spanish)",
+      "por_que": "After the final check, compare what changes with different crossing times. The article includes solutions."
     },
     "acertijos": {
       "titulo": "Number Puzzles · Lesson 1",
