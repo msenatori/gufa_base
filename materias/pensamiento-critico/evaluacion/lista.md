@@ -7,7 +7,7 @@ Es la misma rúbrica que usa el [examinador](examinador.md), escrita como casill
 
 Marcá una casilla solo si lo podés señalar en lo escrito o en lo grabado. Lo que se dijo en general, sin usar el caso, no cuenta. No se suma por estilo, largo ni fluidez.
 
-Cada criterio queda en **logrado** cuando están marcadas todas sus casillas de «Logrado», y en **destacado** cuando además está marcada la de «Destacado». Si falta alguna casilla de «Logrado», queda en **todavía no**. El oral está **demostrado** cuando los cinco criterios están en logrado o destacado. No hay nota ni promedio: si falta uno, se repasa y se vuelve a intentar con un caso nuevo.
+Cada criterio queda en **logrado** cuando están marcadas todas sus casillas de «Logrado», y en **destacado** cuando además está marcada la de «Destacado», hecho sin que te lo pidieran. Si falta alguna casilla de «Logrado», queda en **todavía no**. El oral está **demostrado** cuando los cinco criterios están en logrado o destacado. No hay nota ni promedio: si falta uno, se repasa y se vuelve a intentar con un caso nuevo.
 
 ## 1. Reconstruir un argumento
 
@@ -27,7 +27,7 @@ Logrado:
 
 - [ ] Dije si la conclusión se sigue de las premisas, aparte de si las premisas son verdaderas.
 - [ ] Nombré la falla con precisión (por ejemplo, confundir correlación con causa, generalizar desde pocos casos, atacar a la persona) o expliqué por qué no hay falla.
-- [ ] La mostré con un contraejemplo o un caso concreto en el que las premisas valen y la conclusión no.
+- [ ] Si hay falla, la mostré con un contraejemplo o un caso concreto en el que las premisas valen y la conclusión no.
 
 Destacado:
 
@@ -83,6 +83,6 @@ Destacado:
 ## De dónde sale
 
 - Los cinco criterios salen de la evaluación sin IA de [`materia.json`](../materia.json) (desarmar un argumento nuevo, identificar sus premisas y explicar si justifican la conclusión; explicar una decisión, predecir el efecto de un cambio y comprobarlo) y de sus contenidos (fuentes primarias y secundarias, sesgos de confirmación y anclaje, respuestas de un modelo plausibles pero falsas, cómo expresar incertidumbre).
-- Los tres niveles y la regla de calificar solo lo demostrado son los de las rúbricas de los desafíos ([DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), sección 5). Las rúbricas analíticas con criterios observables son más confiables para decidir «logrado o no» que para notas finas: Jonsson y Svingby (2007), [The use of scoring rubrics](https://doi.org/10.1016/j.edurev.2007.05.002).
+- Los tres niveles y la regla de calificar solo lo demostrado son los de las rúbricas de los desafíos ([DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), sección 5). Sobre la confiabilidad y la validez de las rúbricas, ver la revisión de Jonsson y Svingby (2007), [The use of scoring rubrics](https://doi.org/10.1016/j.edurev.2007.05.002), que también cita DESAFIOS.md en su sección 6.
 - La devolución por criterio, que dice qué faltó y qué repasar en lugar de dar solo una nota, sigue a Hattie y Timperley (2007), [The Power of Feedback](https://doi.org/10.3102/003465430298487).
 - Los criterios cubren las mismas dimensiones que la rúbrica de pensamiento crítico VALUE de la AAC&U (explicar el problema, evidencia, supuestos y contexto, posición propia, conclusiones): [Critical Thinking VALUE Rubric](https://www.aacu.org/initiatives/value-initiative/value-rubrics/value-rubrics-critical-thinking). Se enlaza, no se copia.

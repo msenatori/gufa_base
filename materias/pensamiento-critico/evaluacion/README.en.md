@@ -1,5 +1,5 @@
 ---
-original: da9cc369b00f
+original: ebfa99e0cdf7
 ---
 
 # Critical Thinking assessment
@@ -12,7 +12,7 @@ Three ways to check what you learned in the subject. None of them uses AI inside
 | [`lista.en.md`](lista.en.md) | The same rubric as observable boxes, to check without AI: on your own or with someone else, from what you wrote or recorded. | You or the other person |
 | [`verdadero-falso.json`](verdadero-falso.json) | A bank of 50 true-or-false statements, with “I don't know” as an option. Each attempt draws 20. | The site, on its own |
 
-All three use the same five criteria, which come from the assessment without AI in [`materia.json`](../materia.json):
+All three use the same five criteria. Criteria 1, 2 and 5 come from the assessment without AI in [`materia.json`](../materia.json), and criteria 3 and 4 from its contents (primary and secondary sources, confirmation and anchoring biases, plausible but false model answers, how to express uncertainty):
 
 1. Reconstruct an argument.
 2. Judge whether the premises justify the conclusion.

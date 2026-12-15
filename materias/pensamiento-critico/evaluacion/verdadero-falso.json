@@ -99,7 +99,7 @@
     {
       "id": "vf-rec-09",
       "tipo": "opcion",
-      "enunciado": "«Todos los empleados nuevos recibieron la capacitación. Ana es nueva.» Estas dos premisas alcanzan para concluir que Ana recibió la capacitación.",
+      "enunciado": "«Todos los empleados nuevos recibieron la capacitación. Ana es una empleada nueva.» Estas dos premisas alcanzan para concluir que Ana recibió la capacitación.",
       "opciones": [
         "Verdadero",
         "Falso",
@@ -579,7 +579,7 @@
     {
       "id": "vf-dec-09",
       "tipo": "opcion",
-      "enunciado": "Si al comprobar el resultado no coincide con lo predicho, eso demuestra que algún supuesto falló, y conviene explicar cuál en lugar de descartar el dato.",
+      "enunciado": "Si al comprobar el resultado no coincide con lo predicho, eso indica que algún supuesto o la medición falló, y conviene explicar cuál en lugar de descartar el dato.",
       "opciones": [
         "Verdadero",
         "Falso",

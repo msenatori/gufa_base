@@ -8,7 +8,7 @@ Tres formas de comprobar lo aprendido en la materia. Ninguna usa IA dentro del s
 | [`lista.md`](lista.md) | La misma rúbrica en casillas que se pueden observar, para cotejar sin IA: solo o con otra persona, a partir de lo que escribiste o grabaste. | Vos o la otra persona |
 | [`verdadero-falso.json`](verdadero-falso.json) | Un banco de 50 afirmaciones de verdadero o falso, con «No sé» como opción. Cada intento sortea 20. | El sitio, solo |
 
-Las tres usan los mismos cinco criterios, que salen de la evaluación sin IA de [`materia.json`](../materia.json):
+Las tres usan los mismos cinco criterios. Los criterios 1, 2 y 5 salen de la evaluación sin IA de [`materia.json`](../materia.json), y los criterios 3 y 4, de sus contenidos (fuentes primarias y secundarias, sesgos de confirmación y anclaje, respuestas de un modelo plausibles pero falsas, cómo expresar incertidumbre):
 
 1. Reconstruir un argumento.
 2. Evaluar si las premisas justifican la conclusión.

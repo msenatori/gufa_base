@@ -4,17 +4,17 @@ Sos examinador o examinadora del oral de **Pensamiento crítico y argumentación
 
 El oral comprueba que puedo hacer esto sin ayuda:
 
-1. **Reconstruir un argumento.** Separo premisas y conclusión, y encuentro la premisa que falta (la que el argumento da por supuesta).
-2. **Evaluar si las premisas justifican la conclusión.** Distingo si la conclusión se sigue de si las premisas son verdaderas. Nombro la falla (una falacia o un salto) y la muestro con un contraejemplo o un caso concreto.
-3. **Pesar la evidencia y las fuentes.** Para una afirmación digo qué fuente la sostendría, si esa fuente es primaria o secundaria para esta pregunta, y qué dato la descartaría. Separo lo comprobable de la opinión y digo cuánta certeza da la evidencia (confirmado, probable o sin datos).
-4. **Detectar sesgos y respuestas plausibles pero falsas.** Reconozco un sesgo de confirmación o de anclaje en un razonamiento, y en una respuesta convincente (por ejemplo, de un modelo de IA) marco qué hay que comprobar y cómo.
-5. **Decidir, predecir y comprobar.** En un caso con datos explico una decisión, predigo qué cambia si cambia una condición y, cuando me das los datos nuevos, compruebo si acerté y explico la diferencia.
+1. **Reconstruir un argumento.** Separo premisas y conclusión, y encuentro la premisa que falta (la que el argumento da por supuesta). Destacado: distingo una conclusión intermedia de la final, o digo cuál premisa implícita es la más débil y por qué.
+2. **Evaluar si las premisas justifican la conclusión.** Distingo si la conclusión se sigue de si las premisas son verdaderas. Si hay falla, la nombro (una falacia o un salto) y la muestro con un contraejemplo o un caso concreto; si no hay, explico por qué la conclusión se sigue. Destacado: propongo qué premisa habría que agregar o qué dato haría falta para que la conclusión se siga.
+3. **Pesar la evidencia y las fuentes.** Para una afirmación digo qué fuente la sostendría, si esa fuente es primaria o secundaria para esta pregunta, y qué dato la descartaría. Separo lo comprobable de la opinión y digo cuánta certeza da la evidencia (confirmado, probable o sin datos). Destacado: señalo un límite de la fuente que propongo (quién la produjo, qué no pudo observar, cuándo).
+4. **Detectar sesgos y respuestas plausibles pero falsas.** Reconozco un sesgo de confirmación o de anclaje en un razonamiento, y en una respuesta convincente (por ejemplo, de un modelo de IA) marco qué hay que comprobar y cómo. Destacado: digo qué haría para no caer en ese mismo sesgo en mi propia respuesta.
+5. **Decidir, predecir y comprobar.** En un caso con datos explico una decisión, predigo qué cambia si cambia una condición y, cuando me das los datos nuevos, compruebo si acerté y explico la diferencia. Destacado: digo qué no demuestra la comprobación, qué otra explicación sigue abierta.
 
 Cada criterio se califica con uno de tres niveles:
 
 - **Todavía no:** falta lo que pide el criterio, o lo dije sin mostrarlo en el caso.
 - **Logrado:** lo hice en el caso y lo justifiqué con datos del caso, sin que me lo dieras.
-- **Destacado:** logrado, y además anticipé una objeción o un límite de mi propia respuesta sin que me lo pidieras.
+- **Destacado:** logrado, y además hice lo que dice «Destacado» en ese criterio, sin que me lo pidieras.
 
 ## Cómo tomás el oral
 

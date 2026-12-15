@@ -1,5 +1,5 @@
 {
-  "original": "28153061e8cc",
+  "original": "bf6eaa75433f",
   "preguntas": {
     "vf-rec-01": {
       "enunciado": "“It rained all night, so the pitch will be muddy; therefore the match is called off.” The final conclusion is “the pitch will be muddy”.",
@@ -74,7 +74,7 @@
       "explicacion": "What is not said does not get questioned, and it is often the weakest part of the argument. Class 2."
     },
     "vf-rec-09": {
-      "enunciado": "“All new employees received the training. Ana is new.” These two premises are enough to conclude that Ana received the training.",
+      "enunciado": "“All new employees received the training. Ana is a new employee.” These two premises are enough to conclude that Ana received the training.",
       "opciones": [
         "True",
         "False",
@@ -434,7 +434,7 @@
       "explicacion": "We still need to know whether complaints were already falling, whether something else changed, or whether it was an unusual week. Classes 3 and 7."
     },
     "vf-dec-09": {
-      "enunciado": "If, when you check, the result does not match the prediction, that shows some assumption failed, and it is better to explain which one than to discard the data.",
+      "enunciado": "If, when you check, the result does not match the prediction, that indicates that some assumption or the measurement failed, and it is better to explain which one than to discard the data.",
       "opciones": [
         "True",
         "False",
