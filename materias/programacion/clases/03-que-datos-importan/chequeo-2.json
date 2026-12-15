@@ -2,10 +2,10 @@
   "preguntas": [
     {
       "id": "c2-1",
-      "enunciado": "Caso ficticio. Desde S hay dos puentes c y d hasta I. De I a J solo está g. Completá la razón pendiente: ¿qué tienen en común c,g y d,g y por qué la lista de zonas no dice si se usó c?",
+      "enunciado": "Caso ficticio. Entre P y Q hay un solo camino, m. Entre Q y R hay dos, n y t. Desde P se recorrió m,n o m,t. En el registro solo quedaron los lugares en orden. ¿Se puede saber si se usó n? Justificá comparando las dos copias.",
       "tipo": "abierta",
-      "respuesta_modelo": "La copia S,I,J corresponde a ambos recorridos.",
-      "explicacion": "Los dos dejan S,I,J. La primera transición admite c o d y el final por g es el mismo, así que no queda una señal que distinga el uso de c. Una llegada compartida no bastaba: había que comparar toda la lista visible. En la clase 4, buscá dos pagos del mismo total que respondan distinto a una condición.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: dos registros."
+      "respuesta_modelo": "No. Tanto m,n como m,t dejan P,Q,R. El último tramo puede ser n o t, y solo el primer recorrido usa n.",
+      "explicacion": "No se puede saber. Desde P, ambos recorridos usan m hasta Q y terminan en R. Las dos copias dicen P,Q,R, pero una corresponde al camino n y la otra al t en el segundo tramo. No basta con comparar los destinos. En la clase 4, buscá dos pagos del mismo total que respondan distinto a una condición.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: red de tres lugares con caminos paralelos al final."
     },
     {
       "id": "c2-2",
@@ -21,15 +21,15 @@
     },
     {
       "id": "c2-3",
-      "enunciado": "Caso ficticio. Entre J y S solo está f; entre I y J solo está g. Para la copia I,J,S, ¿qué orden de puentes se recupera?",
+      "enunciado": "Caso ficticio. Un circuito tiene tres tramos de ida y vuelta: u une B y C, v une C y A, w une A y B. Solo quedó A,C,B. ¿Qué tramos se usaron en orden?",
       "tipo": "opcion",
       "opciones": [
-        "f, g",
-        "g, g",
-        "g, f"
+        "u, v",
+        "w, u",
+        "v, u"
       ],
       "correcta": 2,
-      "explicacion": "Se recupera g, f: cada par sucesivo fija una única línea. Empezar con f no sale de I y repetir g volvería a I. En la clase 4, comprobá cuándo las condiciones fuerzan un único pago.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: cruces únicos."
+      "explicacion": "Se usaron v, u: de A a C va v y de C a B va u. Empezar por u no permite salir de A; empezar por w lleva a B antes de tiempo. En la clase 4, comprobá cuándo una condición fuerza una única elección.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: circuito de tres zonas a partir de tres conexiones del mapa."
     }
   ]
 }

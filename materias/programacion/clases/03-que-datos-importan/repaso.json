@@ -2,29 +2,29 @@
   "preguntas": [
     {
       "id": "rep-1",
-      "enunciado": "Caso ficticio. Para pagar 36 centavos exactos con sellos de 3 y 7, sin límite, piden todos los repartos sin distinguir el orden. Alguien presenta doce de 3 y da por cerrado el trabajo. Elegí cómo revisar el informe y defendé tu elección. ¿Aceptarías el cierre? Mostrá una prueba y explicá qué demuestra la suma presentada. (2 min)",
+      "enunciado": "Caso ficticio. Se piden todos los pagos exactos de 36 centavos con sellos de 3 y 7, sin límite ni vuelto. Cada par indica (cantidad de treses, cantidad de sietes). El orden de entrega no importa. Informe A: (12, 0) → 12 × 3 = 36; (5, 3) → 5 × 3 + 3 × 7 = 37. Informe B: (12, 0) → 12 × 3 = 36. ¿Qué revisarías en cada informe y por qué? Justificá las correcciones y probá que tu lista final está completa sin tomar ningún informe como garantía. (3 min)",
       "tipo": "abierta",
-      "respuesta_modelo": "Revisaría el pedido de todos los repartos. Doce treses dan 36, pero eso solo prueba que existe un pago. Rechazo el cierre: cinco treses y tres sietes dan 15 + 21 = 36 y no figuran.",
-      "explicacion": "Revisaría si cubrió todas las posibilidades. La cuenta da 36, pero cinco de 3 y tres de 7 también: 15 + 21 = 36. Rechazo el cierre. Volvé al pedido antes de repetir la suma. Con cero a cinco sietes quedan 36, 29, 22, 15, 8 y 1; solo 36 y 15 se cubren con treses. En la clase 4, decidí si una prueba alcanza para todos los importes prometidos.\n\nFuente: [Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y [Abelson y Sussman, con J. Sussman; adaptación de Henz y Wrigstad con J. Sussman, Counting change](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: importe y control de cobertura."
+      "respuesta_modelo": "En A reviso la cuenta: 15 + 21 = 36, no 37. Conservo los dos pares. En B la suma es correcta, pero falta (5, 3). Con cero a cinco sietes quedan 36, 29, 22, 15, 8 y 1. Solo 36 y 15 admiten treses y seis sietes ya exceden 36. Así obtengo solo (12, 0) y (5, 3).",
+      "explicacion": "En A hay que corregir el resultado, no descartar el par: 5 × 3 + 3 × 7 = 15 + 21 = 36. En B, volver a sumar no detecta el pago omitido. Para revisar la lista, probá de cero a cinco sietes: quedan 36, 29, 22, 15, 8 y 1. Solo 36 y 15 son múltiplos de 3 y fijan doce y cinco treses, respectivamente. Seis sietes ya suman 42. Por eso A incluye todos los pares y a B le falta (5, 3). En la clase 4, distinguí una cuenta correcta de una prueba que cubre todos los casos.\n\nFuente: [Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y [Abelson y Sussman, con J. Sussman; adaptación de Henz y Wrigstad con J. Sussman, Counting change](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: dos informes y prueba de cobertura."
     },
     {
       "id": "rep-2",
-      "enunciado": "Caso ficticio. Para pagar 34 centavos exactos con sellos de 3 y 7, sin límite ni vuelto, ya apartaste uno de 7. Dos notas dicen «faltan 27». Una permite seguir con ambos valores y la otra solo con treses. ¿Se pueden fusionar si hay que saber qué sello está permitido poner ahora? Probá tu decisión con un solo paso, sin terminar el pago. (2 min)",
+      "enunciado": "Caso ficticio. Para pagar 34 centavos exactos con sellos de 3 y 7, sin límite ni vuelto, ya apartaste uno de 7. Dos notas dicen «faltan 27». Una permite seguir con ambos valores y la otra solo con treses. ¿Se pueden fusionar si hay que saber qué sello está permitido poner ahora? Probá tu decisión con un solo paso, sin terminar el pago. (1 min)",
       "tipo": "abierta",
       "respuesta_modelo": "No. Si agrego un 7, quedan 20. Ese paso está permitido en la primera nota y prohibido en la segunda, aunque ambas parten del mismo saldo.",
       "explicacion": "No se pueden fusionar. Desde 27, pasar a 20 con un 7 está permitido solo en la primera nota. Pasar a 24 con un 3 sirve en ambas, pero esa coincidencia no recupera el permiso perdido. En la clase 4, revisá qué condición debe seguir cumpliéndose al agregar un sello.\n\nFuente: [Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y [Abelson y Sussman, con J. Sussman; adaptación de Henz y Wrigstad con J. Sussman, Counting change](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: importe y permisos."
     },
     {
       "id": "rep-3",
-      "enunciado": "Caso ficticio. Escribís los enteros positivos de menor a mayor, sin dejar huecos en cada fila. Los múltiplos de 3 van arriba y los demás abajo. ¿Qué número queda justo a la derecha de 101 en la fila de abajo? (1 min)",
+      "enunciado": "Caso ficticio. Una impresora procesa las páginas de un libro en orden, desde la 1. Envía cada página cuyo número es múltiplo de 3 a encuadernar y las demás a revisar. Después de la página 11, ¿cuál recibe a continuación quien revisa? (1 min)",
       "tipo": "opcion",
       "opciones": [
-        "103",
-        "102",
-        "104"
+        "13",
+        "12",
+        "14"
       ],
       "correcta": 0,
-      "explicacion": "El 103. El 102 va arriba porque es 3 × 34. El 103 va abajo y aparece antes que el 104. El siguiente entero no siempre ocupa el siguiente lugar de la fila. En la clase 4, comprobá si el paso que proponés llega al siguiente caso que necesitás.\n\nFuente: [Manes ©2018, Problem Bank 12](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: regla verbal y nuevo punto de partida."
+      "explicacion": "Recibe la 13. La 12 sigue en la impresora, pero va a encuadernar porque 12 = 3 × 4. La 14 también va a revisión, pero llega después de la 13. En la clase 4, comprobá si un paso llega al siguiente caso que exige la regla.\n\nFuente: [Manes ©2018, Problem Bank 12](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: selección por destino de páginas."
     }
   ]
 }

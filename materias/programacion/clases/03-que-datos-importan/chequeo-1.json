@@ -21,15 +21,15 @@
     },
     {
       "id": "c1-3",
-      "enunciado": "Caso ficticio. Un paseo empieza en N. Los únicos puentes de este recorte son g entre I y J, a entre N e I, f entre J y S. ¿Qué orden de cruces se puede seguir?",
+      "enunciado": "Caso ficticio. Cada casa A, B y C está conectada a cada servicio X, Y y Z. No hay otras líneas. Podés seguirlas en ambos sentidos. ¿Qué recorrido se puede trazar sin levantar el lápiz?",
       "tipo": "opcion",
       "opciones": [
-        "a, g, f",
-        "a, f, g",
-        "g, a, f"
+        "A, X, B, Y",
+        "A, B, X, Y",
+        "A, X, Y, B"
       ],
       "correcta": 0,
-      "explicacion": "Solo a, g, f enlaza N con I, luego J y finalmente S. La segunda lista intenta usar f desde I y la tercera arranca por g desde N. En la clase 4, comprobá si cada paso del plan parte de un caso permitido.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: continuidad."
+      "explicacion": "A, X, B, Y usa tres líneas existentes: A–X, X–B y B–Y. No hay línea entre las casas A y B ni entre los servicios X e Y. En la clase 4, comprobá si cada paso parte de un caso permitido.\n\nFuente: [Levin ©2013–2019, Graph Theory](https://discrete.openmathbooks.org/dmoi3/ch_graphtheory.html) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traducción y adaptación: ejemplo 4.0.2, letras y continuidad."
     }
   ]
 }

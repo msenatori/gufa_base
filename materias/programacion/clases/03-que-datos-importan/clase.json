@@ -1,7 +1,7 @@
 {
   "id": "programacion/03",
   "titulo": "Qué datos importan",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "estado": "borrador",
   "objetivos": [
     "Dibujar una red en papel y comprobar que conserva cada conexión del relato.",
@@ -16,7 +16,7 @@
     {
       "ref": "red-puentes",
       "grupo": "base",
-      "para_que": "En inglés, después de la final. Contrastá tu dibujo con el comienzo del capítulo 4 y la última red con el ejemplo 4.0.1."
+      "para_que": "En inglés, después de la final. Compará los dibujos con el mapa inicial y las redes de los ejemplos 4.0.1 y 4.0.2."
     },
     {
       "ref": "torre",
@@ -26,7 +26,7 @@
     {
       "ref": "banco",
       "grupo": "base",
-      "para_que": "En inglés, después de la final. Contrastá la regla de las filas del problema 12 y los valores del 15."
+      "para_que": "En inglés, después de la final. Contrastá la regla de selección del problema 12 y los valores de los sellos del 15."
     },
     {
       "ref": "cambio",
