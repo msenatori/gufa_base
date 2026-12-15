@@ -1,0 +1,32 @@
+{
+  "id": "base",
+  "titulo": "Materias comunes de GUFA",
+  "version": "0.1.0",
+  "repo": "msenatori/gufa_base",
+  "idiomas": ["es", "en"],
+  "descripcion": "Las materias que sirven para más de una carrera. Cada carrera las suma a su plan en el paso que le toca, y lo que alguien avanza en una de ellas cuenta en todas las carreras que la usan.",
+  "materias": [
+    {
+      "id": "pensamiento-critico",
+      "titulo": "Pensamiento crítico y argumentación",
+      "requiere": [],
+      "junto_con": "escritura"
+    },
+    {
+      "id": "programacion",
+      "titulo": "Programación y computación",
+      "requiere": []
+    },
+    {
+      "id": "logica",
+      "titulo": "Lógica y matemática discreta",
+      "requiere": []
+    },
+    {
+      "id": "escritura",
+      "titulo": "Escritura y comunicación técnica",
+      "requiere": ["pensamiento-critico"],
+      "junto_con": "pensamiento-critico"
+    }
+  ]
+}
