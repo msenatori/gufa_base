@@ -1,10 +1,10 @@
 # Una decisión que ahora podés defender
 
-## Compará tus hojas · 6 min
+## Compará tus hojas (6 min)
 
 Recuperá tu respuesta a la pregunta previa y el intento de distancias, incluida tu confianza de 1 a 5. No reconstruyas lo que faltó ni califiques esa hoja. Compará lo que efectivamente escribiste con básquet y temperatura: ¿qué conservaste y qué cambiaste? No compares puntajes: los casos no exigen lo mismo.
 
-## Revisá con esta rúbrica propia · 14 min
+## Revisá con esta rúbrica propia (14 min)
 
 Aplicá los cuatro pasos solo a A de la primera pregunta final (10 min). Marcá cada paso en tu hoja: **correcto**, **incorrecto**, **incompleto** o **no observable**. Subrayá la evidencia o indicá qué falta. No sumes puntos.
 
@@ -17,7 +17,7 @@ En B revisá solo el cálculo con signos y la comprobación (4 min). Al comparar
 
 En A separá plan de cálculo. Elegir sumar donde había que restar afecta el plan. Restar mal en una operación bien elegida afecta el cálculo. No vuelvas a contar un error arrastrado. Con un número suelto el plan no es observable.
 
-## Informe de verificación · 10 min
+## Informe de verificación (10 min)
 
 - Hice sin ayuda… Consulté… Donde hice una predicción esperaba… Observé… Esto descarta… No demuestra…
 - Si recibí ayuda, incluso de un asistente cuando no estaba permitido, dejo anotado qué pedí, qué sugerencia descarté y por qué, y cómo comprobé lo aceptado. Sin conversaciones ni datos personales.

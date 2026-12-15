@@ -1,4 +1,4 @@
-# ¿Firmarías este informe?
+# ¿Firmarías este informe? (20 min)
 
 Sin ayuda. Informe ficticio sobre los mismos sellos. Hay **un error de razonamiento**. Antes de comprobar, anotá qué esperás poder reconstruir a partir de cada afirmación. Para cada una de las seis, anotá en papel tu veredicto y una cuenta o razón que lo sostenga. Identificá el paso defectuoso, aportá evidencia que lo refute y reparalo sin descartar lo que sí sirve. Distinguí una conclusión falsa de una conclusión sin respaldo suficiente.
 

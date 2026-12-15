@@ -1,13 +1,13 @@
 ---
-original: a38a62e920af
+original: bb6643f43620
 ---
 # A decision you can now defend
 
-## Compare your sheets · 6 min
+## Compare your sheets (6 min)
 
 Retrieve your answer to the preliminary question and your distance attempt, including your confidence from 1 to 5. Do not reconstruct missing work or grade that sheet. Compare what you actually wrote with basketball and temperature: what did you keep and what did you change? Do not compare scores: the cases make different demands.
 
-## Review with this course rubric · 14 min
+## Review with this course rubric (14 min)
 
 Apply the four steps only to A in the first final question (10 min). Mark each step on your sheet: **correct**, **incorrect**, **incomplete** or **not observable**. Underline the evidence or note what is missing. Do not add points.
 
@@ -20,7 +20,7 @@ For B review only the signed arithmetic and check (4 min). When comparing the th
 
 In A separate plan from arithmetic. Choosing addition where subtraction was needed affects the plan. Subtracting incorrectly in a well-chosen operation affects arithmetic. Do not recount a propagated error. A lone number leaves the plan unobservable.
 
-## Verification report · 10 min
+## Verification report (10 min)
 
 - I did this unaided… I consulted… Where I made a prediction I expected… I observed… This rules out… It does not prove…
 - If I received help, including from an assistant when not allowed, I record what I requested, what suggestion I rejected and why, and how I checked what I accepted. No conversations or personal details.
