@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "En el caso ficticio del mostrador, ¿qué anotación distingue los dos pedidos de 10 si importa la secuencia?",
+      "tipo": "opcion",
+      "opciones": [
+        "El importe del franqueo",
+        "La cantidad total de sellos",
+        "El valor del primer sello"
+      ],
+      "correcta": 2,
+      "explicacion": "El primero fue de 3 en un pedido y de 7 en el otro. Ambos tienen dos sellos y suman 10; ni la suma ni la cantidad guardan la secuencia. En la clase 3, buscá dos rutas que el dibujo confunda. Después de la final: adaptación de M. Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), y de H. Abelson y G. J. Sussman con J. Sussman, [SICP, adaptación de M. Henz y T. Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción y cambio de registro."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Con esos sellos, alguien propone separar «usa algún 3» de «usa algún 7». Mostrá el defecto con una entrega.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Un 3 y un 7 entrarían en ambos grupos.",
+      "explicacion": "Cubrir las posibilidades no evita repetirlas. Probá cada etiqueta con el mismo reparto mixto. En la clase 3, buscá dos rutas que el dibujo confunda. Después de la final: adaptación de M. Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), y de H. Abelson y G. J. Sussman con J. Sussman, [SICP, adaptación de M. Henz y T. Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción y contraste de etiquetas."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "En el dibujo de 10 quedan dos puntos con resto 10. ¿Qué los distingue?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Al principio valen 3 y 7. En la rama sin 7 solo queda el 3.",
+      "explicacion": "No basta mirar el importe: quitar un valor permitido cambia lo que se puede completar. En la clase 3, probá qué cambia al borrar un dato del recorrido. Después de la final: adaptación de M. Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), y de H. Abelson y G. J. Sussman con J. Sussman, [SICP, adaptación de M. Henz y T. Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción y comparación de ramas."
+    }
+  ]
+}

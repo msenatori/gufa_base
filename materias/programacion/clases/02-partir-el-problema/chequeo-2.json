@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "En el caso ficticio de 17, completá tu razón para mantener el 7 cuando faltan 10. ¿Qué reparto se perdería?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Aparté uno, no el único. Si prohibiera otro, perdería 7 + 7 + 3.",
+      "explicacion": "Reservar una pieza reduce el importe, no la disponibilidad de ese valor. La provisión no tiene límite. En la clase 3, probá qué cambia al borrar un dato del recorrido. Después de la final: adaptación de M. Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), y de H. Abelson y G. J. Sussman con J. Sussman, [SICP, adaptación de M. Henz y T. Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción y dibujo parcial."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "En un pedido ficticio de 26 apartaste dos sellos de 7. ¿Qué anotás ahora como resto?",
+      "tipo": "opcion",
+      "opciones": [
+        "14 centavos",
+        "19 centavos",
+        "12 centavos"
+      ],
+      "correcta": 2,
+      "explicacion": "Faltan 12: 26 − 7 − 7. El 14 mide lo apartado y 19 sería el resto tras un solo paso. En la clase 4, reconstruí un pago nuevo a partir de otro. Después de la final: adaptación de M. Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), y de H. Abelson y G. J. Sussman con J. Sussman, [SICP, adaptación de M. Henz y T. Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción y seguimiento de dos reservas."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Si faltan 3 y decidiste no usar más sietes, ¿por qué no alcanza con anotar «un 3» para informar el pedido inicial?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Ese 3 solo cubre el resto. Necesito saber cuántos sietes quedaron apartados antes.",
+      "explicacion": "Una decisión sobre los sellos futuros no borra los anteriores. Al volver, recuperá cada reserva una vez. En la clase 4, reconstruí un pago nuevo a partir de otro. Después de la final: adaptación de M. Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), y de H. Abelson y G. J. Sussman con J. Sussman, [SICP, adaptación de M. Henz y T. Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción y distinción entre resto y pedido."
+    }
+  ]
+}

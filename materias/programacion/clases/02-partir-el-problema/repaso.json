@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "repaso-1",
+      "enunciado": "Caso ficticio. Kami tiene 44 billetes de un dólar y diez bolsillos. ¿Alcanza un reparto fallido para demostrar que no puede dejar cantidades distintas en todos? Justificá con un límite.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Incluso permitiendo un bolsillo vacío, el mínimo es 0 + 1 + … + 9 = 45. Solo tiene 44.",
+      "explicacion": "Probar otra distribución tampoco agotaría las posibilidades. Ordená las cantidades de menor a mayor: cada una debe superar a la anterior por al menos uno. En la clase 4, volvé a distinguir un ejemplo de una prueba que cubre todos los casos. Después de la final: adaptación de M. Manes, [Problem Bank 17](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción y pregunta sobre el alcance de la prueba."
+    },
+    {
+      "id": "repaso-2",
+      "enunciado": "Caso ficticio. En dos filas se escriben los enteros positivos en orden creciente, sin huecos dentro de cada fila. Arriba van los múltiplos de 3 y abajo los demás. ¿Qué queda a la derecha de 98 en la fila inferior? ¿Qué descarta el entero siguiente?",
+      "tipo": "abierta",
+      "respuesta_modelo": "El 100. El 99 es 3 × 33, así que va arriba. El 100 no es múltiplo de 3 y entre 99 y 100 no hay otro entero.",
+      "explicacion": "Avanzar uno en la cuenta no siempre es avanzar un lugar en la fila. Aplicá la regla de ubicación antes de elegir. En la clase 3, probá qué cambia al borrar un dato del recorrido. Después de la final: adaptación de M. Manes, [Problem Bank 12](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción y regla expresada con palabras."
+    },
+    {
+      "id": "repaso-3",
+      "enunciado": "Caso ficticio. Entre ocho monedas hay una falsa más liviana; las demás pesan igual. Se ponen dos a la izquierda y tres a la derecha. Si la izquierda pesa menos, ¿qué grupos siguen bajo sospecha?",
+      "tipo": "opcion",
+      "opciones": [
+        "Izquierda y monedas de afuera",
+        "Izquierda, derecha y afuera",
+        "Derecha y monedas de afuera"
+      ],
+      "correcta": 1,
+      "explicacion": "Puede estar a la izquierda, a la derecha o afuera. Aun con la falsa a la derecha, allí pesan dos auténticas más la falsa. La diferencia de cantidades impide aislar el efecto de la moneda. En la clase 3, probá qué cambia al borrar un dato del recorrido. Después de la final: adaptación de M. Manes, [Problem Bank 6](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción y pesada desigual para revisar el plan."
+    }
+  ]
+}

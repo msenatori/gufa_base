@@ -153,6 +153,28 @@
       "por_que": "Solo enlace. En Unit Tests distinguí un caso esperado de uno que revela un error. Hacé la prueba en papel.",
       "tipo": "curso",
       "revisado": null
+    },
+    {
+      "id": "cambio",
+      "titulo": "Structure and Interpretation of Computer Programs · Counting change",
+      "autor": "Harold Abelson y Gerald Jay Sussman con Julie Sussman. Adaptación de Martin Henz y Tobias Wrigstad con Julie Sussman",
+      "url": "https://sicp.sourceacademy.org/chapters/1.2.2.html#h1",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "El ejemplo de cambio permite comparar lo que queda por cubrir con los tipos disponibles. Solo el texto; no hace falta leer programas.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "suma-casos",
+      "titulo": "Discrete Mathematics: An Open Introduction · Additive and Multiplicative Principles",
+      "autor": "Oscar Levin",
+      "url": "https://discrete.openmathbooks.org/dmoi2/sec_counting-addmult.html#p-483",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "El principio aditivo permite revisar cuándo se pueden sumar dos conteos.",
+      "tipo": "documento",
+      "revisado": null
     }
   ]
 }

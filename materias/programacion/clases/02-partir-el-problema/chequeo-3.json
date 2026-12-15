@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Para los 20 del caso ficticio, reconstruí un reparto y justificá por qué no hay otro.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con cero, uno o dos sietes quedan 20, 13 o 6. Solo 6 admite treses: dos. Un tercer siete se pasa. El pago es 7 + 7 + 3 + 3.",
+      "explicacion": "Verificar la suma no explica la unicidad. Hay que cerrar todas las cantidades posibles de sietes y, para cada resto, solo cabe una cantidad de treses si la división es exacta. En la clase 4, volvé a distinguir un ejemplo de una prueba que cubre todos los casos. Después de la final: adaptación de M. Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), y de H. Abelson y G. J. Sussman con J. Sussman, [SICP, adaptación de M. Henz y T. Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción y pago autónomo."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "En otro dibujo de esos 20, la primera decisión es reservar un 3 o no usar ninguno. ¿Qué resto tiene la rama que reservó uno?",
+      "tipo": "opcion",
+      "opciones": [
+        "17 centavos",
+        "13 centavos",
+        "20 centavos"
+      ],
+      "correcta": 0,
+      "explicacion": "Quedan 17. Restar 7 repite el dibujo anterior sin leer la nueva decisión; dejar 20 sería excluir el 3, no apartarlo. En la clase 3, probá qué cambia al borrar un dato del recorrido. Después de la final: adaptación de M. Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), y de H. Abelson y G. J. Sussman con J. Sussman, [SICP, adaptación de M. Henz y T. Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción y inversión del valor elegido."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Dos hojas devuelven los mismos sellos en órdenes distintos. ¿Dónde buscarías una falla del dibujo?",
+      "tipo": "abierta",
+      "respuesta_modelo": "En la primera separación de sus rutas: comprobaría si ese mismo reparto cumple las dos etiquetas.",
+      "explicacion": "Mirar solo las sumas no distingue una repetición de dos pagos diferentes. Compará cantidades por valor y rastreá la primera separación. En la clase 3, buscá dos rutas que el dibujo confunda. Después de la final: adaptación de M. Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), y de H. Abelson y G. J. Sussman con J. Sussman, [SICP, adaptación de M. Henz y T. Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción y auditoría de duplicados."
+    }
+  ]
+}

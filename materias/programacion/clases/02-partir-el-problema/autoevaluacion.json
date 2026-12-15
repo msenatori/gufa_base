@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio, sin ayuda (14 min). Pagá 31 centavos exactos con sellos enteros de 3 y 7, sin límite ni vuelto. El orden no cuenta. Antes de comprobar, predecí cuántos repartos hay y qué refutaría tu respuesta. Dibujá las decisiones y sus cierres. Recuperá cada pago y defendé por qué cada reparto posible lleva a una única hoja exitosa y cada hoja exitosa devuelve un solo reparto. Guardá tu dibujo y un límite de tu prueba.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Espero más de una posibilidad; una lista completa con una sola me refutaría. En cada punto excluyo el 7 o reservo uno y conservo ambos tipos. Al reservar sucesivamente quedan 31, 24, 17, 10 y 3 contando el inicio. En cada salida sin más sietes solo sirven 24 y 3, los únicos múltiplos de 3. Un quinto 7 se pasa. Recupero ocho treses y un 7, o un 3 y cuatro sietes: 24 + 7 = 3 + 28 = 31. Para cada pago, la cantidad de sietes pendientes obliga a seguir o salir, nunca ambas. Al salir, el resto fija los treses; al volver, las reservas fijan los sietes. No prueba qué pasa con otros importes.",
+      "explicacion": "Una suma válida no demuestra que encontraste todas. Seguí un pago en ambos sentidos: cada decisión debe ser forzosa para ese pago, aunque el dibujo admita alternativas. En la clase 3, distinguí rutas por la primera decisión que las separa. Después de la final: adaptación de M. Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), y de H. Abelson y G. J. Sussman con J. Sussman, [SICP, adaptación de M. Henz y T. Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción y nuevo total con defensa de la correspondencia."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio, sin ayuda (6 min). De diez bolsas numeradas del 1 al 10, una contiene solo monedas de 1,1 onzas y las demás solo monedas de 1 onza. De cada bolsa tomás tantas monedas como indica su número. Predecí el peso si todas fueran normales. Tapá la lectura hasta anotar tu predicción: la balanza marca 55,7 onzas, exactas a la décima. ¿Qué bolsa tiene las más pesadas? Verificá tu elección sin otra pesada.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Espero 1 + 2 + … + 10 = 55 onzas si todas son normales. Sobran 0,7 onzas. Cada moneda pesada aporta 0,1 de más, así que son siete: la bolsa 7. Compruebo con 48 × 1 + 7 × 1,1 = 55,7 onzas.",
+      "explicacion": "El dato útil es el exceso sobre lo previsto, no el peso total. Revisá que la cantidad tomada identifique una sola bolsa. En la clase 3, probá qué dato permite distinguir dos posibilidades. Después de la final: adaptación de M. Manes, [Problem Bank 8](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción y pesada propuesta con lectura derivada de la bolsa 7."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio, sin ayuda (5 min). Tenés que pagar exactamente 27 centavos con cinco sellos enteros de 3 o 7 centavos, sin vuelto. Antes de elegir, estimá si van a predominar los de 3 o los de 7. ¿Qué pedido cumple ambas condiciones? Anotá una prueba y qué descarta cada alternativa. Guardá la hoja.",
+      "tipo": "opcion",
+      "opciones": [
+        "9 sellos de 3 y 0 de 7",
+        "2 sellos de 3 y 3 de 7",
+        "3 sellos de 3 y 2 de 7"
+      ],
+      "correcta": 1,
+      "explicacion": "Predominan los de 7: dos de 3 y tres de 7 suman 6 + 21 = 27 con cinco piezas. Nueve treses pagan 27 pero exceden la cantidad. Tres treses y dos sietes dan cinco piezas, pero suman 23. En la clase 4, ensayá otro pago con una condición adicional. Después de la final: adaptación de M. Manes, [Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/), y de H. Abelson y G. J. Sussman con J. Sussman, [SICP, adaptación de M. Henz y T. Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción y restricción de cantidad."
+    }
+  ]
+}
