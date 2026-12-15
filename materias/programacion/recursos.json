@@ -208,6 +208,39 @@
       "por_que": "La introducción distingue las aristas múltiples de los bucles y explica por qué no todas las definiciones admiten estos últimos.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "patrones",
+      "titulo": "Mathematics for Elementary Teachers · Beware of Patterns!",
+      "autor": "Michelle Manes",
+      "url": "https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/beware-of-patterns/",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "El ejemplo que empieza por 2, 4, 8 permite contrastar varias continuaciones.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "induccion-sellos",
+      "titulo": "Discrete Mathematics: An Open Introduction, 3.ª ed. · 2.5 Induction",
+      "autor": "Oscar Levin",
+      "url": "https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Al final del apartado sobre inducción fuerte se recupera el franqueo en grupos de importes consecutivos.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "induccion-es",
+      "titulo": "Inducción matemática",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Inducci%C3%B3n_matem%C3%A1tica",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "La comparación con una escalera distingue alcanzar el primer peldaño de poder seguir subiendo.",
+      "tipo": "documento",
+      "revisado": null
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Reconstruí la razón de la oficina de 5 y 8. Con pagos de 28 a 32 y sellos ilimitados, ¿por qué sumar 5 una y otra vez permite pagar cada entero desde 28?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Los cinco vecinos 28 a 32 pasan a 33 a 37. Como el salto vale lo mismo que la cantidad de vecinos, cada grupo empieza justo después del anterior y vuelve a tener cinco vecinos.",
+      "explicacion": "Los pagos de 28 a 32 dan los de 33 a 37 al sumar 5. Cada grupo vuelve a tener cinco vecinos y empieza justo después del anterior. Para cualquier pedido mayor que 32, restar 5 hasta bajar a 32 o menos termina entre 28 y 32. Deshacé cada resta con un sello."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Se parte únicamente de sobres de 50, 51, 53 y 54 centavos. A cada sobre se le pueden agregar tantos sellos de 5 como se quiera. ¿Cuál es el primer importe entero mayor que 54 que no se alcanza así?",
+      "tipo": "opcion",
+      "opciones": [
+        "55 centavos",
+        "56 centavos",
+        "57 centavos"
+      ],
+      "correcta": 2,
+      "explicacion": "Falta 57. Un sello más da 55, 56, 58 y 59. Para llegar a 57 con un solo sello habría que empezar en 52, que no figura. Con dos o más sellos el menor total es 60. Esto limita el procedimiento, no todos los pagos posibles."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Un sobre de 34 centavos lleva dos sellos de 5 y tres de 8. Solo se le agregan sellos de 5 hasta llegar a 39. ¿Cuántas piezas de 5 hay al final?",
+      "tipo": "opcion",
+      "opciones": [
+        "1",
+        "6",
+        "3"
+      ],
+      "correcta": 2,
+      "explicacion": "La diferencia es 5: agregué un cinco a los dos de partida. Ahora hay tres sellos de 5. Seis cuenta todas las piezas, incluidos los tres ochos.\n\nFuentes del bloque · Traducción y adaptación: [Levin ©2013–2019, §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html). Cambios de importes y de puntos de partida. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    }
+  ]
+}

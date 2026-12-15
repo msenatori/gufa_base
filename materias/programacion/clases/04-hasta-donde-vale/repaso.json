@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. Dos sobres de 37 centavos llevan diez sellos de 3 y uno de 7, o tres de 3 y cuatro de 7. Del sobre que salió quedó solo el importe. ¿Podés certificar que llevaba siete piezas? Justificá y proponé la marca mínima que habrías guardado para esa pregunta.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. 30 + 7 y 9 + 28 dan 37, pero salen 11 o 7 piezas. Guardaría una marca de sí o no para «exactamente siete».",
+      "explicacion": "No. Diez treses y un siete suman 37 con once piezas. Tres treses y cuatro sietes también suman 37, pero con siete piezas. Guardaría «exactamente siete: sí o no». Anotar la cantidad también sirve, aunque da más información de la necesaria."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Hay sellos enteros de 3 y de 7 centavos sin límite. Para pagar 40 justos, el registro trae once treses y un siete. Se pidieron todos los repartos, sin distinguir el orden. ¿Cerrarías el pedido? Hacé el control que corresponda y justificá tu decisión.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. En orden (treses, sietes), los dos repartos son (11, 1) y (4, 4). Para cero a cinco sietes quedan 40, 33, 26, 19, 12 y 5. Solo 33 y 12 se completan con treses.",
+      "explicacion": "No lo cerraría. Once treses y un siete dan 40, pero cuatro treses y cuatro sietes también. En orden (treses, sietes), son (11, 1) y (4, 4). Son los únicos: con cero a cinco sietes quedan 40, 33, 26, 19, 12 y 5. Solo 33 y 12 admiten treses y seis sietes ya se pasan."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Hay 24 turnos numerados del 1 al 24. La ventanilla A admite todos salvo los múltiplos de 3. La B admite todos salvo los múltiplos de 4. Cada persona tiene un turno distinto y puede elegir cualquier ventanilla que lo admita. ¿Cuántos turnos distintos sirven en al menos una ventanilla? Justificá tu recuento en papel.",
+      "tipo": "opcion",
+      "opciones": [
+        "22 turnos",
+        "16 turnos",
+        "18 turnos"
+      ],
+      "correcta": 0,
+      "explicacion": "Sirven 22 turnos. Solo el 12 y el 24 quedan fuera de las dos ventanillas. Los 16 que acepta A y los 18 que acepta B no bastan por separado. Tampoco se suman sin más: el turno 1, por ejemplo, se contaría dos veces.\n\nFuentes del bloque · Traducción y adaptación: [Manes ©2018, Problem Bank 12 y 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/); [Abelson y G. J. Sussman con J. Sussman, Counting change; versión de Henz y Wrigstad con J. Sussman](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1). De la retícula del problema 12 se conserva la separación de los múltiplos de 3. Se adaptó a turnos con dos ventanillas. Importes nuevos. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    }
+  ]
+}

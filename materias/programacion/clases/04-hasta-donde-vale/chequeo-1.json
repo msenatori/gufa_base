@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Recuperá la tira 2, 4, 8. ¿Es obligatorio que siga 16? Defendé tu respuesta con dos reglas y seis números por regla.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No. Duplicar da 2, 4, 8, 16, 32, 64. Sumar 2, 4, 6, 8 y 10 da 2, 4, 8, 14, 22, 32. Vale cualquier par de reglas que respete los tres primeros números y dé cuartos distintos.",
+      "explicacion": "No es obligatorio seguir con 16. Al duplicar obtenés 2, 4, 8, 16, 32, 64. Al sumar los pares desde 2 obtenés 2, 4, 8, 14, 22, 32. También vale repetir 2, 4, 8. Aceptá cualquier regla que respete los tres datos y se cumpla en los seis números escritos. Para mostrar que no hay una única continuación, las dos reglas deben diferir en el cuarto número."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. En una hoja, cada columna tiene tres importes consecutivos y la siguiente se obtiene sumando 3 a cada uno. Una columna trae 31, 32, 33. ¿Qué columna está dos lugares antes?",
+      "tipo": "opcion",
+      "opciones": [
+        "37, 38, 39",
+        "25, 26, 27",
+        "28, 29, 30"
+      ],
+      "correcta": 1,
+      "explicacion": "Dos vueltas atrás restan 6 a cada importe: 25, 26, 27. Restar 3 vuelve una columna; sumar 6 avanza dos."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Había solo dos sellos de 3 y dos de 7. De ahí se sacaron dos treses y un siete para un pago exacto de 13. Sin desarmarlo, ¿cuántos sellos de 3 más podés agregar con esas existencias?",
+      "tipo": "opcion",
+      "opciones": [
+        "0",
+        "1",
+        "2"
+      ],
+      "correcta": 0,
+      "explicacion": "Ninguno: los dos treses ya están en el sobre. Queda un siete, que no sirve para ese salto.\n\nFuentes del bloque · Traducción y adaptación: [Manes ©2018, Beware of Patterns!](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/beware-of-patterns/); [Manes ©2018, Problem Bank 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/); [Levin ©2013–2019, §2.5](https://discrete.openmathbooks.org/dmoi3/sec_seq-induction.html). Variantes de la tira y del franqueo. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    }
+  ]
+}
