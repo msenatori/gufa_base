@@ -3,7 +3,7 @@
   "titulo": "Resolución de problemas y programación",
   "version": "0.3.0",
   "saber_antes": [
-    "Podés empezar acá sin saber programar. Probá leer un acertijo y anotar qué datos te da y qué te pide."
+    "Sumar, restar y comparar números enteros en papel."
   ],
   "entender": [
     "Cómo pasar de un plan en papel a un programa y seguirlo línea por línea.",

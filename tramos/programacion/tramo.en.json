@@ -1,8 +1,8 @@
 {
-  "original": "520c8a332da1",
+  "original": "6ab5c38ea072",
   "titulo": "Problem solving and programming",
   "saber_antes": [
-    "You can start here without knowing how to code. Try reading a puzzle and writing down what it tells you and what it asks."
+    "Add, subtract and compare integers on paper."
   ],
   "entender": [
     "How to turn a plan on paper into a program and trace it line by line.",
