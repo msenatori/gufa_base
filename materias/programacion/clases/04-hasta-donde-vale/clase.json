@@ -44,6 +44,7 @@
       "para_que": "Después de la clase, usá la escalera de la introducción para explicar por qué hay que justificar dos cosas distintas."
     }
   ],
+  "decision": { "paso": "chequeo-2", "pregunta": "c2-2" },
   "pasos": [
     {
       "id": "previa",

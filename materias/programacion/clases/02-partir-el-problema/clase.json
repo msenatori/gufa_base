@@ -34,6 +34,7 @@
       "para_que": "En inglés. Al terminar, buscá en el ejemplo 1.1.1 qué impide contar una palabra dos veces."
     }
   ],
+  "decision": { "paso": "chequeo-2", "pregunta": "c2-2" },
   "pasos": [
     {
       "id": "previa",
