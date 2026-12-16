@@ -1,11 +1,11 @@
 {
   "id": "base",
-  "titulo": "Materias comunes de GUFA",
+  "titulo": "Tramos comunes de GUFA",
   "version": "0.1.0",
   "repo": "msenatori/gufa_base",
   "idiomas": ["es", "en"],
-  "descripcion": "Las materias que sirven para más de una carrera. Cada carrera las suma a su plan en el paso que le toca, y lo que alguien avanza en una de ellas cuenta en todas las carreras que la usan.",
-  "materias": [
+  "descripcion": "Cuatro tramos comunes a varios caminos de GUFA. Cada camino los ordena en su plan. Lo que avanzás en un tramo cuenta en todos los caminos que lo incluyen.",
+  "tramos": [
     {
       "id": "pensamiento-critico",
       "titulo": "Pensamiento crítico y argumentación",

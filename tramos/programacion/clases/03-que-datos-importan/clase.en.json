@@ -1,0 +1,81 @@
+{
+  "original": "787d139ba614",
+  "titulo": "Which data matter",
+  "saber_antes": [
+    "In programming class 2, recognize when two sequences represent the same payment and which detail gets left out (the order)."
+  ],
+  "entender": [
+    "Why recording the places in order can tell you where you ended up but leave out which bridge you crossed."
+  ],
+  "construir": {
+    "que": "Two drawings of the same seven-bridge network, with the riverbanks and islands in different positions in each drawing.",
+    "comprobar": "Recover the endpoints of each bridge from the second drawing and compare them with the story. Counting seven lines alone will miss a line that ends in the wrong area."
+  },
+  "objetivos": [
+    "Draw a network on paper and check that it keeps every connection in the story.",
+    "Show two walks that get confused when a piece of data is erased and give a question that can no longer be answered.",
+    "Justify which piece of data can be left out for another question and how far that decision holds."
+  ],
+  "bibliografia": {
+    "red-puentes": {
+      "para_que": "In English, after the final check. Compare your drawings with the initial map and the networks in Examples 4.0.1 and 4.0.2."
+    },
+    "torre": {
+      "para_que": "In English, after the final check. Compare your records with the rook’s steps at the start of section 1.2."
+    },
+    "banco": {
+      "para_que": "In English, after the final check. Contrast the selection rule in Problem 12 and the stamp values in Problem 15."
+    },
+    "cambio": {
+      "para_que": "In English, after the final check. Compare your reasoning with the one in “Counting change.” The text only."
+    },
+    "suma-casos": {
+      "para_que": "In English, after the final check. Contrast your decisions with the cards example and the clothes example in section 1.1."
+    },
+    "multigrafo": {
+      "para_que": "After the class, read the introduction and compare two bridges between the same areas with a line that starts and ends at the same point. Which of the two cases is a loop?"
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Your first rule (5 min)",
+      "texto": "Fictional case. Two people leave from the same place, cover the same number of stretches and arrive at the same destination. How would you decide whether they took the same walk? Write down what you would keep and what test could make you change your mind."
+    },
+    "repaso": {
+      "titulo": "Review the request (5 min)"
+    },
+    "apertura": {
+      "titulo": "The walk notebook (5 min)"
+    },
+    "lectura": {
+      "titulo": "From the map to the drawing (6 min)"
+    },
+    "chequeo-1": {
+      "titulo": "Without looking: connections (4 min)"
+    },
+    "lectura-2": {
+      "titulo": "One mark fewer (6 min)"
+    },
+    "chequeo-2": {
+      "titulo": "Without looking: records (4 min)"
+    },
+    "lectura-3": {
+      "titulo": "Another question (6 min)"
+    },
+    "chequeo-3": {
+      "titulo": "Without looking: the limit (4 min)"
+    },
+    "practica": {
+      "titulo": "An audit on paper (180 min)"
+    },
+    "error": {
+      "titulo": "Notes from the review (20 min)"
+    },
+    "final": {
+      "titulo": "Three new jobs (25 min)"
+    },
+    "entrega": {
+      "titulo": "Your decision and its test (30 min)"
+    }
+  }
+}

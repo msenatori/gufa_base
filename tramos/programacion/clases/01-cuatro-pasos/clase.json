@@ -1,0 +1,146 @@
+{
+  "id": "programacion/01",
+  "titulo": "Cuatro pasos para un problema que no conocés",
+  "version": "1.2.2",
+  "estado": "borrador",
+  "saber_antes": [
+    "Es la primera clase de Programación. Probá comparar dos cantidades y decir cuál es mayor o si son iguales."
+  ],
+  "entender": [
+    "Cómo una restricción puede invalidar un plan aunque las cuentas cierren.",
+    "Por qué dos repartos distintos pueden dar el mismo total."
+  ],
+  "construir": {
+    "que": "Un árbol de decisiones para identificar la moneda más liviana entre ocho en dos pesadas como máximo.",
+    "comprobar": "Simulá las ocho posibilidades en papel. Tapá la identidad de la falsa y decidí solo por las señales. Si dos monedas dan la misma secuencia, el árbol no las distingue."
+  },
+  "objetivos": [
+    "Representar los datos y la incógnita sin confundir el orden del relato con el del plan.",
+    "Resolver un acertijo en cuatro pasos y contrastar la predicción con evidencia en papel.",
+    "Distinguir una falla del plan de un error de cálculo y justificar una revisión."
+  ],
+  "requiere": [],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "puente-papel",
+      "grupo": "base",
+      "para_que": "Solo después de la final: contrastá los tiempos del puente con tu registro."
+    },
+    {
+      "ref": "acertijos",
+      "grupo": "base",
+      "para_que": "Después de la final: compará tus puntos de partida con 1.2."
+    },
+    {
+      "ref": "practica-im",
+      "grupo": "base",
+      "para_que": "Después de la final: revisá el orden en el problema 3."
+    },
+    {
+      "ref": "pasos",
+      "grupo": "base",
+      "para_que": "En inglés. Después del intento, contrastá tus decisiones con los cuatro pasos del inicio."
+    },
+    {
+      "ref": "banco",
+      "grupo": "base",
+      "para_que": "En inglés. Abrí recién después de la final para contrastar tus registros con los problemas 6, 11, 14, 15, 19, 20 y 21."
+    },
+    {
+      "ref": "polya",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Después de clase, ubicá el enfoque de Pólya en la reseña editorial."
+    }
+  ],
+  "decision": { "paso": "chequeo-2", "pregunta": "c2-2" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "En papel, sin ayuda ni fuentes · 5 min",
+      "texto": "¿Qué hacés primero cuando un problema no se parece a nada que viste?",
+      "sin_ia": true
+    },
+    {
+      "id": "intento",
+      "tipo": "lectura",
+      "titulo": "Primer intento sin ayuda · 10 min",
+      "archivo": "intento.md"
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "Qué cambia de lugar · 5 min",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Elegir un punto de partida · 7 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin mirar · 3 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Una razón que falta · 7 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin mirar · 3 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Una decisión propia · 7 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin mirar · 3 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Monedas y sellos · 165 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisar un argumento · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 35 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y la prueba · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

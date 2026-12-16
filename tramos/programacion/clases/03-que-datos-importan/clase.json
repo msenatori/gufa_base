@@ -1,0 +1,148 @@
+{
+  "id": "programacion/03",
+  "titulo": "Qué datos importan",
+  "version": "1.0.1",
+  "estado": "borrador",
+  "saber_antes": [
+    "En la clase 2 de Programación, reconocé cuándo dos secuencias representan el mismo pago y qué dato se descarta (el orden)."
+  ],
+  "entender": [
+    "Por qué anotar las zonas en orden puede alcanzar para saber dónde terminaste y aun así perder qué puente cruzaste."
+  ],
+  "construir": {
+    "que": "Dos dibujos de la red de siete puentes con las orillas y las islas en posiciones distintas.",
+    "comprobar": "Reconstruí desde el segundo dibujo los extremos de cada puente y cotejalos con el relato. Si una línea llega a la zona equivocada, contar siete líneas no alcanza para detectar el error."
+  },
+  "objetivos": [
+    "Dibujar una red en papel y comprobar que conserva cada conexión del relato.",
+    "Mostrar dos recorridos que se confunden al borrar un dato y dar una pregunta que ya no se puede responder.",
+    "Justificar qué dato se puede omitir para otra pregunta y hasta dónde vale esa decisión."
+  ],
+  "requiere": [
+    "programacion/02"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "red-puentes",
+      "grupo": "base",
+      "para_que": "En inglés, después de la final. Compará los dibujos con el mapa inicial y las redes de los ejemplos 4.0.1 y 4.0.2."
+    },
+    {
+      "ref": "torre",
+      "grupo": "base",
+      "para_que": "En inglés, después de la final. Compará tus registros con los pasos de la torre al inicio del apartado 1.2."
+    },
+    {
+      "ref": "banco",
+      "grupo": "base",
+      "para_que": "En inglés, después de la final. Contrastá la regla de selección del problema 12 y los valores de los sellos del 15."
+    },
+    {
+      "ref": "cambio",
+      "grupo": "base",
+      "para_que": "En inglés, después de la final. Compará tu razonamiento con el de “Counting change”. Solo el texto."
+    },
+    {
+      "ref": "suma-casos",
+      "grupo": "base",
+      "para_que": "En inglés, después de la final. Contrastá tus decisiones con el ejemplo de las cartas y el de la ropa del apartado 1.1."
+    },
+    {
+      "ref": "multigrafo",
+      "grupo": "profundizar",
+      "para_que": "Después de la clase, leé la introducción y compará dos puentes entre las mismas zonas con una línea que empieza y termina en el mismo punto. ¿Cuál de los dos casos es un bucle?"
+    }
+  ],
+  "decision": { "paso": "chequeo-1", "pregunta": "c1-3" },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Tu primera regla (5 min)",
+      "texto": "Caso ficticio. Dos personas salen del mismo lugar, recorren la misma cantidad de tramos y llegan al mismo destino. ¿Cómo decidirías si hicieron el mismo recorrido? Escribí qué guardarías y qué prueba podría hacerte cambiar de idea.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "archivo": "repaso.json",
+      "sin_ia": true,
+      "titulo": "Revisá el pedido (5 min)"
+    },
+    {
+      "id": "apertura",
+      "tipo": "lectura",
+      "titulo": "El cuaderno del paseo (5 min)",
+      "archivo": "apertura.md"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Del mapa al dibujo (6 min)",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin mirar: conexiones (4 min)",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Una marca menos (6 min)",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin mirar: registros (4 min)",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Otra pregunta (6 min)",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Sin mirar: el límite (4 min)",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Auditoría en papel (180 min)",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Notas de la revisión (20 min)",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Tres encargos nuevos (25 min)",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y su prueba (30 min)",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
-  "original": "8e7a1a9b0cff",
-  "titulo": "GUFA common subjects",
-  "descripcion": "The subjects that serve more than one program. Each program adds them to its plan at the step where they belong, and the progress someone makes in one of them counts in every program that uses it.",
-  "materias": {
+  "original": "c64f95e86fde",
+  "titulo": "Shared GUFA stages",
+  "descripcion": "Four stages shared by several GUFA paths. Each path puts them in order in its own plan. Your progress in a stage counts toward every path that includes it.",
+  "tramos": {
     "pensamiento-critico": {
       "titulo": "Critical thinking and argumentation"
     },
