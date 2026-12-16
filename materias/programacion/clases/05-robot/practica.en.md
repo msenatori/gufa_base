@@ -24,7 +24,7 @@ Write both strips before moving. Check each job. Make a copy of the two records 
 Draw a number line from 0 to 20. An instruction moves forward 3 or 7 places towards the larger numbers. A visit counts only when the token lands on the number, not when it jumps over it.
 
 - Start at 3 with two forward moves of different sizes. The checkpoint claims that the arrival tells whether you visited 6. Give your verdict. Now you only know that the start was 0 or 3 and that there was one move of each size. Compare two records: in one the arrival at 13 was kept and in the other the arrival was erased. What can you be sure of in each case about the start, the arrival and the visit to 6?
-- From 0, prepare every strip that reaches exactly 17. Defend that none is missing. On copies of that list, count how many work for each permit: visiting 14; visiting 10 or 14; visiting 3 or 10. For each “or”, one visit is enough and both are accepted too. Compare the last count with adding up the turns at two counter windows that can serve the same person.
+- From 0, prepare every strip that reaches exactly 17. Defend that none is missing. On copies of that list, count how many work for each permit: visiting 14; visiting 10 or 14; visiting 3 or 10. For each “or”, one visit is enough and both are accepted too. Compare the last count with adding up the queue numbers at two counter windows that can serve the same person.
 - A new service starts at 13 or 17 and from there only moves forward 3 at a time, with no limit on the line. It promises to reach every whole number from 17 on. Do you sign? Contrast your proof with starting from 0 under the original rules.
 
 **To pick up again:** keep the list with its visits and the reach of your verdict. Get the square track back.
