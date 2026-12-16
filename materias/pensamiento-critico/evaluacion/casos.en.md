@@ -1,5 +1,5 @@
 ---
-original: 2f1c86299c78
+original: a4fd3c275910
 ---
 
 # Cases to check yourself in Critical Thinking
@@ -8,11 +8,12 @@ Two cases, each with its variant. All of them are **fictional** and none comes f
 
 ## How to use them
 
-1. Choose a case (A or B) and answer it **without notes, without searching and without help**: in writing, out loud while recording yourself, or explaining it to someone else. Keep what you answered.
-2. Before comparing, write down your confidence from 1 (very little) to 5 (a lot) for each of the five questions.
-3. Only then read “To compare” for that case (the new data for question 5 is there too) and tick the [checklist](lista.en.md), copying into each box the sentence of yours that proves it.
-4. **On another day**, without looking at your earlier answers, do the variant of the same case (A2 or B2) and repeat steps 2 and 3.
-5. If a criterion is left at “not yet”, review the classes the checklist names and try the other case and its variant. If you have already used both, ask someone else to build you one with the same shape or use the [examiner](examinador.en.md).
+1. **Answer.** Choose a case (A or B) and answer it **without notes, without searching and without help**: in writing, out loud while recording yourself, or explaining it to someone else. Keep what you answered.
+2. **Write down your confidence.** Before comparing, give each question a number from 1 (very little) to 5 (a lot).
+3. **Compare and tick.** Read “To compare”, which also has the new data for question 5, and tick the [checklist](lista.en.md) with your sentence next to each box.
+4. **Another day, the variant.** Without looking at your earlier answers, solve the variant of the same case (A2 or B2) and repeat steps 2 and 3. It measures the same things with a different situation: don't expect the same answer.
+
+If a criterion is left at “not yet”, the checklist says what to review and how to go on. The [examiner](examinador.en.md) is optional: a text to paste into your own assistant, which gives you a practice oral with new cases and does not decide whether you passed.
 
 Each case has the same five questions, one per criterion. The fifth has two stages: first you decide and predict, and then, in “To compare”, you look at the new data and check.
 
@@ -47,28 +48,33 @@ The admissions log of the local hospital's emergency room records the motorbike 
 
 ## Case A2 · Variant (another day)
 
-At school No. 12, the parents' association wrote to the families: “Since the school meal supplier changed, twice as many children are absent with a stomach ache. The new food is making them ill. Either we cancel the contract now or the children will keep getting ill.”
+The water cooperative of a small town wrote to its members: “In June we replaced the pipes on Belgrano Street and since then complaints about leaks have gone down. On the other streets nothing was changed and complaints stayed the same. The new pipes work: we should also replace the ones on Sarmiento Street, which has the same 1980 pipe.”
 
-A mother commented: “My son says the new food tastes strange.” An AI assistant consulted by the parents' association answered: “A 2024 study by the National University showed that outsourced suppliers cause twice as many cases of food poisoning.” Nobody looked for that study.
+A member replied in the messaging group: “The cooperative always exaggerates to ask for money. In 2019 they said the tank was broken and it was no big deal.” The committee asked an AI assistant, which answered: “According to a 2023 report by the provincial regulator, the new pipe lasts twice as long as the 1980 one.” Nobody looked for that report.
 
-The attendance office log records absences for stomach upsets: week 1, 6; week 2, 5; week 3 (the new supplier started on Monday), 8; week 4, 14. In week 4, the provincial health ministry reported an outbreak of viral gastroenteritis in the city.
+The cooperative's complaint log records leak complaints each month. The technical report says that in those months there were no scheduled cuts and no pressure changes in the network.
+
+| Street | April | May | June (change on Belgrano) | July | August |
+|---|---|---|---|---|---|
+| Belgrano | 7 | 8 | 6 | 1 | 2 |
+| Other streets (average per street) | 3 | 3 | 4 | 3 | 3 |
 
 1. **Reconstruct.** Premises, intermediate conclusion, final conclusion and implicit premise.
-2. **Justification.** Does the conclusion follow? This time there is more than one flaw: name them and show them with the case.
-3. **Evidence.** For “the new supplier is making the children ill”: which source in the case is useful? Primary or secondary for that question? What evidence would rule it out? How much certainty does it give today?
-4. **Biases and plausible answers.** What bias do you see in the parents' association? What needs to be checked in the assistant's answer, and how?
-5. **Decide, predict and check.** What do you recommend to the school this week? Then predict: the ministry declares the outbreak over in week 5 and the supplier stays the same. Roughly how many absences do you expect in week 6?
+2. **Justification.** Do the premises justify the conclusion? If there is a flaw, name it and show it with the case. If there isn't, explain what makes it follow and how far.
+3. **Evidence.** For “the new pipes reduced leaks on Belgrano”: which source in the case supports it?, is it primary or secondary for that question?, what data would rule it out?, how much certainty does it give today?
+4. **Biases and plausible answers.** What bias do you see in the member's reply? What has to be checked in the assistant's answer, and how?
+5. **Decide, predict and check.** Do you recommend that the cooperative replace the pipes on Sarmiento? Decide and justify it with the table. Sarmiento had 6 complaints a month over the last year. Predict: if the pipes are replaced, how many complaints a month do you expect in the next two months, roughly?
 
 
 ### To compare (A2)
 
-**Week 6 data.** Week 6: 7 absences. Were you right? Explain the difference or the match and what this data does not show.
+**Sarmiento data.** The pipes were replaced. The next two months had 5 and 6 complaints. Were you right? Explain the difference or the match and what this data does not show.
 
-- **Reconstruct.** Premises: the supplier changed; absences went from 5–6 to 14. Intermediate: the new food makes them ill. Final: cancel now. Implicit: there is no other possible cause, and cancelling is the only way to stop the problem.
-- **Justification.** False cause (the outbreak coincides with week 4), “twice as many” picks the highest week, and a false dilemma: there are other options, such as asking for a test of the food or comparing with schools that have another supplier.
-- **Evidence.** The attendance office log is primary for counting absences, but it does not say the cause. The ministry's report is primary for the outbreak. It would be ruled out if absences also went up in week 4 at other schools without this supplier, or by a food safety test with no findings. Certainty: more absences, confirmed; that it is because of the supplier, no data.
-- **Biases.** Confirmation: the comment about the strange taste is taken as proof and the outbreak is left aside. The assistant's “study” has no title or authors: you have to look for it at the university. If it does not turn up, it does not exist for this decision, and even if it existed it would be about suppliers in general, not this one.
-- **Decide, predict and check.** Reasonable recommendation: do not cancel yet; ask for a test of the food and compare with other schools. Reasonable prediction: if the outbreak was the cause, week 6 goes back to 5–6. The data (7) is close; one more absence proves nothing with numbers this small, neither for nor against the supplier.
+- **Reconstruct.** Premises: the pipes on Belgrano were replaced in June; complaints on Belgrano went down from 6–8 to 1–2; on the other streets, with no change, they stayed the same; Sarmiento has the same old pipe. Intermediate: the new pipes reduce leaks. Final: the ones on Sarmiento should be replaced. Implicit: on Sarmiento the leaks come from the pipes, as on Belgrano, and complaints reflect leaks.
+- **Justification.** This time it follows, with limits. Unlike an “after this, therefore because of this”, there is a comparison over the same period with streets that did not change, the technical report rules out cuts and pressure changes, and the drop holds for two months. The conclusion is moderate (“we should”). The weakest part is the implicit premise about Sarmiento: having the same pipe does not ensure it leaks for the same reason.
+- **Evidence.** The complaint log is primary for complaints, not for leaks: a neighbour may stop complaining while the leak goes on. It would be ruled out by a night-flow measurement on Belgrano that does not go down, or by complaints rising again with the same pipe. Certainty: probable.
+- **Biases.** Confirmation: the member remembers a 2019 episode that fits their idea and does not look at the log; they also attack the cooperative instead of discussing the argument. The assistant's report has to be looked for at the regulator. If it does not turn up, it is not used, and even if it existed it would be about how long the pipe lasts, not about leaks in this network.
+- **Decide, predict and check.** Reasonable recommendation: replace the pipes on Sarmiento, or one stretch first, and measure before and after. Reasonable prediction with what was known: about 1 or 2 a month, as on Belgrano. The data (5 and 6) contradicts it. That does not make what happened on Belgrano false: it shows the implicit premise failed. On Sarmiento the leaks came from somewhere else, for example the connections to the houses. A well-supported argument can fail when carried to another place: that is why you measure.
 
 ---
 
@@ -106,34 +112,35 @@ The system's timesheet shows that the two test weeks coincided with the end-of-y
 
 ## Case B2 · Variant (another day)
 
-A swimming school moved the youth team's training from the afternoon to 7 in the morning. The coach wrote: “We asked the families and 6 of the 9 who replied say their children perform worse. Training early makes swimmers worse. Either we go back to the afternoon or they will leave the club.”
+A neighbourhood community library is discussing whether to lend books for three weeks instead of two. The president wrote: “Every library in the network has already moved to three weeks. The only one against it is the treasurer, who doesn't even read the newspaper. We have to change now.”
 
-At the first meeting, a mother said: “We lost two seconds per race.” Since then people have been arguing about whether it is one or three. An AI assistant that was consulted answered: “The national federation recommends not training before 8 in the morning.”
+At the first meeting, the treasurer said: “With three weeks we'll lose half the books.” Since then people have been arguing whether it would be 30 % or 70 %. An AI assistant that was asked answered: “Libraries that extend the loan period get 25 % more on-time returns.”
 
-The official competition stopwatch records the team's average in the 100 metres freestyle. The change of schedule coincided with the boiler breaking down, and since then the water has been at 24 °C instead of 27 °C.
+In October, the children's room tried the three-week period and the adults' room stayed with two. The loan log shows:
 
-| Competition | Training time | Water | Average in 100 m |
-|---|---|---|---|
-| September | Afternoon | 27 °C | 64.8 s |
-| October | Morning | 24 °C | 65.6 s |
-| November | Morning | 24 °C | 65.9 s |
+| Room and month | Period | Loans | Returned on time | Not returned a month after the due date |
+|---|---|---|---|---|
+| Children, September | 2 weeks | 115 | 81 | 3 |
+| Children, October | 3 weeks | 120 | 102 | 2 |
+| Adults, September | 2 weeks | 148 | 104 | 3 |
+| Adults, October | 2 weeks | 150 | 105 | 3 |
 
 1. **Reconstruct.** Premises, intermediate conclusion, final conclusion and implicit premise.
-2. **Justification.** Does the conclusion follow? If there are flaws, name them and show them with the case.
-3. **Evidence.** For “training early makes the times worse”: which source in the case is most useful? Primary or secondary for that question? What evidence would rule it out? How much certainty does it give today?
-4. **Biases and plausible answers.** What bias do you see in the discussion about the seconds? What needs to be checked in the assistant's answer, and how?
-5. **Decide, predict and check.** Would you go back to the afternoon now? Decide and justify it with the table. Then predict: in December the boiler is fixed, the water goes back to 27 °C and they keep training in the morning. Roughly what average do you expect at the December competition?
+2. **Justification.** Do the president's premises justify the conclusion? If there is a flaw, name it and show it with the case. Also say whether the conclusion could be true anyway.
+3. **Evidence.** For “with three weeks more books are returned on time”: which source in the case is most useful?, primary or secondary for that question?, what data would rule it out?, how much certainty does it give today?
+4. **Biases and plausible answers.** What bias do you see in the discussion about lost books? What has to be checked in the assistant's answer, and how?
+5. **Decide, predict and check.** Would you move the whole library to three weeks? Decide and justify it with the table. Then predict: in November the adults' room tries three weeks. What share of on-time returns do you expect, roughly?
 
 
 ### To compare (B2)
 
-**December data.** December: 65.0 s. Were you right? Explain the difference or the match and what this data does not show.
+**November data.** Adults, three weeks: 152 loans, 116 returned on time (76 %) and 4 not returned a month later. Were you right? Explain the difference or the match and what this data does not show.
 
-- **Reconstruct.** Premises: 6 of the 9 families who replied say the children perform worse. Intermediate: training early makes swimmers worse. Final: go back to the afternoon (or they will leave). Implicit: the families who replied represent all of them, and the cause is the schedule and not something else.
-- **Justification.** Generalisation from few cases who chose to reply, false cause (the boiler changed at the same time) and a false dilemma (there are other options, such as waiting for the repair or trying another time).
-- **Evidence.** The official stopwatch is primary for the times. The families' replies are a perception, not a measurement. It would be ruled out if the times went back to 64.8 s with the water at 27 °C while training in the morning. Certainty: that the times got worse, confirmed (0.8 to 1.1 s); that it is because of the schedule, no data.
-- **Biases.** Anchoring: the discussion revolves around the “two seconds” from the first meeting, but the stopwatch shows about one. The federation's recommendation has to be looked for in its rules or its publications. If it exists, check which ages and which kind of training it refers to.
-- **Decide, predict and check.** Reasonable recommendation: do not change yet; wait for the boiler repair and compare. Reasonable prediction: if the cold water was the cause, the average goes back close to 64.8 s. The data (65.0 s) almost matches: it supports the water explanation, but one competition is not enough to rule out a small effect of the schedule.
+- **Reconstruct.** Premises: every library in the network has already changed; the one who objects doesn't read. Final: we have to change now. There is no explicit intermediate conclusion. Implicit: what the other libraries do works here too, and the treasurer's view counts for less because of who he is.
+- **Justification.** It does not follow from those reasons: it is an appeal to popularity (others doing it does not show it works here) and an attack on the person (the treasurer not reading says nothing about loan periods). But the conclusion could be true anyway: the children's room log supports it. A bad argument does not make its conclusion false. For it to follow, those premises would have to be replaced by one such as “with three weeks more books are returned on time and no more are lost”.
+- **Evidence.** The loan log is primary and the most useful: it compares a room that changed with one that did not, in the same month. In the children's room, on-time returns went from 70 % to 85 %; in the adults' room they stayed at 70 %. Unreturned books did not go up. It would be ruled out by the children's room going back to 70 % in the following months with the same period, or by the adults' room not improving with three weeks. Certainty: probable for the children's room; for the adults' room, no data yet.
+- **Biases.** Anchoring: everyone argues around “half”, a number nobody justified, when the log shows 2 or 3 unreturned books out of more than a hundred. The assistant's 25 % does not say which libraries or which study: ask for the source. Without it, it is not used.
+- **Decide, predict and check.** Reasonable recommendation: move the children's room to three weeks and try a month in the adults' room before deciding. Reasonable prediction: an improvement, perhaps smaller than in the children's room, around 75 % to 85 %. The data (76 %) shows a small improvement. It does not prove the period caused it: November is not October and the numbers are small. Nor does the loss of half the books appear.
 
 ---
 
