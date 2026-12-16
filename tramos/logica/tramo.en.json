@@ -1,5 +1,5 @@
 {
-  "original": "6d7e58b0a1d7",
+  "original": "43091989a567",
   "titulo": "Logic and discrete mathematics",
   "saber_antes": [
     "You can start here. Try reading an “if… then…” rule and pointing out when it applies."
@@ -9,7 +9,7 @@
     "How to justify that a sequence of nodes forms a path in a directed graph."
   ],
   "construir": {
-    "que": "An algorithm in pseudocode or code that finds paths in the test graph.",
+    "que": "An algorithm in pseudocode or code that finds attack paths in a given test graph.",
     "comprobar": "Trace the search by hand and check each step against the arrows in the graph. Make sure the search stops even with a cycle and never reports an isolated node as reachable from another node."
   },
   "objetivo": "Reason precisely and handle the mathematics that cryptography and networks use.",

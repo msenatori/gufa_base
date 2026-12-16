@@ -10,7 +10,7 @@
     "Cómo justificar que una secuencia de nodos forma un camino en un grafo dirigido."
   ],
   "construir": {
-    "que": "Un algoritmo en pseudocódigo o en un programa que encuentre caminos en el grafo de prueba.",
+    "que": "Un algoritmo en pseudocódigo o en un programa que encuentre caminos de ataque en un grafo dado de prueba.",
     "comprobar": "Seguí la búsqueda a mano y cotejá cada paso con las flechas del grafo. Verificá que termine ante un ciclo y que no dé por alcanzable un nodo aislado desde otro nodo."
   },
   "objetivo": "Razonar con precisión y manejar la matemática que usan la criptografía y las redes.",

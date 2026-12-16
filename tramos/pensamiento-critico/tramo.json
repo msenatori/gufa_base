@@ -11,7 +11,7 @@
   ],
   "construir": {
     "que": "Un dossier que contraste tres afirmaciones sobre un incidente público con sus fuentes primarias.",
-    "comprobar": "Buscá en la cronología original la hora que da una noticia. Si la noticia confunde el inicio con la detección, señalá qué dato contradice su versión."
+    "comprobar": "Buscá en la cronología original la hora que da una noticia. Por ejemplo, si la noticia confunde el inicio con la detección, señalá qué dato contradice su versión."
   },
   "objetivo": "Evaluar afirmaciones y evidencia, incluidas las respuestas de un modelo.",
   "contenidos": [

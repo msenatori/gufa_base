@@ -4,14 +4,14 @@
   "version": "1.0.1",
   "estado": "borrador",
   "saber_antes": [
-    "En la clase 2 de Programación, distinguí dos secuencias que dan el mismo pago y explicá qué dato permite diferenciarlas."
+    "En la clase 2 de Programación, reconocé cuándo dos secuencias representan el mismo pago y qué dato se descarta (el orden)."
   ],
   "entender": [
     "Por qué anotar las zonas en orden puede alcanzar para saber dónde terminaste y aun así perder qué puente cruzaste."
   ],
   "construir": {
     "que": "Dos dibujos de la red de siete puentes con las orillas y las islas en posiciones distintas.",
-    "comprobar": "Reconstruí desde el segundo dibujo los extremos de cada puente y cotejalos con el relato. Si una línea llega a la isla equivocada, contar siete líneas no alcanza para detectar el error."
+    "comprobar": "Reconstruí desde el segundo dibujo los extremos de cada puente y cotejalos con el relato. Si una línea llega a la zona equivocada, contar siete líneas no alcanza para detectar el error."
   },
   "objetivos": [
     "Dibujar una red en papel y comprobar que conserva cada conexión del relato.",

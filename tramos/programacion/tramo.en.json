@@ -1,5 +1,5 @@
 {
-  "original": "6ab5c38ea072",
+  "original": "65d94a8be465",
   "titulo": "Problem solving and programming",
   "saber_antes": [
     "Add, subtract and compare integers on paper."
@@ -10,7 +10,7 @@
   ],
   "construir": {
     "que": "A short Python program for one of the three problems on the shared list.",
-    "comprobar": "Compare the output with your predictions on paper for a typical case and a boundary case. For the base-four counter, returning a number as the predecessor of zero fails the test because the expected result is an empty list."
+    "comprobar": "Compare the output with your predictions on paper for a typical case, a boundary case and an attempt to refute your plan. For the base-four counter, returning a number as the predecessor of zero fails the test because the expected result is an empty list."
   },
   "objetivo": "Solve problems and use code to express and check plans. Always predict by hand before checking.",
   "contenidos": [

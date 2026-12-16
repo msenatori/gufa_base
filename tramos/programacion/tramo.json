@@ -11,7 +11,7 @@
   ],
   "construir": {
     "que": "Un programa corto en Python para uno de los tres problemas de la lista común.",
-    "comprobar": "Compará la salida con tus predicciones en papel para un caso típico y uno límite. En el contador en base cuatro, una versión que devuelva un número como antecesor de cero falla porque se espera una lista vacía."
+    "comprobar": "Compará la salida con tus predicciones en papel para un caso típico, uno límite y un intento de refutación. En el contador en base cuatro, una versión que devuelva un número como antecesor de cero falla porque se espera una lista vacía."
   },
   "objetivo": "Resolver problemas y usar código para expresar y comprobar planes. Siempre predecí a mano antes de comprobar.",
   "contenidos": [
