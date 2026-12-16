@@ -2,10 +2,10 @@
   "preguntas": [
     {
       "id": "c1-1",
-      "enunciado": "Caso ficticio. Desde el centro mirando arriba, el lunes se avanza y después se gira a la derecha. El martes se gira a la derecha y después se avanza. ¿Qué dato del final permite distinguir los días? Justificá con ambas llegadas.",
+      "enunciado": "Caso ficticio. Los dos días la ficha sale del centro mirando abajo. Lunes: «Avanzá. Girá a tu izquierda». Martes: «Girá a tu izquierda. Avanzá». ¿Qué dato del final permite distinguir los días? Justificá con ambas llegadas.",
       "tipo": "abierta",
-      "respuesta_modelo": "La casilla. El lunes queda una casilla arriba del centro y el martes una a la derecha del centro. Las dos puntas miran a la derecha.",
-      "explicacion": "La casilla. El lunes queda una casilla arriba del centro y el martes una a la derecha del centro. Las dos puntas miran a la derecha. Mirar solo la última punta oculta en qué dirección se dio el paso."
+      "respuesta_modelo": "La casilla. El lunes avanza de C3 a C4 y gira en C4. El martes gira en C3 y avanza a D3. Las dos veces termina mirando a la derecha de la hoja.",
+      "explicacion": "La casilla. El lunes avanza de C3 a C4 y gira en C4. El martes gira en C3 y avanza a D3. Las dos veces termina mirando a la derecha de la hoja. La izquierda de la ficha que mira abajo apunta hacia la derecha de la hoja. El giro cambia la dirección del avance solo si ocurre antes de ese paso."
     },
     {
       "id": "c1-2",
@@ -21,15 +21,15 @@
     },
     {
       "id": "c1-3",
-      "enunciado": "Caso ficticio. Desde B1 mirando a la derecha, la ficha avanza, avanza y gira a su izquierda. ¿Qué casilla anotás justo después del giro?",
+      "enunciado": "Caso ficticio. Desde D1 mirando a la izquierda, la ficha avanza, avanza y gira a su derecha. ¿Qué casilla anotás justo después del giro?",
       "tipo": "opcion",
       "opciones": [
         "C1",
-        "E1",
-        "D1"
+        "D1",
+        "B1"
       ],
       "correcta": 2,
-      "explicacion": "D1. Se pasa por C1 y se llega a D1. La punta queda mirando arriba en D1. En C1 faltaría un avance y en E1 sobraría uno.\n\nFuentes del bloque · Traducción y adaptación de [Kidbots, pasos 2 a 5 y 8 a 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tablero reducido, ficha individual, recorridos y pruebas propios."
+      "explicacion": "B1. La ficha pasa por C1 y llega a B1. Allí gira hacia arriba sin cambiar de casilla. C1 deja afuera el segundo avance. Si giraras antes de avanzar, el primer paso saldría por arriba y la prueba se cortaría en D1.\n\nFuentes del bloque · Traducción y adaptación de [Kidbots, pasos 2 a 5 y 8 a 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tablero reducido, ficha individual, recorridos y pruebas propios."
     }
   ]
 }

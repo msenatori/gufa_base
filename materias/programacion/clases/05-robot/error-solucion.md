@@ -1,13 +1,13 @@
 # Qué muestran las pruebas
 
-Casos ficticios. Corregiría **R, T, U y X**.
+Casos ficticios. Corregiría **R, T, U y W**.
 
 ## El patio
 
 - Primer giro a la izquierda: B3 abajo → B3 derecha → C3 derecha → C3 abajo → C3 izquierda → B3 izquierda.
 - Primer giro a la derecha: B3 abajo → B3 izquierda → A3 izquierda → A3 arriba → A3 derecha → B3 derecha.
 
-**T es falsa.** Las dos pruebas vuelven a B3. La casilla de llegada no identifica el primer giro, aunque la punta final sí lo distingue. **W es correcta:** la visita a A3 solo ocurre con el primer giro a la derecha. **X es falsa:** para visitar C3 la ficha tuvo que girar primero a su izquierda, porque salió mirando abajo. Las visitas distinguen lo que hizo la ficha, no lo que quiso pedir quien escribió la copia.
+**T es falsa.** También se vuelve a B3 al girar primero a la derecha. La casilla de llegada no identifica el primer giro, aunque la punta final sí lo distingue. **W es falsa:** para visitar A3 hubo que girar primero a la derecha, porque al salir mirando abajo la derecha de la ficha apunta a la izquierda de la hoja. **X es correcta:** solo el primer giro a la izquierda deja la punta hacia C3 antes del avance. Las visitas distinguen lo que hizo la ficha, no lo que quiso pedir quien escribió la copia.
 
 ## El salón
 

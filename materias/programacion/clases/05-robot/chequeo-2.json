@@ -7,10 +7,10 @@
       "opciones": [
         "C3 y C5",
         "B3 y B5",
-        "D3 y D5"
+        "B4 y D4"
       ],
       "correcta": 0,
-      "explicacion": "C3 y C5. Primero se pasa por B4 y se llega a C4. En C4 la punta puede quedar arriba o abajo antes del último avance. B3 y B5 suponen un solo avance inicial y D3 y D5 suponen tres."
+      "explicacion": "C3 y C5. Los avances llevan de A4 a B4 y después a C4. Desde C4, el giro a la izquierda apunta arriba y el giro a la derecha apunta abajo. El último avance llega a C3 o a C5. B3 y B5 resultan de girar un paso antes. B4 y D4 resultan de avanzar desde C4 hacia los lados de la hoja en vez de usar los lados de la ficha."
     },
     {
       "id": "c2-2",

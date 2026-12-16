@@ -12,11 +12,11 @@ Casos ficticios. El cuaderno tiene **cuatro notas equivocadas**. Se usó el tabl
 
 - **R.** En el salón, la ficha termina en A2 mirando a la izquierda.
 - **S.** En el vestíbulo, la ficha entra en E1 apuntando al borde superior.
-- **T.** En el patio, saber que visitó B3 permite reconocer el primer giro.
+- **T.** En el patio, visitar B3 indica un primer giro a la izquierda.
 - **U.** En el pasillo, la ficha completa la tira y termina en E1.
 - **V.** En el salón, tras girar en B2 queda mirando a la derecha.
-- **W.** En el patio, saber que visitó A3 permite reconocer el primer giro.
-- **X.** En el patio, visitar C3 indica un primer giro a la derecha.
+- **W.** En el patio, visitar A3 indica un primer giro a la izquierda.
+- **X.** En el patio, visitar C3 indica un primer giro a la izquierda.
 - **Y.** En el vestíbulo, la ficha termina en D1 mirando a la izquierda.
 
 Anotá tu veredicto para cada nota antes de mover la ficha. Después probá las tiras. Para cada error, citá el movimiento que lo refuta y escribí una nota que sí firmarías. Para cada acierto, señalá qué dato lo respalda y qué deja sin comprobar. Guardá tu dictamen antes de abrir la solución.

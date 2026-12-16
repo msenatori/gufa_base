@@ -1,7 +1,7 @@
 {
   "id": "programacion/05",
   "titulo": "Un robot que obedece al pie de la letra",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "estado": "borrador",
   "objetivos": [
     "Escribir una ruta que otra persona pueda seguir con una ficha orientada.",
