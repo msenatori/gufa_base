@@ -43,7 +43,8 @@
     {
       "numero": 5,
       "titulo": "Un robot que obedece al pie de la letra",
-      "practica": "Escribir una ruta en papel al estilo de CS Unplugged. Predecir el destino, ejecutar cada orden con una ficha y corregir una ambigüedad."
+      "practica": "Escribir una ruta en papel al estilo de CS Unplugged. Predecir el destino, ejecutar cada orden con una ficha y corregir una ambigüedad.",
+      "carpeta": "05-robot"
     },
     {
       "numero": 6,

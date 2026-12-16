@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. Un carrito sale de D2 mirando a la derecha y debe acabar en D1. El depósito pide aclarar «Girá a tu derecha. Avanzá». ¿Qué le responderías? Defendé la tira que entregarías.",
+      "tipo": "abierta",
+      "respuesta_modelo": "El lado ya está escrito. Al girar a su derecha, el carrito queda en D2 mirando abajo y avanza a D3. Entregaría «Girá a tu izquierda. Avanzá»: en D2 queda mirando arriba y avanza a D1.",
+      "explicacion": "El lado ya está escrito. Al girar a su derecha, el carrito queda en D2 mirando abajo y avanza a D3. Entregaría «Girá a tu izquierda. Avanzá»: en D2 queda mirando arriba y avanza a D1. La tira inicial permite un solo recorrido y falla. Escribir con más detalle el mismo giro no cambia la llegada."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Una ficha sale de B2 mirando arriba. Gira a su derecha, avanza, avanza y gira a su derecha. ¿En qué casilla queda cuando termina la tira?",
+      "tipo": "opcion",
+      "opciones": [
+        "A2",
+        "D2",
+        "C2"
+      ],
+      "correcta": 1,
+      "explicacion": "D2. El primer giro deja la punta hacia la derecha en B2. Los avances llevan a C2 y a D2. Allí gira hacia abajo sin moverse. C2 deja afuera el segundo avance. Con el primer giro a la izquierda llegaría a A2 y el siguiente avance sería imposible: la prueba se cortaría en A2."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Desde C5 mirando a la izquierda hay que llegar a C4. La tira dice «Girá un cuarto de vuelta. Avanzá». Una persona afirma que el texto es preciso porque solo hay una forma de llegar. ¿Qué le contestás?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No está fijado el giro. El giro a la derecha deja la punta arriba y el avance llega a C4. Girar a la izquierda deja la punta abajo; el avance saldría de la pista y la prueba se corta en C5. Entregaría «Girá a tu derecha. Avanzá».",
+      "explicacion": "No está fijado el giro. El giro a la derecha deja la punta arriba y el avance llega a C4. Girar a la izquierda deja la punta abajo; el avance saldría de la pista y la prueba se corta en C5. Entregaría «Girá a tu derecha. Avanzá». Hay una sola versión que sirve, pero la frase inicial no fija el lado. El borde impide completar uno de los viajes; no escribe el giro que falta.\n\nFuentes del bloque · Traducción y adaptación de [Kidbots, pasos 2 a 5 y 8 a 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tablero reducido, ficha individual, recorridos y pruebas propios."
+    }
+  ]
+}

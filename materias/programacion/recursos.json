@@ -241,6 +241,28 @@
       "por_que": "La comparación con una escalera distingue alcanzar el primer peldaño de poder seguir subiendo.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "kidbots",
+      "titulo": "CS Unplugged at Home · Kidbots",
+      "autor": "Computer Science Education Research Group, University of Canterbury",
+      "url": "https://www.csunplugged.org/en/at-home/kidbots/",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Los pasos 2 a 5 y 8 a 9 permiten comparar lo que se escribe con el recorrido que hace otra persona. Licencia al pie de la actividad.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "programar-pie-letra",
+      "titulo": "Actividades para aprender a Program.AR · Todo al pie de la letra",
+      "autor": "Tomás Leonel Caballero, Fernando Gastón Cáceres, Javier Castrillo, Julián Dabbah y Alfredo Héctor Sanzo · Fundación Sadosky, 2025",
+      "url": "https://program.ar/wp-content/uploads/2025/03/Program.AR_Actividades-para-aprender-a-programar_2025.pdf#page=20",
+      "licencia": "CC-BY-NC-SA-4.0",
+      "idioma": "es",
+      "por_que": "Las orientaciones de la página impresa 19 distinguen motivos para revisar una instrucción. Solo enlace. Licencia en la página 3 del PDF.",
+      "tipo": "documento",
+      "revisado": null
     }
   ]
 }

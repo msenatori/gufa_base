@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Los dos días la ficha sale del centro mirando abajo. Lunes: «Avanzá. Girá a tu izquierda». Martes: «Girá a tu izquierda. Avanzá». ¿Qué dato del final permite distinguir los días? Justificá con ambas llegadas.",
+      "tipo": "abierta",
+      "respuesta_modelo": "La casilla. El lunes avanza de C3 a C4 y gira en C4. El martes gira en C3 y avanza a D3. Las dos veces termina mirando a la derecha de la hoja.",
+      "explicacion": "La casilla. El lunes avanza de C3 a C4 y gira en C4. El martes gira en C3 y avanza a D3. Las dos veces termina mirando a la derecha de la hoja. La izquierda de la ficha que mira abajo apunta hacia la derecha de la hoja. El giro cambia la dirección del avance solo si ocurre antes de ese paso."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. La ficha está en D3 mirando abajo. Gira a su derecha y avanza. ¿En qué casilla termina?",
+      "tipo": "opcion",
+      "opciones": [
+        "D3",
+        "E3",
+        "C3"
+      ],
+      "correcta": 2,
+      "explicacion": "C3. Gira en D3 y queda mirando a la izquierda de la hoja. Después avanza a C3. En E3 habría usado la derecha de la hoja; en D3 habría girado sin avanzar."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Desde D1 mirando a la izquierda, la ficha avanza, avanza y gira a su derecha. ¿Qué casilla anotás justo después del giro?",
+      "tipo": "opcion",
+      "opciones": [
+        "C1",
+        "D1",
+        "B1"
+      ],
+      "correcta": 2,
+      "explicacion": "B1. La ficha pasa por C1 y llega a B1. Allí gira hacia arriba sin cambiar de casilla. C1 deja afuera el segundo avance. Si giraras antes de avanzar, el primer paso saldría por arriba y la prueba se cortaría en D1.\n\nFuentes del bloque · Traducción y adaptación de [Kidbots, pasos 2 a 5 y 8 a 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tablero reducido, ficha individual, recorridos y pruebas propios."
+    }
+  ]
+}
