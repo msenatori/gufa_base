@@ -1,10 +1,10 @@
 ---
-original: 807f711a3d2c
+original: 29f5eca569ce
 ---
 
 # Critical Thinking assessment
 
-Five pieces to check what you learned in the subject, without a teacher. None of them requires a paid service. They follow the validation kit in the guide: [DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), section 10.
+Five pieces to check what you learned in the stage, without a teacher. None of them requires a paid service. They follow the validation kit in the guide: [DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), section 10.
 
 | Piece | What it is | Who grades |
 |---|---|---|
@@ -13,7 +13,7 @@ Five pieces to check what you learned in the subject, without a teacher. None of
 | [`lista.en.md`](lista.en.md) | The rubric as observable boxes. You tick a box only if you copy next to it the sentence of yours that shows it. | You or someone else |
 | [`examinador.en.md`](examinador.en.md) | **Optional.** A text to paste into the chat of your own AI assistant (a free one works too). It gives you an oral exam with new cases, asks follow-up questions and gives you feedback with quotes of yours. It does not decide whether you passed. | Your assistant, as a suggestion |
 
-All of them use the same five criteria. Criteria 1, 2 and 5 come from the final assessment in [`materia.json`](../materia.json), and criteria 3 and 4 from its contents (primary and secondary sources, confirmation and anchoring biases, plausible but false model answers, how to express uncertainty). All five are **essential**:
+All of them use the same five criteria. Criteria 1, 2 and 5 come from the final assessment in [`tramo.json`](../tramo.json), and criteria 3 and 4 from its contents (primary and secondary sources, confirmation and anchoring biases, plausible but false model answers, how to express uncertainty). All five are **essential**:
 
 1. Reconstruct an argument.
 2. Judge whether the premises justify the conclusion.
@@ -31,17 +31,17 @@ All of them use the same five criteria. Criteria 1, 2 and 5 come from the final 
 
 The examiner is useful for more practice and for having someone ask you follow-up questions, but it does not replace the checklist and does not decide anything.
 
-## When the subject counts as passed for you
+## When the stage counts as passed for you
 
-The subject counts as passed for you when all three things are true at the same time:
+The stage counts as passed for you when all three things are true at the same time:
 
 - **All five criteria at “achieved” or “outstanding”**, with evidence copied into the checklist, **in a new case and in its variant**, solved on different days.
 - **The true-or-false exam passed** (16 points or more out of 20), separately.
-- **The challenge tests**, if the subject has challenges with automated tests. This subject has none.
+- **The challenge tests**, if the stage has challenges with automated tests. This stage has none.
 
 There is no average: a criterion at “not yet” is not made up for by another at “outstanding” or by a good score in the exam. The examiner's feedback does not count for this rule, either for or against.
 
-The threshold of 16 out of 20 is a design decision by GUFA, not a threshold set by research. It will be adjusted when there is data from the people who take the subject. This rule says whether you are ready to move on; it does not replace passing the degree programme as the guide describes it.
+The threshold of 16 out of 20 is a design decision by GUFA, not a threshold set by research. It will be adjusted when there is data from the people who take the stage. This rule says whether you are ready to move on; it does not replace passing the path as the guide describes it.
 
 ## The true-or-false exam
 

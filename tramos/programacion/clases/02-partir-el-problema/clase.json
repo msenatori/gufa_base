@@ -3,6 +3,17 @@
   "titulo": "Partir el problema",
   "version": "1.1.1",
   "estado": "borrador",
+  "saber_antes": [
+    "De la clase 1 de Programación, recuperá cómo dibujar una rama por resultado y contrastar tu predicción con una prueba en papel."
+  ],
+  "entender": [
+    "Cuándo dos secuencias representan el mismo pago.",
+    "Cómo separar las opciones para justificar que no falta ni se repite ningún reparto."
+  ],
+  "construir": {
+    "que": "Un árbol de decisiones y una lista de los pagos de 42 centavos con sellos de 3 y 7.",
+    "comprobar": "Reconstruí cada pago desde su hoja y cotejalo con la lista por cantidad de cada sello. En una copia, reemplazá un pago por otro repetido. El control debe detectar el faltante aunque haya tantas filas como antes."
+  },
   "objetivos": [
     "Predecir cuántos repartos hay para un importe chico y contrastarlos en papel.",
     "Dibujar decisiones que separen todos los repartos posibles sin contar dos veces el mismo.",

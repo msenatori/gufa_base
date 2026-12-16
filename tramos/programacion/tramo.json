@@ -2,6 +2,17 @@
   "id": "programacion",
   "titulo": "Resolución de problemas y programación",
   "version": "0.3.0",
+  "saber_antes": [
+    "Podés empezar acá sin saber programar. Probá leer un acertijo y anotar qué datos te da y qué te pide."
+  ],
+  "entender": [
+    "Cómo pasar de un plan en papel a un programa y seguirlo línea por línea.",
+    "Cómo usar una predicción y un caso límite para localizar un error y comprobar la corrección."
+  ],
+  "construir": {
+    "que": "Un programa corto en Python para uno de los tres problemas de la lista común.",
+    "comprobar": "Compará la salida con tus predicciones en papel para un caso típico y uno límite. En el contador en base cuatro, una versión que devuelva un número como antecesor de cero falla porque se espera una lista vacía."
+  },
   "objetivo": "Resolver problemas y usar código para expresar y comprobar planes. Siempre predecí a mano antes de comprobar.",
   "contenidos": [
     "1–4 · Resolver en papel con Pólya: entender, planear, ejecutar y mirar atrás. Justificar dónde vale la respuesta.",
@@ -10,11 +21,11 @@
     "12–15 · Descomponer con funciones, seguir bucles y localizar un error con pruebas de límites e hipótesis.",
     "16 · Repaso integrador fuera de los desafíos: defender un plan, su traza y su corrección en un caso nuevo.",
     "PRIMM: predecir, correr, investigar, modificar y crear. Leer y ordenar código ajeno antes de escribir. Python limitado a variables, if, bucles, funciones, listas y diccionarios.",
-    "Los repasos espaciados de Lógica y Pensamiento crítico no requieren haber cursado esas materias."
+    "Los repasos espaciados de Lógica y Pensamiento crítico no requieren haber cursado esos tramos."
   ],
   "horas": 80,
-  "proyecto": "Sin ayuda, elegí un problema de la lista común de gufa_base (comun/problemas.md): obtener los vecinos de un número en base cuatro, comparar porciones individuales con empates o borrar cifras sin reordenar para lograr el mayor valor. Entregá el plan y las pruebas manuales con predicciones anteriores al código y a cualquier ayuda, un programa corto en Python y una mirada atrás: qué cambiaste, por qué y qué límites quedan. Incluí evidencia por prueba. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué y cómo comprobaste lo aceptado. Revisan dos pares que aprobaron la materia. Para contribuir fuera de clase: ensayo local optativo de terminal y Git en comun/contribuir.md (crear un archivo, registrar una versión y revisar la diferencia).",
-  "evaluacion_sin_ia": "Sin asistencia, explicá el plan, trazá a mano código ajeno línea por línea y escribí una variante. En el oral sin asistencia, resolvé parte de un desafío al azar con una instancia nueva, justificá una decisión y predecí el efecto de un cambio antes de comprobarlo. Si ya aprobaste al menos dos materias, el oral incluye preguntas de dos de ellas.",
+  "proyecto": "Sin ayuda, elegí un problema de la lista común de gufa_base (comun/problemas.md): obtener los vecinos de un número en base cuatro, comparar porciones individuales con empates o borrar cifras sin reordenar para lograr el mayor valor. Entregá el plan y las pruebas manuales con predicciones anteriores al código y a cualquier ayuda, un programa corto en Python y una mirada atrás: qué cambiaste, por qué y qué límites quedan. Incluí evidencia por prueba. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué y cómo comprobaste lo aceptado. Revisan dos pares que aprobaron el tramo. Para contribuir fuera de clase: ensayo local optativo de terminal y Git en comun/contribuir.md (crear un archivo, registrar una versión y revisar la diferencia).",
+  "evaluacion_sin_ia": "Sin asistencia, explicá el plan, trazá a mano código ajeno línea por línea y escribí una variante. En el oral sin asistencia, resolvé parte de un desafío al azar con una instancia nueva, justificá una decisión y predecí el efecto de un cambio antes de comprobarlo. Si ya aprobaste al menos dos tramos, el oral incluye preguntas de dos de ellos.",
   "clases": [
     {
       "numero": 1,

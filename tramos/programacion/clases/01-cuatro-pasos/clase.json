@@ -3,6 +3,17 @@
   "titulo": "Cuatro pasos para un problema que no conocés",
   "version": "1.2.2",
   "estado": "borrador",
+  "saber_antes": [
+    "Es la primera clase de Programación. Probá comparar dos cantidades y decir cuál es mayor o si son iguales."
+  ],
+  "entender": [
+    "Cómo una restricción puede invalidar un plan aunque las cuentas cierren.",
+    "Por qué dos repartos distintos pueden dar el mismo total."
+  ],
+  "construir": {
+    "que": "Un árbol de decisiones para identificar la moneda más liviana entre ocho en dos pesadas como máximo.",
+    "comprobar": "Simulá las ocho posibilidades en papel. Tapá la identidad de la falsa y decidí solo por las señales. Si dos monedas dan la misma secuencia, el árbol no las distingue."
+  },
   "objetivos": [
     "Representar los datos y la incógnita sin confundir el orden del relato con el del plan.",
     "Resolver un acertijo en cuatro pasos y contrastar la predicción con evidencia en papel.",

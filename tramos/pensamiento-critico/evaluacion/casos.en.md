@@ -1,10 +1,10 @@
 ---
-original: b8728f9a3b28
+original: cab54c099f6a
 ---
 
 # Cases to check yourself in Critical Thinking
 
-Two cases, each with its variant. All of them are **fictional** and none comes from the subject's material.
+Two cases, each with its variant. All of them are **fictional** and none comes from the stage's material.
 
 ## How to use them
 

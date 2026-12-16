@@ -1,6 +1,6 @@
 # Evaluación de Pensamiento crítico
 
-Cinco piezas para comprobar lo aprendido en la materia, sin profesor. Ninguna exige un servicio pago. Siguen el kit de validación de la guía: [DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), sección 10.
+Cinco piezas para comprobar lo aprendido en el tramo, sin profesor. Ninguna exige un servicio pago. Siguen el kit de validación de la guía: [DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), sección 10.
 
 | Pieza | Qué es | Quién corrige |
 |---|---|---|
@@ -9,7 +9,7 @@ Cinco piezas para comprobar lo aprendido en la materia, sin profesor. Ninguna ex
 | [`lista.md`](lista.md) | La rúbrica en casillas que se pueden observar. Cada casilla se marca solo si copiás al lado la frase tuya que la muestra. | Vos o otra persona |
 | [`examinador.md`](examinador.md) | **Opcional.** Un texto para pegar en el chat de tu propio asistente de IA (uno gratuito también sirve). Te toma un oral con casos nuevos, repregunta y te da una devolución con citas tuyas. No decide si aprobaste. | Tu asistente, como sugerencia |
 
-Todas usan los mismos cinco criterios. Los criterios 1, 2 y 5 salen de la evaluación final de [`materia.json`](../materia.json), y los criterios 3 y 4, de sus contenidos (fuentes primarias y secundarias, sesgos de confirmación y anclaje, respuestas de un modelo plausibles pero falsas, cómo expresar incertidumbre). Los cinco son **esenciales**:
+Todas usan los mismos cinco criterios. Los criterios 1, 2 y 5 salen de la evaluación final de [`tramo.json`](../tramo.json), y los criterios 3 y 4, de sus contenidos (fuentes primarias y secundarias, sesgos de confirmación y anclaje, respuestas de un modelo plausibles pero falsas, cómo expresar incertidumbre). Los cinco son **esenciales**:
 
 1. Reconstruir un argumento.
 2. Evaluar si las premisas justifican la conclusión.
@@ -27,17 +27,17 @@ Todas usan los mismos cinco criterios. Los criterios 1, 2 y 5 salen de la evalua
 
 El examinador sirve para practicar más y para que alguien te repregunte, pero no reemplaza a la lista ni decide nada.
 
-## Cuándo la materia cuenta como aprobada para vos
+## Cuándo el tramo cuenta como aprobado para vos
 
-La materia cuenta como aprobada para vos cuando se cumplen las tres cosas a la vez:
+El tramo cuenta como aprobado para vos cuando se cumplen las tres cosas a la vez:
 
 - **Los cinco criterios en «logrado» o «destacado»**, con evidencia copiada en la lista, **en un caso nuevo y en su variante**, resueltos en días distintos.
 - **El examen de verdadero o falso aprobado** (16 puntos o más de 20), por separado.
-- **Las pruebas de los desafíos**, si la materia tiene desafíos con pruebas automáticas. Esta materia no tiene.
+- **Las pruebas de los desafíos**, si el tramo tiene desafíos con pruebas automáticas. Este tramo no tiene.
 
 No se promedia: un criterio en «todavía no» no se compensa con otro en «destacado» ni con un buen puntaje en el examen. La devolución del examinador no cuenta para esta regla, ni a favor ni en contra.
 
-El umbral de 16 sobre 20 es una decisión de diseño de GUFA, no un umbral que la investigación haya fijado. Se va a ajustar cuando haya datos de quienes cursen. Esta regla dice si estás listo para seguir; no reemplaza la aprobación de la carrera que describe la guía.
+El umbral de 16 sobre 20 es una decisión de diseño de GUFA, no un umbral que la investigación haya fijado. Se va a ajustar cuando haya datos de quienes cursen. Esta regla dice si estás listo para seguir; no reemplaza la aprobación del camino que describe la guía.
 
 ## El examen de verdadero o falso
 

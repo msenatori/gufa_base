@@ -2,6 +2,17 @@
   "id": "pensamiento-critico",
   "titulo": "Pensamiento crítico y argumentación",
   "version": "0.1.0",
+  "saber_antes": [
+    "Podés empezar acá. Al leer una noticia, intentá contar con tus palabras qué dice que pasó."
+  ],
+  "entender": [
+    "Cómo reconocer las premisas de un argumento y decidir si justifican su conclusión.",
+    "Qué evidencia falta para aceptar una afirmación, aunque la respuesta de un modelo suene convincente."
+  ],
+  "construir": {
+    "que": "Un dossier que contraste tres afirmaciones sobre un incidente público con sus fuentes primarias.",
+    "comprobar": "Buscá en la cronología original la hora que da una noticia. Si la noticia confunde el inicio con la detección, señalá qué dato contradice su versión."
+  },
   "objetivo": "Evaluar afirmaciones y evidencia, incluidas las respuestas de un modelo.",
   "contenidos": [
     "Argumentos y falacias",
@@ -12,8 +23,8 @@
     "Cómo expresar incertidumbre"
   ],
   "horas": 80,
-  "proyecto": "Un dossier que contrasta tres afirmaciones sobre un incidente público con sus fuentes primarias. Es el mismo proyecto que en Escritura y comunicación técnica, donde se informa un hallazgo propio del dossier. Publicá el proyecto en un repositorio con un informe de verificación que detalle la evidencia de cada resultado. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo revisan dos pares que ya aprobaron la materia.",
-  "evaluacion_sin_ia": "Oral de 20 minutos sin asistencia: desarmar un argumento nuevo, identificar sus premisas y explicar si justifican la conclusión. En ese oral, resolver parte de un desafío elegido al azar con una instancia nueva, explicar una decisión, predecir el efecto de un cambio y comprobarlo. Si ya se aprobaron al menos dos materias, el oral incluye preguntas de dos de ellas.",
+  "proyecto": "Un dossier que contrasta tres afirmaciones sobre un incidente público con sus fuentes primarias. Es el mismo proyecto que en Escritura y comunicación técnica, donde se informa un hallazgo propio del dossier. Publicá el proyecto en un repositorio con un informe de verificación que detalle la evidencia de cada resultado. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo revisan dos pares que ya aprobaron el tramo.",
+  "evaluacion_sin_ia": "Oral de 20 minutos sin asistencia: desarmar un argumento nuevo, identificar sus premisas y explicar si justifican la conclusión. En ese oral, resolver parte de un desafío elegido al azar con una instancia nueva, explicar una decisión, predecir el efecto de un cambio y comprobarlo. Si ya se aprobaron al menos dos tramos, el oral incluye preguntas de dos de ellos.",
   "evaluacion": {
     "carpeta": "evaluacion",
     "examinador": "examinador.md",

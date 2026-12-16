@@ -1,6 +1,17 @@
 {
-  "original": "42c37be3a7ff",
+  "original": "38a2c4e2e54c",
   "titulo": "Breaking a problem down",
+  "saber_antes": [
+    "From programming class 1, recall how to draw a branch for each outcome and test a prediction on paper."
+  ],
+  "entender": [
+    "When two sequences represent the same payment.",
+    "How to split the options to show that no combination is missing or counted twice."
+  ],
+  "construir": {
+    "que": "A decision tree and a list of ways to pay 42 cents with 3- and 7-cent stamps.",
+    "comprobar": "Reconstruct each payment from its leaf and check the stamp counts against the list. In a copy, replace a payment with a duplicate. The check should catch the omission even though the row count stays the same."
+  },
   "objetivos": [
     "Predict how many payments there are for a small amount and check them on paper.",
     "Draw decisions that separate all possible payments without counting the same one twice.",

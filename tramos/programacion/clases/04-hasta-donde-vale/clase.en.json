@@ -1,6 +1,17 @@
 {
-  "original": "9b8af6736aa4",
+  "original": "33a81deb3f78",
   "titulo": "How far the answer holds",
+  "saber_antes": [
+    "From programming class 3, recall how to use two walks to show what information disappears when you erase a detail."
+  ],
+  "entender": [
+    "Why several matches do not determine a rule.",
+    "How to justify that every amount is covered and why that does not guarantee that a list includes every payment."
+  ],
+  "construir": {
+    "que": "A list of ways to pay 48 cents by adding a 3-cent stamp to each way of paying 45.",
+    "comprobar": "Make a separate list from scratch by number of 7-cent stamps and compare each combination. Apply the same reasoning to the report on 49. If you only add a 3, where does the payment with seven 7s go?"
+  },
   "objetivos": [
     "Tell what several successes suggest apart from what can be justified for every case.",
     "Justify a payment for each amount from the first payments and a way to continue without gaps.",

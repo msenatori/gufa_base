@@ -2,6 +2,17 @@
   "id": "logica",
   "titulo": "Lógica y matemática discreta",
   "version": "0.1.0",
+  "saber_antes": [
+    "Podés empezar acá. Probá leer una regla con «si… entonces…» y señalar cuándo se aplica."
+  ],
+  "entender": [
+    "Cómo usar un contraejemplo para refutar una implicación y qué hace falta para demostrar una afirmación por inducción.",
+    "Cómo justificar que una secuencia de nodos forma un camino en un grafo dirigido."
+  ],
+  "construir": {
+    "que": "Un algoritmo en pseudocódigo o en un programa que encuentre caminos en el grafo de prueba.",
+    "comprobar": "Seguí la búsqueda a mano y cotejá cada paso con las flechas del grafo. Verificá que termine ante un ciclo y que no dé por alcanzable un nodo aislado desde otro nodo."
+  },
   "objetivo": "Razonar con precisión y manejar la matemática que usan la criptografía y las redes.",
   "contenidos": [
     "Lógica proposicional y de predicados",
@@ -12,8 +23,8 @@
     "Complejidad básica"
   ],
   "horas": 80,
-  "proyecto": "Un algoritmo que encuentra caminos de ataque en un grafo dado de un dominio de prueba. Podés presentarlo en pseudocódigo con una traza a mano o como programa. En ambos casos, demostrá por qué funciona. Publicá el proyecto en un repositorio con un informe de verificación que detalle la evidencia de cada resultado. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo revisan dos pares que ya aprobaron la materia.",
-  "evaluacion_sin_ia": "Examen escrito de demostraciones, sin asistencia. En el oral sin asistencia, resolver parte de un desafío elegido al azar con una instancia nueva, explicar una decisión, predecir el efecto de un cambio y comprobarlo. El oral incluye preguntas de dos materias ya cursadas; si cursaste menos de dos, por cada materia que falte se pregunta sobre una unidad distinta de Lógica que ya estudiaste.",
+  "proyecto": "Un algoritmo que encuentra caminos de ataque en un grafo dado de un dominio de prueba. Podés presentarlo en pseudocódigo con una traza a mano o como programa. En ambos casos, demostrá por qué funciona. Publicá el proyecto en un repositorio con un informe de verificación que detalle la evidencia de cada resultado. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo revisan dos pares que ya aprobaron el tramo.",
+  "evaluacion_sin_ia": "Examen escrito de demostraciones, sin asistencia. En el oral sin asistencia, resolver parte de un desafío elegido al azar con una instancia nueva, explicar una decisión, predecir el efecto de un cambio y comprobarlo. El oral incluye preguntas de dos tramos ya cursados; si cursaste menos de dos, por cada tramo que falte se pregunta sobre una unidad distinta de Lógica que ya estudiaste.",
   "clases": [
     {
       "numero": 1,

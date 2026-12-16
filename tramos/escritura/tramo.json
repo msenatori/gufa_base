@@ -2,6 +2,17 @@
   "id": "escritura",
   "titulo": "Escritura y comunicación técnica",
   "version": "0.1.0",
+  "saber_antes": [
+    "En Pensamiento crítico y argumentación, identificá qué fuente respalda un hallazgo de tu dossier y qué deja sin resolver."
+  ],
+  "entender": [
+    "Qué pasos y evidencias necesita otra persona para reproducir un hallazgo.",
+    "Cómo explicar el impacto y la decisión pendiente sin exagerar el riesgo."
+  ],
+  "construir": {
+    "que": "Un informe técnico y un resumen ejecutivo del mismo hallazgo de tu dossier.",
+    "comprobar": "Pedile a otra persona que repita los pasos y cotejá su resultado con la evidencia original. Corregí el primer paso ambiguo y revisá si el resumen oculta algún límite del hallazgo."
+  },
   "objetivo": "Escribir hallazgos que otra persona pueda reproducir y que quien decide entienda.",
   "contenidos": [
     "Lectura de documentación técnica en inglés",
@@ -12,8 +23,8 @@
     "Exposición oral"
   ],
   "horas": 40,
-  "proyecto": "El informe de un hallazgo propio en dos versiones, técnica y ejecutiva. Las dos forman parte del mismo proyecto que el dossier de Pensamiento crítico y argumentación. Publicá el proyecto en un repositorio con un informe de verificación que detalle la evidencia de cada resultado. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo revisan dos pares que ya aprobaron la materia.",
-  "evaluacion_sin_ia": "Redactar en vivo y sin asistencia un informe a partir de la evidencia que se entrega en el momento. En el oral sin asistencia, resolver parte de un desafío elegido al azar con una instancia nueva, explicar una decisión, predecir el efecto de un cambio y comprobarlo. El oral incluye preguntas de dos materias anteriores.",
+  "proyecto": "El informe de un hallazgo propio en dos versiones, técnica y ejecutiva. Las dos forman parte del mismo proyecto que el dossier de Pensamiento crítico y argumentación. Publicá el proyecto en un repositorio con un informe de verificación que detalle la evidencia de cada resultado. Si recibiste ayuda, indicá qué pediste, qué descartaste y por qué, y cómo comprobaste lo que aceptaste. Lo revisan dos pares que ya aprobaron el tramo.",
+  "evaluacion_sin_ia": "Redactar en vivo y sin asistencia un informe a partir de la evidencia que se entrega en el momento. En el oral sin asistencia, resolver parte de un desafío elegido al azar con una instancia nueva, explicar una decisión, predecir el efecto de un cambio y comprobarlo. El oral incluye preguntas de dos tramos anteriores.",
   "clases": [
     {
       "numero": 1,

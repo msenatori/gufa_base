@@ -1,6 +1,6 @@
 # Casos para validarte Pensamiento crítico
 
-Dos casos, cada uno con su variante. Todos son **ficticios** y ninguno sale del material de la materia.
+Dos casos, cada uno con su variante. Todos son **ficticios** y ninguno sale del material del tramo.
 
 ## Cómo se usan
 

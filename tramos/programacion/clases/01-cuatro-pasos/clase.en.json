@@ -1,6 +1,17 @@
 {
-  "original": "9c1c3c21c233",
+  "original": "ec3df6753516",
   "titulo": "Four steps for an unfamiliar problem",
+  "saber_antes": [
+    "This is the first programming class. Try comparing two amounts and saying which is larger or whether they are equal."
+  ],
+  "entender": [
+    "How a constraint can rule out a plan even when the arithmetic works.",
+    "Why different combinations can give the same total."
+  ],
+  "construir": {
+    "que": "A decision tree to identify the lightest of eight coins in at most two weighings.",
+    "comprobar": "Simulate all eight cases on paper. Hide the identity of the fake coin and decide from the signals alone. If two coins produce the same sequence, the tree cannot tell them apart."
+  },
   "objetivos": [
     "Represent the givens and unknown without confusing narrative order with plan order.",
     "Solve a puzzle in four steps and check the prediction against paper evidence.",

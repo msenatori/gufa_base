@@ -3,6 +3,17 @@
   "titulo": "Hasta dónde vale la respuesta",
   "version": "1.1.0",
   "estado": "borrador",
+  "saber_antes": [
+    "De la clase 3 de Programación, recuperá cómo mostrar con dos recorridos qué información se pierde al borrar un dato."
+  ],
+  "entender": [
+    "Por qué varias coincidencias no determinan una regla.",
+    "Cómo justificar que se cubren todos los importes y por qué eso no garantiza que una lista incluya todos los pagos."
+  ],
+  "construir": {
+    "que": "Una lista de pagos de 48 centavos que sume un sello de 3 a cada pago de 45.",
+    "comprobar": "Armá otra lista desde cero según la cantidad de sellos de 7 y compará cada reparto. Repetí el razonamiento con el informe de 49. Si solo agregás un 3, ¿dónde queda el pago de siete sietes?"
+  },
   "objetivos": [
     "Distinguir lo que sugieren varios aciertos de lo que se puede justificar para todos los casos.",
     "Justificar un pago para cada importe a partir de los primeros pagos y una forma de continuar sin huecos.",

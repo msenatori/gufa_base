@@ -1,6 +1,6 @@
 # Lista para cotejar Pensamiento crítico
 
-Es la rúbrica de la materia, escrita como casillas que se pueden observar. Se usa después de responder un [caso](casos.md), una práctica con un caso nuevo o el [examinador](examinador.md), un oral de práctica opcional con tu propio asistente que no decide si aprobaste:
+Es la rúbrica del tramo, escrita como casillas que se pueden observar. Se usa después de responder un [caso](casos.md), una práctica con un caso nuevo o el [examinador](examinador.md), un oral de práctica opcional con tu propio asistente que no decide si aprobaste:
 
 - **Solo o sola:** a partir de lo que escribiste o grabaste.
 - **Con otra persona:** ella te da un caso que no viste y marca las casillas mientras respondés, o después con la grabación o el texto.
@@ -15,7 +15,7 @@ No se suma por estilo, largo ni fluidez.
 
 **Niveles.** Un criterio queda en **logrado** cuando están marcadas todas sus casillas de «Logrado», y en **destacado** cuando además está marcada la de «Destacado», hecho sin que te lo pidieran. Si falta alguna casilla de «Logrado», queda en **todavía no**.
 
-**Los cinco criterios son esenciales.** Para dar la materia por aprobada para vos, los cinco tienen que quedar en logrado o destacado en un caso nuevo **y** en su variante, otro día. La regla completa, con la prueba de la materia, está en la [regla de la evaluación](README.md). No hay nota ni promedio: un criterio en «todavía no» no se compensa con otro destacado.
+**Los cinco criterios son esenciales.** Para dar el tramo por aprobado para vos, los cinco tienen que quedar en logrado o destacado en un caso nuevo **y** en su variante, otro día. La regla completa, con la prueba del tramo, está en la [regla de la evaluación](README.md). No hay nota ni promedio: un criterio en «todavía no» no se compensa con otro destacado.
 
 ## 1. Reconstruir un argumento · esencial
 
@@ -80,7 +80,7 @@ Destacado:
 
 ## Qué repasar si un criterio quedó en «todavía no»
 
-| Criterio | Clases de la materia |
+| Criterio | Clases del tramo |
 |---|---|
 | 1. Reconstruir | 2 · Premisas y conclusión |
 | 2. Evaluar la justificación | 3 · Una conclusión que no se sigue |
@@ -90,7 +90,7 @@ Destacado:
 
 ## De dónde sale
 
-- Los cinco criterios salen de la evaluación final de [el programa de la materia](../materia.json) (desarmar un argumento nuevo, identificar sus premisas y explicar si justifican la conclusión; explicar una decisión, predecir el efecto de un cambio y comprobarlo) y de sus contenidos (fuentes primarias y secundarias, sesgos de confirmación y anclaje, respuestas de un modelo plausibles pero falsas, cómo expresar incertidumbre).
+- Los cinco criterios salen de la evaluación final de [el programa del tramo](../tramo.json) (desarmar un argumento nuevo, identificar sus premisas y explicar si justifican la conclusión; explicar una decisión, predecir el efecto de un cambio y comprobarlo) y de sus contenidos (fuentes primarias y secundarias, sesgos de confirmación y anclaje, respuestas de un modelo plausibles pero falsas, cómo expresar incertidumbre).
 - Los tres niveles y la regla de calificar solo lo demostrado son los de las rúbricas de los desafíos ([la guía de desafíos de GUFA](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), sección 5). Sobre la confiabilidad y la validez de las rúbricas, ver la revisión de Jonsson y Svingby (2007), [The use of scoring rubrics](https://doi.org/10.1016/j.edurev.2007.05.002), que esa guía también cita en su sección 6.
 - Pedir la frase que prueba cada casilla y anotar la confianza antes de comparar responde a un riesgo: una lista propia sin evidencia puede dar falsa seguridad. Es la regla del kit de validación de [la guía de desafíos de GUFA](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), sección 10.
 - La devolución por criterio, que dice qué faltó y qué repasar en lugar de dar solo una nota, sigue a Hattie y Timperley (2007), [The Power of Feedback](https://doi.org/10.3102/003465430298487).

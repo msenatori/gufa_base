@@ -1,6 +1,16 @@
 {
-  "original": "16ae3facf555",
+  "original": "a9d45e0017b2",
   "titulo": "Which data matter",
+  "saber_antes": [
+    "In programming class 2, distinguish two sequences that give the same payment and explain what information tells them apart."
+  ],
+  "entender": [
+    "Why recording the places in order can tell you where you ended up but leave out which bridge you crossed."
+  ],
+  "construir": {
+    "que": "Two drawings of the seven bridges with the banks and islands in different positions.",
+    "comprobar": "Recover the endpoints of each bridge from the second drawing and compare them with the story. Counting seven lines alone will miss a line that ends at the wrong island."
+  },
   "objetivos": [
     "Draw a network on paper and check that it keeps every connection in the story.",
     "Show two walks that get confused when a piece of data is erased and give a question that can no longer be answered.",

@@ -1,6 +1,17 @@
 {
-  "original": "e140971ad1b6",
+  "original": "5e93fd11b08b",
   "titulo": "A robot that follows instructions literally",
+  "saber_antes": [
+    "In programming class 4, try two rules that start alike and identify the first result where they differ."
+  ],
+  "entender": [
+    "How the order of moves and the direction the token faces change its destination.",
+    "How to tell an ambiguous instruction from a precise one that leads to the wrong place."
+  ],
+  "construir": {
+    "que": "Two instruction strips for moving from B4 to D2 starting out facing up, one via B2 and the other via D4.",
+    "comprobar": "Move the token from the start and record its square and direction after each instruction. Check the trip against the request. A route through both B2 and D4 fails even if it ends at D2."
+  },
   "objetivos": [
     "Write a route that someone else can follow with a token that faces a direction.",
     "Predict where the token will end up and which way it will face, and check it against each move.",
