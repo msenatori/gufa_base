@@ -1,0 +1,28 @@
+{
+  "original": "9396dd903b38",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Fictional case. On both days the token starts from the center facing down. Monday: “Forward. Turn left.” Tuesday: “Turn left. Forward.” What piece of data at the end lets you tell the days apart? Justify it with both arrivals.",
+      "respuesta_modelo": "The square. On Monday it goes forward from C3 to C4 and turns on C4. On Tuesday it turns on C3 and goes forward to D3. Both times it ends facing the right edge of the sheet.",
+      "explicacion": "The square. On Monday it goes forward from C3 to C4 and turns on C4. On Tuesday it turns on C3 and goes forward to D3. Both times it ends facing the right edge of the sheet. The left of a token facing down points towards the right of the sheet. The turn changes the direction of the forward move only if it happens before that step."
+    },
+    "c1-2": {
+      "enunciado": "Fictional case. The token is on D3 facing down. It turns right and goes forward. Which square does it end on?",
+      "opciones": [
+        "D3",
+        "E3",
+        "C3"
+      ],
+      "explicacion": "C3. It turns on D3 and ends up facing the left edge of the sheet. Then it goes forward to C3. E3 would have used the right of the sheet; D3 would mean turning without going forward."
+    },
+    "c1-3": {
+      "enunciado": "Fictional case. From D1 facing left, the token goes forward, goes forward and turns right. Which square do you write down right after the turn?",
+      "opciones": [
+        "C1",
+        "D1",
+        "B1"
+      ],
+      "explicacion": "B1. The token passes through C1 and reaches B1. There it turns to face up without changing squares. C1 leaves out the second forward move. If you turned before going forward, the first step would go off the top and the test would stop on D1.\n\nSources for this block · Adapted from [Kidbots, Steps 2 to 5 and 8 to 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Smaller board, individual token, our own routes and tests."
+    }
+  }
+}

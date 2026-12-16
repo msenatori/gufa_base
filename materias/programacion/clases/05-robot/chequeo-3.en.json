@@ -1,0 +1,24 @@
+{
+  "original": "5f5905261076",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "Fictional case. A cart starts on D2 facing right and must end on D1. The warehouse asks for “Turn right. Forward.” to be made clear. What would you answer? Defend the strip you would hand over.",
+      "respuesta_modelo": "The side is already written. When it turns right, the cart is on D2 facing down and goes forward to D3. I would hand over “Turn left. Forward.”: on D2 it ends up facing up and goes forward to D1.",
+      "explicacion": "The side is already written. When it turns right, the cart is on D2 facing down and goes forward to D3. I would hand over “Turn left. Forward.”: on D2 it ends up facing up and goes forward to D1. The original strip allows only one path, and that path fails. Writing the same turn in more detail does not change the arrival."
+    },
+    "c3-2": {
+      "enunciado": "Fictional case. A token starts on B2 facing up. It turns right, goes forward, goes forward and turns right. Which square is it on when the strip ends?",
+      "opciones": [
+        "A2",
+        "D2",
+        "C2"
+      ],
+      "explicacion": "D2. The first turn leaves the point towards the right on B2. The forward moves lead to C2 and D2. There it turns to face down without moving. C2 leaves out the second forward move. If the first turn were to the left, it would reach A2 and the next forward move would be impossible: the test would stop on A2."
+    },
+    "c3-3": {
+      "enunciado": "Fictional case. From C5 facing left, the token has to reach C4. The strip says “Turn 90 degrees. Forward.” Someone claims the text is precise because there is only one way of getting there. What do you answer?",
+      "respuesta_modelo": "The turn is not fixed. Turning right leaves the point up and the forward move reaches C4. Turning left leaves the point down; the forward move would go off the track and the test stops on C5. I would hand over “Turn right. Forward.”",
+      "explicacion": "The turn is not fixed. Turning right leaves the point up and the forward move reaches C4. Turning left leaves the point down; the forward move would go off the track and the test stops on C5. I would hand over “Turn right. Forward.” Only one version works, but the original sentence does not fix the side. The edge prevents one of the trips from being completed; it does not write the missing turn.\n\nSources for this block · Adapted from [Kidbots, Steps 2 to 5 and 8 to 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Smaller board, individual token, our own routes and tests."
+    }
+  }
+}

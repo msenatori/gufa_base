@@ -1,5 +1,5 @@
 {
-  "original": "357bca034591",
+  "original": "290e83755b29",
   "recursos": {
     "puente-papel": {
       "titulo": "Bridge and torch problem (in Spanish)",
@@ -88,6 +88,14 @@
     "induccion-es": {
       "titulo": "Mathematical induction (in Spanish)",
       "por_que": "The comparison with a ladder tells reaching the first rung apart from being able to keep climbing."
+    },
+    "kidbots": {
+      "titulo": "CS Unplugged at Home · Kidbots",
+      "por_que": "Steps 2 to 5 and 8 to 9 let you compare what is written with the route someone else follows. License at the foot of the activity."
+    },
+    "programar-pie-letra": {
+      "titulo": "Activities for learning to Program.AR · Everything to the letter (in Spanish)",
+      "por_que": "The guidance on printed page 19 sets apart reasons for reviewing an instruction. Link only. License on page 3 of the PDF."
     }
   }
 }
