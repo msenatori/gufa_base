@@ -1,0 +1,24 @@
+{
+  "original": "47056dff5e7c",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Fictional case. On a number line, a token starts at 0 and moves forward 3 or 7 places per instruction. The log says “two instructions, arrival at 10”. The report adds “it used both sizes and finished the first instruction at 3”. What would you leave written down? Justify it.",
+      "respuesta_modelo": "I would leave that it used both sizes. Two equal moves would give 6 or 14. Both 0 → 3 → 10 and 0 → 7 → 10 fit, but only in the first one did it finish the first instruction at 3.",
+      "explicacion": "I would leave that it used both sizes. Two equal moves would give 6 or 14. Both 0 → 3 → 10 and 0 → 7 → 10 fit, but only in the first one did it finish the first instruction at 3. Knowing the arrival does not recover the first stop. Do not erase what was actually proved."
+    },
+    "rep-2": {
+      "enunciado": "Fictional case. A token starts at 0 on a number line and each instruction moves it forward 3 or 7 places. The log of every possible route to 13 says “3, 3, 7” and “7, 3, 3”. Which log would you sign? Defend it.",
+      "respuesta_modelo": "I would sign 3, 3, 7; 3, 7, 3; and 7, 3, 3. Without 7s you cannot reach exactly 13, and with two you go past it. One 7 is needed, and two 3s are left. The 7 can go at the beginning, in the middle or at the end.",
+      "explicacion": "I would sign 3, 3, 7; 3, 7, 3; and 7, 3, 3. Without 7s you cannot reach exactly 13, and with two you go past it. One 7 is needed, and two 3s are left. The 7 can go at the beginning, in the middle or at the end. Checking the two sums in the log leaves out the route in the middle. Swapping the two 3s does not produce a fourth route."
+    },
+    "rep-3": {
+      "enunciado": "Fictional case. At the end of an outing the wristbands are collected. Of them, 9 have a pier stamp and 8 a bridge stamp. There are 3 with both stamps. How many carry at least one?",
+      "opciones": [
+        "17",
+        "14",
+        "11"
+      ],
+      "explicacion": "Fourteen. Besides the three with both stamps, there are six with only the pier and five with only the bridge. Seventeen counts the shared ones twice and eleven leaves them out. Our own case.\n\nSources for this block · Adapted from [Michelle Manes ©2018, Problem Bank, Problem 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) and from the text of [Counting change](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1), Harold Abelson and Gerald Jay Sussman with Julie Sussman, adaptation by Martin Henz and Tobias Wrigstad with Julie Sussman. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). From stamps to forward moves; different orders count as different routes, and visit conditions are added."
+    }
+  }
+}

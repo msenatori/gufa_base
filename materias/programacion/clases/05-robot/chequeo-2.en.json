@@ -1,0 +1,24 @@
+{
+  "original": "1a1958e8b918",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Fictional case. From A4 facing right, the strip reads “Forward. Forward. Turn 90 degrees. Forward.” Which two squares can end up as the destination?",
+      "opciones": [
+        "C3 and C5",
+        "B3 and B5",
+        "B4 and D4"
+      ],
+      "explicacion": "C3 and C5. The forward moves go from A4 to B4 and then to C4. From C4, turning left points up and turning right points down. The last forward move reaches C3 or C5. B3 and B5 come from turning one step earlier. B4 and D4 come from going forward from C4 towards the sides of the sheet instead of using the token’s sides."
+    },
+    "c2-2": {
+      "enunciado": "Fictional case. From D2 facing down, the copy says “Turn 90 degrees. Forward.” Someone offers the arrivals on C2 and D3 as proof. Would you accept that as a defense of the claim that the text allows two paths? Show your test.",
+      "respuesta_modelo": "I would not accept that defense. On D2, turning right leaves the point towards the left of the sheet and leads to C2. Turning left leaves it towards the right and leads to E2. Those two arrivals do justify the objection.",
+      "explicacion": "I would not accept that defense. On D2, turning right leaves the point towards the left of the sheet and leads to C2. Turning left leaves it towards the right and leads to E2. Those two arrivals do justify the objection. Reaching D3 would require going forward without having turned. Even if the diagnosis is right, one of the two proofs does not follow the copy."
+    },
+    "c2-3": {
+      "enunciado": "Fictional case. A sheet says “Forward.” Two records start on D4. One ends on C4 and the other on D3. The initial headings of the tokens were not kept. What would you say to whoever blames the instruction?",
+      "respuesta_modelo": "That is not enough to blame the instruction. From D4 facing left you reach C4, and facing up you reach D3. With the same initial heading, going forward allows only one destination.",
+      "explicacion": "That is not enough to blame the instruction. From D4 facing left you reach C4, and facing up you reach D3. With the same initial heading, going forward allows only one destination. The same square does not guarantee the same start. What is missing is which way each token was facing.\n\nSources for this block · Adapted from [Kidbots, Steps 2 to 5 and 8 to 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Smaller board, individual token, our own routes and tests."
+    }
+  }
+}
