@@ -1,6 +1,6 @@
-# gufa_base · Tramos comunes de GUFA
+# Tramos comunes de Paths To
 
-Esta base reúne cuatro tramos de GUFA (Guía Universal de Formación Abierta). Cada camino define en su plan dónde va cada tramo. El material se mantiene acá y lo que avanzás en un tramo cuenta en todos los caminos que lo usan.
+Esta base reúne cuatro tramos de [Paths To](https://pathsto.org). Cada camino define en su plan dónde va cada tramo. El material se mantiene acá y lo que avanzás en un tramo cuenta en todos los caminos que lo usan.
 
 ## Qué hay
 
@@ -15,17 +15,17 @@ Esta base reúne cuatro tramos de GUFA (Guía Universal de Formación Abierta). 
 | `logica` · Lógica y matemática discreta | ninguna | |
 | `escritura` · Escritura y comunicación técnica | Pensamiento crítico | Pensamiento crítico |
 
-Los cuatro tramos vienen de [gufa_ciberseguridad](https://github.com/msenatori/gufa_ciberseguridad). Programación tiene cinco clases en borrador. Cada plan y cada clase indica qué conviene saber antes, qué vas a entender y qué podés construir y comprobar.
+Los cuatro tramos vienen de [pathsto/ciberseguridad](https://github.com/pathsto/ciberseguridad). Programación tiene cinco clases en borrador. Cada plan y cada clase indica qué conviene saber antes, qué vas a entender y qué podés construir y comprobar.
 
 ## Cómo sumar un tramo a un camino
 
 En la lista `tramos` de `camino.json`, agregá el tramo con su posición, sus correlativas y el campo `desde` que identifica la base.
 
 ```json
-{ "id": "logica", "numero": 3, "titulo": "Lógica y matemática discreta", "bloque": "Base común", "paso": 2, "requiere": [], "desde": "msenatori/gufa_base" }
+{ "id": "logica", "numero": 3, "titulo": "Lógica y matemática discreta", "bloque": "Base común", "paso": 2, "requiere": [], "desde": "pathsto/base" }
 ```
 
-El camino usa el contenido de esta base sin copiar la carpeta. Tiene que incluir las correlativas de `base.json` y puede pedir más. Por ejemplo, Escritura requiere Pensamiento crítico, directamente o a través de otro tramo. Consultá el [formato de GUFA](https://github.com/msenatori/gufa/blob/main/docs/formato.md) y la [guía de tramos comunes](https://github.com/msenatori/gufa/blob/main/docs/tramos-comunes.md).
+El camino usa el contenido de esta base sin copiar la carpeta. Tiene que incluir las correlativas de `base.json` y puede pedir más. Por ejemplo, Escritura requiere Pensamiento crítico, directamente o a través de otro tramo. Consultá el [formato de Paths To](https://github.com/pathsto/app/blob/main/docs/formato.md) y la [guía de tramos comunes](https://github.com/pathsto/app/blob/main/docs/tramos-comunes.md).
 
 ## Material común · Shared material
 
@@ -36,9 +36,9 @@ El camino usa el contenido de esta base sin copiar la carpeta. Tiene que incluir
 
 Cualquiera puede sumar o mejorar una clase, un laboratorio o un desafío de estos tramos por pull request. Estas guías explican cómo preparar el material.
 
-- [COMO-ARMAR-UNA-CLASE.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/COMO-ARMAR-UNA-CLASE.md): la forma de una clase, qué controla el validador y qué mira una persona.
-- [DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md): qué es un desafío, cómo se arma y cómo se corrige.
-- [Idiomas](https://github.com/msenatori/gufa/blob/main/docs/idiomas.md): cada traducción va al lado de su original y anota de qué versión sale.
+- [COMO-ARMAR-UNA-CLASE.md](https://github.com/pathsto/ciberseguridad/blob/main/COMO-ARMAR-UNA-CLASE.md): la forma de una clase, qué controla el validador y qué mira una persona.
+- [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md): qué es un desafío, cómo se arma y cómo se corrige.
+- [Idiomas](https://github.com/pathsto/app/blob/main/docs/idiomas.md): cada traducción va al lado de su original y anota de qué versión sale.
 - **Evaluación de cada tramo**: en `tramos/<id>/evaluacion/` van un examinador para pegar en el asistente propio, la misma rúbrica como lista de casillas y un banco de verdadero o falso. El modelo es [el de Pensamiento crítico](tramos/pensamiento-critico/evaluacion/README.md).
 
 ### Reglas de la base
@@ -51,15 +51,15 @@ Cualquiera puede sumar o mejorar una clase, un laboratorio o un desafío de esto
 Antes de abrir el pull request, corré el validador de la app.
 
 ```sh
-git clone https://github.com/msenatori/gufa      # al lado de este repo
-cd gufa && npm ci
-npm run validar -- ../gufa_base
-npm run traducir -- ../gufa_base                 # qué falta traducir, con la huella a anotar
+git clone https://github.com/pathsto/app       # al lado de este repo
+cd app && npm ci
+npm run validar -- ../base
+npm run traducir -- ../base                    # qué falta traducir, con la huella a anotar
 ```
 
 Tiene que terminar en `Contenido válido`. Por ahora el repo de la app es privado: si no tenés acceso, abrí el pull request igual y avisalo, y el validador lo corre quien mantiene la base.
 
-Para ver el tramo en el sitio con el camino que lo usa, cloná también el camino al lado (`git clone https://github.com/msenatori/gufa_ciberseguridad`) y, desde `gufa`, corré `CAMINOS=../gufa_ciberseguridad BASES=../gufa_base npm run dev -w site`.
+Para ver el tramo en el sitio con el camino que lo usa, cloná también el camino al lado (`git clone https://github.com/pathsto/ciberseguridad`) y, desde `app`, corré `CAMINOS=../ciberseguridad BASES=../base npm run dev -w site`.
 
 ## Qué corre en cada pull request
 
@@ -68,7 +68,7 @@ GitHub Actions, sin secretos y con permiso de solo lectura:
 - **Laboratorios**: lee todos los JSON, controla el plan de `base.json` (ids, correlativas sin ciclos, una carpeta por tramo de la base) y prueba cada laboratorio con su `probar.sh`, sin red y, si tiene `Dockerfile`, en Docker.
 - **Desafíos**: corre los controles de cada desafío (instancias, solución de referencia y trampas), sin red y en Docker.
 
-El validador completo de la app corre en el CI de [msenatori/gufa](https://github.com/msenatori/gufa) sobre el `main` de este repo, y el build del sitio no se arma si algo no es válido.
+El validador completo de la app corre en el CI de [pathsto/app](https://github.com/pathsto/app) sobre el `main` de este repo, y el build del sitio no se arma si algo no es válido.
 
 ## Reglas
 

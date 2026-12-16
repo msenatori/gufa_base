@@ -140,4 +140,4 @@ En octubre, la sala infantil probó el plazo de tres semanas y la de adultos sig
 
 ---
 
-> Casos ficticios escritos para GUFA, con la misma licencia que el resto del material (CC BY-SA 4.0).
+> Casos ficticios escritos para Paths To, con la misma licencia que el resto del material (CC BY-SA 4.0).

@@ -1,5 +1,5 @@
 ---
-original: cab54c099f6a
+original: 2ec61418e96b
 ---
 
 # Cases to check yourself in Critical Thinking
@@ -144,4 +144,4 @@ In October, the children's room tried the three-week period and the adults' room
 
 ---
 
-> Fictional cases written for GUFA, under the same licence as the rest of the material (CC BY-SA 4.0).
+> Fictional cases written for Paths To, under the same licence as the rest of the material (CC BY-SA 4.0).

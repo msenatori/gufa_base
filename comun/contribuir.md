@@ -4,7 +4,7 @@ Optativo y fuera de las horas de clase. Usá una terminal con shell POSIX y Git,
 
 ```sh
 pwd
-mkdir gufa-practica && cd gufa-practica
+mkdir pathsto-practica && cd pathsto-practica
 ```
 
 Si falla la creación o el cambio de carpeta, **frená**. Verificá con el segundo `pwd` que estás en la carpeta nueva antes de escribir.
