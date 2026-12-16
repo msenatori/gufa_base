@@ -54,7 +54,7 @@ Escribila con esta forma:
    - Sesgos y respuestas plausibles: clases 8 (Sesgo de confirmación), 9 (El anclaje en la primera cifra), 10 (Una respuesta convincente) y 11 (Qué dice en realidad la fuente).
    - Decidir, predecir y comprobar: clases 7 (Qué cambió entre dos versiones), 13 (Las tres afirmaciones del dossier) y 15 (Una objeción al dossier).
 4. **Tus dudas:** dónde no estás seguro de tu evaluación y qué errores tuyos son posibles (por ejemplo, si confundiste un sesgo con otro o si un caso tuyo tenía más de una respuesta razonable).
-5. **Al final de todo, en la última línea:** que esta devolución es una sugerencia y no decide si aprobé; que la compare con la lista de la materia y con el material; y que la regla para dar la materia por aprobada está en el README de la evaluación.
+5. **Al final de todo, en la última línea:** que esta devolución es una sugerencia y no decide si aprobé; que la compare con la lista de la materia y con el material; y que la regla para dar la materia por aprobada está en la página de la evaluación de la materia, en el sitio.
 
 Reglas de la devolución:
 
