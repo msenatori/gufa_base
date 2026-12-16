@@ -44,6 +44,7 @@
       "para_que": "Después de la clase, leé la introducción y compará dos puentes entre las mismas zonas con una línea que empieza y termina en el mismo punto. ¿Cuál de los dos casos es un bucle?"
     }
   ],
+  "decision": { "paso": "chequeo-1", "pregunta": "c1-3" },
   "pasos": [
     {
       "id": "previa",

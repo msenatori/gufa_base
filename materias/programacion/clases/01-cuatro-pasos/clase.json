@@ -42,6 +42,7 @@
       "para_que": "En inglés. Después de clase, ubicá el enfoque de Pólya en la reseña editorial."
     }
   ],
+  "decision": { "paso": "chequeo-2", "pregunta": "c2-2" },
   "pasos": [
     {
       "id": "previa",

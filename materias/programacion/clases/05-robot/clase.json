@@ -34,6 +34,7 @@
       "para_que": "Después de la clase, leé Orientaciones en la página 19. Buscá otro motivo por el que alguien no podría seguir un pedido."
     }
   ],
+  "decision": false,
   "pasos": [
     {
       "id": "previa",
