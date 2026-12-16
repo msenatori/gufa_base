@@ -1,5 +1,9 @@
 # Tramos comunes de Paths To
 
+**Shared tracks of [Paths To](https://pathsto.org): critical thinking, programming, logic and writing, used by several learning paths, in Spanish and English.** · **Los tramos comunes de [Paths To](https://pathsto.org): pensamiento crítico, programación, lógica y escritura, que usan varios caminos, en español y en inglés.**
+
+Para sumarte, mirá [CONTRIBUTING.md](CONTRIBUTING.md). Cómo validarlo en tu máquina: [abajo](#cómo-contribuir).
+
 Esta base reúne cuatro tramos de [Paths To](https://pathsto.org). Cada camino define en su plan dónde va cada tramo. El material se mantiene acá y lo que avanzás en un tramo cuenta en todos los caminos que lo usan.
 
 ## Qué hay
@@ -34,7 +38,7 @@ El camino usa el contenido de esta base sin copiar la carpeta. Tiene que incluir
 
 ## Cómo contribuir
 
-Cualquiera puede sumar o mejorar una clase, un laboratorio o un desafío de estos tramos por pull request. Estas guías explican cómo preparar el material.
+Cualquiera puede sumar o mejorar una clase, un laboratorio o un desafío de estos tramos por pull request. Empezá por [CONTRIBUTING.md](CONTRIBUTING.md) y la [lista de primeras tareas](https://github.com/pathsto/.github/blob/main/docs/primeras-tareas.md). Estas guías explican cómo preparar el material.
 
 - [COMO-ARMAR-UNA-CLASE.md](https://github.com/pathsto/ciberseguridad/blob/main/COMO-ARMAR-UNA-CLASE.md): la forma de una clase, qué controla el validador y qué mira una persona.
 - [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md): qué es un desafío, cómo se arma y cómo se corrige.
@@ -57,7 +61,7 @@ npm run validar -- ../base
 npm run traducir -- ../base                    # qué falta traducir, con la huella a anotar
 ```
 
-Tiene que terminar en `Contenido válido`. Por ahora el repo de la app es privado: si no tenés acceso, abrí el pull request igual y avisalo, y el validador lo corre quien mantiene la base.
+Tiene que terminar en `Contenido válido`. Hace falta Git y Node 22.23.4 o más nuevo.
 
 Para ver el tramo en el sitio con el camino que lo usa, cloná también el camino al lado (`git clone https://github.com/pathsto/ciberseguridad`) y, desde `app`, corré `CAMINOS=../ciberseguridad BASES=../base npm run dev -w site`.
 
