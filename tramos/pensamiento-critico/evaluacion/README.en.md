@@ -1,10 +1,10 @@
 ---
-original: 29f5eca569ce
+original: f7fe718bb2d1
 ---
 
 # Critical Thinking assessment
 
-Five pieces to check what you learned in the stage, without a teacher. None of them requires a paid service. They follow the validation kit in the guide: [DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), section 10.
+Five pieces to check what you learned in the stage, without a teacher. None of them requires a paid service. They follow the validation kit in the guide: [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 10.
 
 | Piece | What it is | Who grades |
 |---|---|---|
@@ -41,7 +41,7 @@ The stage counts as passed for you when all three things are true at the same ti
 
 There is no average: a criterion at “not yet” is not made up for by another at “outstanding” or by a good score in the exam. The examiner's feedback does not count for this rule, either for or against.
 
-The threshold of 16 out of 20 is a design decision by GUFA, not a threshold set by research. It will be adjusted when there is data from the people who take the stage. This rule says whether you are ready to move on; it does not replace passing the path as the guide describes it.
+The threshold of 16 out of 20 is a design decision by Paths To, not a threshold set by research. It will be adjusted when there is data from the people who take the stage. This rule says whether you are ready to move on; it does not replace passing the path as the guide describes it.
 
 ## The true-or-false exam
 
@@ -83,4 +83,4 @@ The figures come from the binomial distribution with probability 1/2 per guessed
 - Checking with someone else and with a checklist: Double, McGrane and Hopfenbeck (2020), [The impact of peer assessment on academic performance](https://link.springer.com/article/10.1007/s10648-019-09510-3), with positive effects on average and a lot of variation between studies. A checklist of your own can give false confidence; that is why evidence is asked for and compared with the confidence you wrote down.
 - Moving forward by mastery and trying again: Kulik, Kulik and Bangert-Drowns (1990), [Effectiveness of mastery learning programs](https://doi.org/10.3102/00346543060002265). It summarises programmes with support; it does not prove the specific threshold or self-study alone.
 - A general assistant can improve practice and make later work without help worse; one with limits reduced that effect in the study: Bastani and colleagues (2025), [Generative AI without guardrails can harm learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/). That is why the examiner is optional and does not decide.
-- Checking without help what was practised with help: [DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), section 6.
+- Checking without help what was practised with help: [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 6.

@@ -1,5 +1,5 @@
 ---
-original: a5da02eee09d
+original: 0b6a76965e00
 ---
 
 # Checklist for Critical Thinking
@@ -95,7 +95,7 @@ Outstanding:
 ## Where it comes from
 
 - The five criteria come from the final assessment in [the stage plan](../tramo.json) (take apart a new argument, identify its premises and explain whether they justify the conclusion; explain a decision, predict the effect of a change and check it) and from its contents (primary and secondary sources, confirmation and anchoring biases, plausible but false model answers, how to express uncertainty).
-- The three levels and the rule of grading only what was demonstrated are those of the challenge rubrics ([GUFA's challenge guide](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), section 5). On the reliability and validity of rubrics, see the review by Jonsson and Svingby (2007), [The use of scoring rubrics](https://doi.org/10.1016/j.edurev.2007.05.002), which that guide also cites in section 6.
-- Asking for the sentence that proves each box and writing down your confidence before comparing answers a risk: a checklist of your own without evidence can give false confidence. It is the rule of the validation kit in [GUFA's challenge guide](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), section 10.
+- The three levels and the rule of grading only what was demonstrated are those of the challenge rubrics ([the Paths To challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 5). On the reliability and validity of rubrics, see the review by Jonsson and Svingby (2007), [The use of scoring rubrics](https://doi.org/10.1016/j.edurev.2007.05.002), which that guide also cites in section 6.
+- Asking for the sentence that proves each box and writing down your confidence before comparing answers a risk: a checklist of your own without evidence can give false confidence. It is the rule of the validation kit in [the Paths To challenge guide](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), section 10.
 - Feedback per criterion, saying what was missing and what to review instead of giving only a mark, follows Hattie and Timperley (2007), [The Power of Feedback](https://doi.org/10.3102/003465430298487).
 - The criteria cover the same dimensions as the AAC&U Critical Thinking VALUE rubric (explanation of issues, evidence, assumptions and context, own position, conclusions): [Critical Thinking VALUE Rubric](https://www.aacu.org/initiatives/value-initiative/value-rubrics/value-rubrics-critical-thinking). It is linked, not copied.

@@ -1,5 +1,5 @@
 ---
-original: 0465995e88ac
+original: 53f30a1c154b
 ---
 # Shared appendix · local contribution rehearsal
 
@@ -7,7 +7,7 @@ Optional and outside class hours. Use a terminal with a POSIX shell and Git in a
 
 ```sh
 pwd
-mkdir gufa-practica && cd gufa-practica
+mkdir pathsto-practica && cd pathsto-practica
 ```
 
 If creating or changing directories fails, **stop**. Check with the second `pwd` that you are in the new directory before writing.

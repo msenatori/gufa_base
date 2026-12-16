@@ -1,6 +1,6 @@
 # Evaluación de Pensamiento crítico
 
-Cinco piezas para comprobar lo aprendido en el tramo, sin profesor. Ninguna exige un servicio pago. Siguen el kit de validación de la guía: [DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), sección 10.
+Cinco piezas para comprobar lo aprendido en el tramo, sin profesor. Ninguna exige un servicio pago. Siguen el kit de validación de la guía: [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 10.
 
 | Pieza | Qué es | Quién corrige |
 |---|---|---|
@@ -37,7 +37,7 @@ El tramo cuenta como aprobado para vos cuando se cumplen las tres cosas a la vez
 
 No se promedia: un criterio en «todavía no» no se compensa con otro en «destacado» ni con un buen puntaje en el examen. La devolución del examinador no cuenta para esta regla, ni a favor ni en contra.
 
-El umbral de 16 sobre 20 es una decisión de diseño de GUFA, no un umbral que la investigación haya fijado. Se va a ajustar cuando haya datos de quienes cursen. Esta regla dice si estás listo para seguir; no reemplaza la aprobación del camino que describe la guía.
+El umbral de 16 sobre 20 es una decisión de diseño de Paths To, no un umbral que la investigación haya fijado. Se va a ajustar cuando haya datos de quienes cursen. Esta regla dice si estás listo para seguir; no reemplaza la aprobación del camino que describe la guía.
 
 ## El examen de verdadero o falso
 
@@ -79,4 +79,4 @@ Los números salen de la distribución binomial con probabilidad 1/2 por afirmac
 - Cotejar con otra persona y con una lista: Double, McGrane y Hopfenbeck (2020), [The impact of peer assessment on academic performance](https://link.springer.com/article/10.1007/s10648-019-09510-3), con efectos positivos en promedio y mucha variación entre estudios. Una lista propia puede dar falsa seguridad; por eso se pide evidencia y se compara con la confianza anotada.
 - Avanzar por dominio y reintentar: Kulik, Kulik y Bangert-Drowns (1990), [Effectiveness of mastery learning programs](https://doi.org/10.3102/00346543060002265). Sintetiza programas con acompañamiento; no prueba el umbral concreto ni el autoestudio solo.
 - Un asistente general puede mejorar la práctica y empeorar lo que se hace después sin ayuda; uno con límites lo atenuó en ese estudio: Bastani y colegas (2025), [Generative AI without guardrails can harm learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/). Por eso el examinador es opcional y no decide.
-- Comprobar sin ayuda lo que se practicó con ayuda: [DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), sección 6.
+- Comprobar sin ayuda lo que se practicó con ayuda: [DESAFIOS.md](https://github.com/pathsto/ciberseguridad/blob/main/DESAFIOS.md), sección 6.
