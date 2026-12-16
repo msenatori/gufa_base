@@ -1,6 +1,6 @@
 # Lista para cotejar Pensamiento crítico
 
-Es la rúbrica de la materia, escrita como casillas que se pueden observar. Se usa después de responder un caso de [casos.md](casos.md), una práctica con un caso nuevo o el [examinador](examinador.md):
+Es la rúbrica de la materia, escrita como casillas que se pueden observar. Se usa después de responder un caso de [casos.md](casos.md), una práctica con un caso nuevo o el [examinador](examinador.md), un oral de práctica opcional con tu propio asistente que no decide si aprobaste:
 
 - **Solo o sola:** a partir de lo que escribiste o grabaste.
 - **Con otra persona:** ella te da un caso que no viste y marca las casillas mientras respondés, o después con la grabación o el texto.

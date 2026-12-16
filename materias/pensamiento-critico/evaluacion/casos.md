@@ -4,11 +4,12 @@ Dos casos, cada uno con su variante. Todos son **ficticios** y ninguno sale del 
 
 ## Cómo se usan
 
-1. Elegí un caso (A o B) y respondelo **sin apuntes, sin buscar y sin ayuda**: por escrito, en voz alta grabándote, o explicándoselo a otra persona. Guardá lo que respondiste.
-2. Antes de comparar, anotá tu confianza de 1 (muy poca) a 5 (mucha) en cada una de las cinco preguntas.
-3. Recién entonces leé «Para comparar» de ese caso (ahí está también el dato nuevo de la pregunta 5) y marcá la [lista](lista.md), copiando en cada casilla la frase tuya que la prueba.
-4. **Otro día**, sin mirar tus respuestas anteriores, hacé la variante del mismo caso (A2 o B2) y repetí los pasos 2 y 3.
-5. Si un criterio queda en «todavía no», repasá las clases que dice la lista y probá con el otro caso y su variante. Si ya usaste los dos, pedile a otra persona que te arme uno con la misma forma o usá el [examinador](examinador.md).
+1. **Respondé.** Elegí un caso (A o B) y respondelo **sin apuntes, sin buscar y sin ayuda**: por escrito, en voz alta grabándote o explicándoselo a otra persona. Guardá lo que respondiste.
+2. **Anotá tu confianza.** Antes de comparar, poné de 1 (muy poca) a 5 (mucha) en cada pregunta.
+3. **Compará y marcá.** Leé «Para comparar», que trae también el dato nuevo de la pregunta 5, y marcá la [lista](lista.md) con tu frase al lado de cada casilla.
+4. **Otro día, la variante.** Sin mirar lo anterior, resolvé la variante del mismo caso (A2 o B2) y repetí los pasos 2 y 3. Mide lo mismo con otra situación: no esperes la misma respuesta.
+
+Si un criterio queda en «todavía no», la lista dice qué repasar y cómo seguir. El [examinador](examinador.md) es opcional: un texto para pegar en tu propio asistente, que te toma un oral de práctica con casos nuevos y no decide si aprobaste.
 
 Cada caso trae las mismas cinco preguntas, una por criterio. La quinta tiene dos tiempos: primero decidís y predecís, y después, en «Para comparar», mirás el dato nuevo y comprobás.
 
@@ -43,28 +44,33 @@ El registro de ingresos de la guardia del hospital zonal anota los accidentes de
 
 ## Caso A2 · Variante (otro día)
 
-En la escuela N.º 12, la cooperadora escribió a las familias: «Desde que cambió el proveedor de viandas, el doble de chicos faltan por dolor de panza. La comida nueva los enferma. O rescindimos el contrato ya o los chicos se van a seguir enfermando.»
+La cooperativa de agua de un pueblo escribió a sus socios: «En junio cambiamos los caños de la calle Belgrano y desde entonces bajaron los reclamos por pérdidas. En las otras calles no se cambió nada y los reclamos siguieron igual. Los caños nuevos funcionan: conviene cambiar también los de la calle Sarmiento, que tiene el mismo caño de 1980.»
 
-Una madre comentó: «Mi hijo dice que la comida nueva tiene gusto raro.» Un asistente de IA consultado por la cooperadora respondió: «Un estudio de la Universidad Nacional de 2024 mostró que los proveedores tercerizados causan el doble de intoxicaciones.» Nadie buscó ese estudio.
+Un socio contestó en el grupo de mensajes: «La cooperativa siempre exagera para pedir plata. En 2019 dijeron que el tanque estaba roto y no era para tanto.» La comisión le preguntó a un asistente de IA y este respondió: «Según un informe del ente regulador provincial de 2023, el caño nuevo dura el doble que el de 1980.» Nadie buscó ese informe.
 
-El registro de preceptoría anota las faltas por malestar estomacal: semana 1, 6; semana 2, 5; semana 3 (el lunes empezó el proveedor nuevo), 8; semana 4, 14. En la semana 4, el ministerio de salud provincial informó un brote de gastroenteritis viral en la ciudad.
+El registro de reclamos de la cooperativa anota los reclamos por pérdidas de cada mes. El parte técnico dice que en esos meses no hubo cortes programados ni cambios de presión en la red.
+
+| Calle | Abril | Mayo | Junio (cambio en Belgrano) | Julio | Agosto |
+|---|---|---|---|---|---|
+| Belgrano | 7 | 8 | 6 | 1 | 2 |
+| Otras calles (promedio por calle) | 3 | 3 | 4 | 3 | 3 |
 
 1. **Reconstruir.** Premisas, conclusión intermedia, conclusión final y premisa implícita.
-2. **Justificación.** ¿Se sigue la conclusión? Esta vez hay más de una falla: nombralas y mostralas con el caso.
-3. **Evidencia.** Para «el proveedor nuevo enferma a los chicos»: ¿qué fuente del caso sirve?, ¿primaria o secundaria para esa pregunta?, ¿qué dato la descartaría?, ¿cuánta certeza da hoy?
-4. **Sesgos y respuestas plausibles.** ¿Qué sesgo ves en la cooperadora? ¿Qué hay que comprobar en la respuesta del asistente, y cómo?
-5. **Decidir, predecir y comprobar.** ¿Qué le recomendás a la escuela esta semana? Después predecí: el ministerio da por terminado el brote en la semana 5 y el proveedor sigue siendo el mismo. ¿Cuántas faltas esperás en la semana 6, más o menos?
+2. **Justificación.** ¿Las premisas justifican la conclusión? Si hay falla, nombrala y mostrala con el caso. Si no la hay, explicá qué hace que se siga y hasta dónde.
+3. **Evidencia.** Para «los caños nuevos redujeron las pérdidas en Belgrano»: ¿qué fuente del caso la sostiene?, ¿es primaria o secundaria para esa pregunta?, ¿qué dato la descartaría?, ¿cuánta certeza da hoy?
+4. **Sesgos y respuestas plausibles.** ¿Qué sesgo ves en la respuesta del socio? ¿Qué hay que comprobar en la respuesta del asistente, y cómo?
+5. **Decidir, predecir y comprobar.** ¿Le recomendás a la cooperativa cambiar los caños de Sarmiento? Decidí y justificá con la tabla. Sarmiento tuvo 6 reclamos por mes en el último año. Predecí: si se cambian los caños, ¿cuántos reclamos esperás por mes en los dos meses siguientes, más o menos?
 
 
 ### Para comparar (A2)
 
-**Dato de la semana 6.** Semana 6: 7 faltas. ¿Acertaste? Explicá la diferencia o la coincidencia y qué no demuestra este dato.
+**Dato de Sarmiento.** Se cambiaron los caños. Los dos meses siguientes hubo 5 y 6 reclamos. ¿Acertaste? Explicá la diferencia o la coincidencia y qué no demuestra este dato.
 
-- **Reconstruir.** Premisas: cambió el proveedor; las faltas pasaron de 5–6 a 14. Intermedia: la comida nueva enferma. Final: rescindir ya. Implícitas: no hay otra causa posible, y rescindir es la única manera de cortar el problema.
-- **Justificación.** Causa falsa (el brote coincide con la semana 4), «el doble» elige la semana más alta, y un falso dilema: hay otras opciones, como pedir un análisis de la comida o comparar con escuelas que tienen otro proveedor.
-- **Evidencia.** El registro de preceptoría es primario para contar faltas, pero no dice la causa. El informe del ministerio es primario para el brote. Lo descartaría que en otras escuelas sin este proveedor también subieran las faltas en la semana 4, o un análisis bromatológico sin hallazgos. Certeza: más faltas, confirmado; que es por el proveedor, sin datos.
-- **Sesgos.** Confirmación: se toma el comentario del gusto raro como prueba y se deja de lado el brote. El «estudio» del asistente no tiene título ni autores: hay que buscarlo en la universidad. Si no aparece, no existe para esta decisión, y aunque existiera hablaría de proveedores en general, no de este.
-- **Decidir, predecir y comprobar.** Recomendación razonable: no rescindir todavía; pedir un análisis de la comida y comparar con otras escuelas. Predicción razonable: si el brote era la causa, la semana 6 vuelve a 5–6. El dato (7) queda cerca; un punto más no prueba nada con números tan chicos, ni a favor ni en contra del proveedor.
+- **Reconstruir.** Premisas: se cambiaron los caños de Belgrano en junio; los reclamos de Belgrano bajaron de 7 y 8 antes del cambio a 1 y 2 después; en las otras calles, sin cambio, siguieron igual; Sarmiento tiene el mismo caño viejo. Intermedia: los caños nuevos reducen las pérdidas. Final: conviene cambiar los de Sarmiento. Implícitas: en Sarmiento las pérdidas vienen de los caños, como en Belgrano, y los reclamos reflejan las pérdidas.
+- **Justificación.** Esta vez se sigue, con límites. A diferencia de un «después de, entonces por», hay una comparación en el mismo período con calles sin cambio, el parte descarta cortes y cambios de presión, y la baja se sostiene dos meses. La conclusión es moderada («conviene»). Lo más débil es la premisa implícita sobre Sarmiento: que tenga el mismo caño no asegura que pierda agua por el mismo lado.
+- **Evidencia.** El registro de reclamos es primario para los reclamos, no para las pérdidas: un vecino puede dejar de reclamar aunque siga la pérdida. Lo descartaría una medición del caudal nocturno de Belgrano que no baje, o que los reclamos vuelvan a subir con el mismo caño. Certeza: probable.
+- **Sesgos.** Confirmación: el socio recuerda un episodio de 2019 que encaja con su idea y no mira el registro; además ataca a la cooperativa en vez de discutir el argumento. El informe del asistente hay que buscarlo en el ente regulador. Si no aparece, no se usa, y aunque existiera hablaría de la duración del caño, no de las pérdidas de esta red.
+- **Decidir, predecir y comprobar.** Recomendación razonable: cambiar los caños de Sarmiento, o primero un tramo, y medir antes y después. Predicción razonable con lo que se sabía: alrededor de 1 o 2 por mes, como en Belgrano. El dato (5 y 6) la contradice. Eso no vuelve falso lo que pasó en Belgrano. Probablemente falló una premisa implícita: quizá en Sarmiento las pérdidas vienen de otro lado, como las conexiones a las casas, o los reclamos no reflejan las pérdidas, o la obra quedó mal hecha. El dato no dice cuál; para saberlo hace falta medir. Un argumento bien sostenido puede fallar al llevarlo a otro lugar: por eso se mide.
 
 ---
 
@@ -102,34 +108,35 @@ El registro de horarios del sistema muestra que las dos semanas de prueba coinci
 
 ## Caso B2 · Variante (otro día)
 
-Una escuela de natación pasó el entrenamiento del equipo juvenil de la tarde a las 7 de la mañana. El entrenador escribió: «Les preguntamos a las familias y 6 de las 9 que contestaron dicen que sus hijos rinden peor. Entrenar temprano empeora a los nadadores. O volvemos a la tarde o se van del club.»
+La biblioteca popular de un barrio discute si presta los libros por tres semanas en vez de dos. La presidenta escribió: «Todas las bibliotecas de la red ya pasaron a tres semanas. El único que se opone es el tesorero, que no lee ni el diario. Hay que cambiar ya.»
 
-En la primera reunión, una madre dijo: «Perdimos dos segundos por carrera.» Desde entonces se discute si son uno o tres. Un asistente de IA consultado respondió: «La federación nacional recomienda no entrenar antes de las 8 de la mañana.»
+En la primera reunión, el tesorero dijo: «Con tres semanas vamos a perder la mitad de los libros.» Desde entonces se discute si serían un 30 % o un 70 %. Un asistente de IA consultado respondió: «Las bibliotecas que amplían el plazo reciben un 25 % más de devoluciones a tiempo.»
 
-El cronómetro oficial de los torneos registra el promedio del equipo en 100 metros libres. El cambio de horario coincidió con la rotura de la caldera, y desde entonces el agua está a 24 °C en lugar de 27 °C.
+En octubre, la sala infantil probó el plazo de tres semanas y la de adultos siguió con dos. El registro de préstamos muestra:
 
-| Torneo | Horario de entrenamiento | Agua | Promedio en 100 m |
-|---|---|---|---|
-| Septiembre | Tarde | 27 °C | 64,8 s |
-| Octubre | Mañana | 24 °C | 65,6 s |
-| Noviembre | Mañana | 24 °C | 65,9 s |
+| Sala y mes | Plazo | Préstamos | Devueltos a tiempo | Sin devolver un mes después del vencimiento |
+|---|---|---|---|---|
+| Infantil, septiembre | 2 semanas | 115 | 81 | 3 |
+| Infantil, octubre | 3 semanas | 120 | 102 | 2 |
+| Adultos, septiembre | 2 semanas | 148 | 104 | 3 |
+| Adultos, octubre | 2 semanas | 150 | 105 | 3 |
 
 1. **Reconstruir.** Premisas, conclusión intermedia, conclusión final y premisa implícita.
-2. **Justificación.** ¿Se sigue la conclusión? Si hay fallas, nombralas y mostralas con el caso.
-3. **Evidencia.** Para «entrenar temprano empeora los tiempos»: ¿qué fuente del caso sirve más?, ¿primaria o secundaria para esa pregunta?, ¿qué dato la descartaría?, ¿cuánta certeza da hoy?
-4. **Sesgos y respuestas plausibles.** ¿Qué sesgo ves en la discusión de los segundos? ¿Qué hay que comprobar en la respuesta del asistente, y cómo?
-5. **Decidir, predecir y comprobar.** ¿Volverías a la tarde ahora? Decidí y justificá con la tabla. Después predecí: en diciembre arreglan la caldera, el agua vuelve a 27 °C y siguen entrenando a la mañana. ¿Qué promedio esperás en el torneo de diciembre, más o menos?
+2. **Justificación.** ¿Las premisas de la presidenta justifican la conclusión? Si hay falla, nombrala y mostrala con el caso. Decí también si la conclusión podría ser cierta igual.
+3. **Evidencia.** Para «con tres semanas se devuelven más libros a tiempo»: ¿qué fuente del caso sirve más?, ¿primaria o secundaria para esa pregunta?, ¿qué dato la descartaría?, ¿cuánta certeza da hoy?
+4. **Sesgos y respuestas plausibles.** ¿Qué sesgo ves en la discusión sobre los libros perdidos? ¿Qué hay que comprobar en la respuesta del asistente, y cómo?
+5. **Decidir, predecir y comprobar.** ¿Pasarías toda la biblioteca a tres semanas? Decidí y justificá con la tabla. Después predecí: en noviembre la sala de adultos prueba tres semanas. ¿Qué proporción de devoluciones a tiempo esperás, más o menos?
 
 
 ### Para comparar (B2)
 
-**Dato de diciembre.** Diciembre: 65,0 s. ¿Acertaste? Explicá la diferencia o la coincidencia y qué no demuestra este dato.
+**Dato de noviembre.** Adultos, tres semanas: 152 préstamos, 116 devueltos a tiempo (76 %) y 4 sin devolver un mes después. ¿Acertaste? Explicá la diferencia o la coincidencia y qué no demuestra este dato.
 
-- **Reconstruir.** Premisas: 6 de 9 familias que contestaron dicen que rinden peor. Intermedia: entrenar temprano empeora a los nadadores. Final: volver a la tarde (o se van). Implícitas: las familias que contestaron representan a todas, y la causa es el horario y no otra cosa.
-- **Justificación.** Generalización desde pocos casos que eligieron contestar, causa falsa (la caldera cambió al mismo tiempo) y un falso dilema (hay otras opciones, como esperar el arreglo o probar otro horario).
-- **Evidencia.** El cronómetro oficial es primario para los tiempos. Las respuestas de las familias son una percepción, no una medición. Lo descartaría que los tiempos vuelvan a 64,8 s con el agua a 27 °C y entrenando a la mañana. Certeza: que los tiempos empeoraron, confirmado (0,8 a 1,1 s); que es por el horario, sin datos.
-- **Sesgos.** Anclaje: se discute alrededor de los «dos segundos» de la primera reunión, pero el cronómetro muestra alrededor de uno. La recomendación de la federación hay que buscarla en su reglamento o en sus publicaciones. Si existe, ver a qué edades y a qué tipo de entrenamiento se refiere.
-- **Decidir, predecir y comprobar.** Recomendación razonable: no cambiar todavía; esperar el arreglo de la caldera y comparar. Predicción razonable: si el agua fría era la causa, el promedio vuelve cerca de 64,8 s. El dato (65,0 s) casi coincide: apoya la explicación del agua, pero un torneo no alcanza para descartar un efecto chico del horario.
+- **Reconstruir.** Premisas: todas las bibliotecas de la red ya cambiaron; quien se opone no lee. Final: hay que cambiar ya. No hay conclusión intermedia explícita. Implícitas: lo que hacen las demás bibliotecas funciona también acá, y lo que piensa el tesorero vale menos por quién es.
+- **Justificación.** De esas razones no se sigue: es una apelación a la popularidad (que otras lo hagan no muestra que funcione acá) y un ataque a la persona (que el tesorero no lea no dice nada sobre los plazos). Pero la conclusión puede ser cierta igual: el registro de la sala infantil la apoya. Que un argumento sea malo no vuelve falsa su conclusión. Para que se siga, habría que reemplazar esas premisas por una como «con tres semanas se devuelven más libros a tiempo y no se pierden más».
+- **Evidencia.** El registro de préstamos es primario y es el más útil: compara una sala que cambió con otra que no, en el mismo mes. En la infantil, los devueltos a tiempo pasaron del 70 % al 85 %; en la de adultos quedaron en el 70 %. Los libros sin devolver no subieron. Lo descartaría que la sala infantil vuelva al 70 % en los meses siguientes sin cambiar el plazo, o que la de adultos no mejore con tres semanas. Certeza: probable para la sala infantil; para la de adultos, sin datos todavía.
+- **Sesgos.** Anclaje: todos discuten alrededor de «la mitad», un número que nadie justificó, cuando el registro muestra 2 o 3 libros sin devolver de más de cien. El 25 % del asistente no dice qué bibliotecas ni qué estudio: hay que pedir la fuente. Sin ella, no se usa.
+- **Decidir, predecir y comprobar.** Recomendación razonable: pasar la sala infantil a tres semanas y probar un mes en la de adultos antes de decidir. Predicción razonable: una mejora, quizás menor que en la infantil, alrededor del 75 % al 85 %. El dato (76 %) muestra una mejora chica. No demuestra que el plazo la haya causado: noviembre no es octubre y los números son chicos. Tampoco aparece la pérdida de la mitad de los libros.
 
 ---
 

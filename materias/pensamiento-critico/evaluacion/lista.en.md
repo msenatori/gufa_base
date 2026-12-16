@@ -1,10 +1,10 @@
 ---
-original: a2a07a301b85
+original: d6b2e3d6c891
 ---
 
 # Checklist for Critical Thinking
 
-It is the subject's rubric, written as boxes you can observe. Use it after answering a case from [casos.en.md](casos.en.md), a practice with a new case or the [examiner](examinador.en.md):
+It is the subject's rubric, written as boxes you can observe. Use it after answering a case from [casos.en.md](casos.en.md), a practice with a new case or the [examiner](examinador.en.md), an optional practice oral with your own assistant that does not decide whether you passed:
 
 - **On your own:** from what you wrote or recorded.
 - **With someone else:** they give you a case you have not seen and tick the boxes while you answer, or afterwards from the recording or the text.
