@@ -1,10 +1,10 @@
 ---
-original: 378e5451fad2
+original: 08c3eff1eba0
 ---
 
 # Checklist for Critical Thinking
 
-It is the subject's rubric, written as boxes you can observe. Use it after answering a case from [casos.en.md](casos.en.md), a practice with a new case or the [examiner](examinador.en.md), an optional practice oral with your own assistant that does not decide whether you passed:
+It is the subject's rubric, written as boxes you can observe. Use it after answering a [case](casos.en.md), a practice with a new case or the [examiner](examinador.en.md), an optional practice oral with your own assistant that does not decide whether you passed:
 
 - **On your own:** from what you wrote or recorded.
 - **With someone else:** they give you a case you have not seen and tick the boxes while you answer, or afterwards from the recording or the text.
@@ -19,7 +19,7 @@ Nothing is added for style, length or fluency.
 
 **Levels.** A criterion is **achieved** when all its “Achieved” boxes are ticked, and **outstanding** when the “Outstanding” box is ticked as well, done without being asked. If any “Achieved” box is missing, it is **not yet**.
 
-**All five criteria are essential.** For the subject to count as passed for you, all five must be achieved or outstanding in a new case **and** in its variant, on another day. That full rule, with the true-or-false exam, is in the [README](README.en.md). There is no mark and no average: a criterion at “not yet” is not made up for by another at “outstanding”.
+**All five criteria are essential.** For the subject to count as passed for you, all five must be achieved or outstanding in a new case **and** in its variant, on another day. The full rule, with the subject quiz, is in the [assessment rule](README.en.md). There is no mark and no average: a criterion at “not yet” is not made up for by another at “outstanding”.
 
 ## 1. Reconstruct an argument · essential
 
@@ -94,8 +94,8 @@ Outstanding:
 
 ## Where it comes from
 
-- The five criteria come from the final assessment in [`materia.json`](../materia.json) (take apart a new argument, identify its premises and explain whether they justify the conclusion; explain a decision, predict the effect of a change and check it) and from its contents (primary and secondary sources, confirmation and anchoring biases, plausible but false model answers, how to express uncertainty).
-- The three levels and the rule of grading only what was demonstrated are those of the challenge rubrics ([DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), section 5). On the reliability and validity of rubrics, see the review by Jonsson and Svingby (2007), [The use of scoring rubrics](https://doi.org/10.1016/j.edurev.2007.05.002), which DESAFIOS.md also cites in section 6.
-- Asking for the sentence that proves each box and writing down your confidence before comparing answers a risk: a checklist of your own without evidence can give false confidence. It is the rule of the validation kit in [DESAFIOS.md](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), section 10.
+- The five criteria come from the final assessment in [the subject's programme](../materia.json) (take apart a new argument, identify its premises and explain whether they justify the conclusion; explain a decision, predict the effect of a change and check it) and from its contents (primary and secondary sources, confirmation and anchoring biases, plausible but false model answers, how to express uncertainty).
+- The three levels and the rule of grading only what was demonstrated are those of the challenge rubrics ([GUFA's challenge guide](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), section 5). On the reliability and validity of rubrics, see the review by Jonsson and Svingby (2007), [The use of scoring rubrics](https://doi.org/10.1016/j.edurev.2007.05.002), which that guide also cites in section 6.
+- Asking for the sentence that proves each box and writing down your confidence before comparing answers a risk: a checklist of your own without evidence can give false confidence. It is the rule of the validation kit in [GUFA's challenge guide](https://github.com/msenatori/gufa_ciberseguridad/blob/main/DESAFIOS.md), section 10.
 - Feedback per criterion, saying what was missing and what to review instead of giving only a mark, follows Hattie and Timperley (2007), [The Power of Feedback](https://doi.org/10.3102/003465430298487).
 - The criteria cover the same dimensions as the AAC&U Critical Thinking VALUE rubric (explanation of issues, evidence, assumptions and context, own position, conclusions): [Critical Thinking VALUE Rubric](https://www.aacu.org/initiatives/value-initiative/value-rubrics/value-rubrics-critical-thinking). It is linked, not copied.
