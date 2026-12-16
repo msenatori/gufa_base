@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "Caso ficticio. Desde el centro mirando arriba, el lunes se avanza y después se gira a la derecha. El martes se gira a la derecha y después se avanza. ¿Qué dato del final permite distinguir los días? Justificá con ambas llegadas.",
+      "tipo": "abierta",
+      "respuesta_modelo": "La casilla. El lunes queda una casilla arriba del centro y el martes una a la derecha del centro. Las dos puntas miran a la derecha.",
+      "explicacion": "La casilla. El lunes queda una casilla arriba del centro y el martes una a la derecha del centro. Las dos puntas miran a la derecha. Mirar solo la última punta oculta en qué dirección se dio el paso."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Caso ficticio. La ficha está en D3 mirando abajo. Gira a su derecha y avanza. ¿En qué casilla termina?",
+      "tipo": "opcion",
+      "opciones": [
+        "D3",
+        "E3",
+        "C3"
+      ],
+      "correcta": 2,
+      "explicacion": "C3. Gira en D3 y queda mirando a la izquierda de la hoja. Después avanza a C3. En E3 habría usado la derecha de la hoja; en D3 habría girado sin avanzar."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "Caso ficticio. Desde B1 mirando a la derecha, la ficha avanza, avanza y gira a su izquierda. ¿Qué casilla anotás justo después del giro?",
+      "tipo": "opcion",
+      "opciones": [
+        "C1",
+        "E1",
+        "D1"
+      ],
+      "correcta": 2,
+      "explicacion": "D1. Se pasa por C1 y se llega a D1. La punta queda mirando arriba en D1. En C1 faltaría un avance y en E1 sobraría uno.\n\nFuentes del bloque · Traducción y adaptación de [Kidbots, pasos 2 a 5 y 8 a 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tablero reducido, ficha individual, recorridos y pruebas propios."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "Caso ficticio. Desde A4 mirando a la derecha se lee «Avanzá. Avanzá. Girá un cuarto de vuelta. Avanzá». ¿Qué dos casillas pueden quedar como destino?",
+      "tipo": "opcion",
+      "opciones": [
+        "C3 y C5",
+        "B3 y B5",
+        "D3 y D5"
+      ],
+      "correcta": 0,
+      "explicacion": "C3 y C5. Primero se pasa por B4 y se llega a C4. En C4 la punta puede quedar arriba o abajo antes del último avance. B3 y B5 suponen un solo avance inicial y D3 y D5 suponen tres."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Caso ficticio. Desde D2 mirando abajo, la copia dice «Girá un cuarto de vuelta. Avanzá». Alguien propone como pruebas las llegadas a C2 y D3. ¿Aceptarías esa defensa de que el texto admite dos recorridos? Mostrá tu prueba.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No aceptaría esa defensa. En D2 girar a la derecha deja la punta a la izquierda de la hoja y lleva a C2. Girar a la izquierda la deja a la derecha y lleva a E2. Esas dos llegadas sí justifican la objeción.",
+      "explicacion": "No aceptaría esa defensa. En D2 girar a la derecha deja la punta a la izquierda de la hoja y lleva a C2. Girar a la izquierda la deja a la derecha y lleva a E2. Esas dos llegadas sí justifican la objeción. Llegar a D3 exigiría avanzar sin haber girado. Aunque el diagnóstico sea acertado, una de las dos pruebas no respeta la copia."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "Caso ficticio. Una hoja dice «Avanzá». Dos registros parten de D4. Uno termina en C4 y otro en D3. No se conservan las puntas iniciales. ¿Qué le dirías a quien culpa a la orden?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No alcanza para culpar a la orden. Desde D4 mirando a la izquierda se llega a C4 y mirando arriba a D3. Con la misma punta inicial, avanzar solo permite un destino.",
+      "explicacion": "No alcanza para culpar a la orden. Desde D4 mirando a la izquierda se llega a C4 y mirando arriba a D3. Con la misma punta inicial, avanzar solo permite un destino. Una misma casilla no garantiza la misma salida. Falta saber hacia dónde miraba cada ficha.\n\nFuentes del bloque · Traducción y adaptación de [Kidbots, pasos 2 a 5 y 8 a 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tablero reducido, ficha individual, recorridos y pruebas propios."
+    }
+  ]
+}

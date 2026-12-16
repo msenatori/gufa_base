@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "enunciado": "Caso ficticio. En una recta, una ficha sale de 0 y avanza 3 o 7 lugares por orden. El registro dice «dos órdenes, llegada a 10». El parte agrega «usó ambos tamaños y terminó la primera orden en 3». ¿Qué dejarías escrito? Justificalo.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Dejaría que usó ambos tamaños. Con dos avances iguales daría 6 o 14. Tanto 0 → 3 → 10 como 0 → 7 → 10 encajan, pero solo en el primero terminó la primera orden en 3.",
+      "explicacion": "Dejaría que usó ambos tamaños. Con dos avances iguales daría 6 o 14. Tanto 0 → 3 → 10 como 0 → 7 → 10 encajan, pero solo en el primero terminó la primera orden en 3. Conocer la llegada no recupera la primera parada. No borres lo que sí quedó probado."
+    },
+    {
+      "id": "rep-2",
+      "enunciado": "Caso ficticio. Una ficha parte de 0 en una recta y cada orden la hace avanzar 3 o 7 lugares. El registro de todas las rutas posibles hasta 13 dice «3, 3, 7» y «7, 3, 3». ¿Qué registro firmarías? Defendelo.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Firmaría 3, 3, 7; 3, 7, 3; y 7, 3, 3. Sin sietes no se llega justo a 13 y con dos se pasa. Hace falta un siete y quedan dos treses. El siete puede ir al principio, en el medio o al final.",
+      "explicacion": "Firmaría 3, 3, 7; 3, 7, 3; y 7, 3, 3. Sin sietes no se llega justo a 13 y con dos se pasa. Hace falta un siete y quedan dos treses. El siete puede ir al principio, en el medio o al final. Comprobar las dos sumas del registro deja afuera la ruta del medio. Intercambiar los dos treses no produce una cuarta ruta."
+    },
+    {
+      "id": "rep-3",
+      "enunciado": "Caso ficticio. Al terminar un paseo se juntan las pulseras. De ellas, 9 tienen una marca del muelle y 8 una marca del puente. Hay 3 con ambas marcas. ¿Cuántas llevan al menos una?",
+      "tipo": "opcion",
+      "opciones": [
+        "17",
+        "14",
+        "11"
+      ],
+      "correcta": 1,
+      "explicacion": "Catorce. Además de las tres con ambas marcas, hay seis solo del muelle y cinco solo del puente. Diecisiete cuenta dos veces las compartidas y once las deja afuera. Caso propio.\n\nFuentes del bloque · Traducción y adaptación de [Michelle Manes ©2018, Problem Bank, problema 15](https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/problem-bank/) y del texto de [Counting change](https://sicp.sourceacademy.org/chapters/1.2.2.html#h1), Harold Abelson y Gerald Jay Sussman con Julie Sussman, adaptación de Martin Henz y Tobias Wrigstad con Julie Sussman. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). De sellos a avances; se distinguen los órdenes y se agregan condiciones de visita."
+    }
+  ]
+}

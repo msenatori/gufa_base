@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Caso ficticio. Un reflector parte de D4 apuntando abajo. Avanza, gira a su derecha y avanza. ¿Qué casilla anotarías al final? Defendé tu elección en papel.",
+      "tipo": "opcion",
+      "opciones": [
+        "C5",
+        "E5",
+        "D5"
+      ],
+      "correcta": 0,
+      "explicacion": "C5. Desde D4 avanza a D5, gira hacia la izquierda de la hoja y termina en C5. E5 exigiría girar al otro lado; D5 omite el último avance."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "Caso ficticio. En un telar se usa una hebra azul, una verde y una blanca, una sola vez cada una. La azul debe ir antes que la verde, aunque no estén juntas. El catálogo presenta como lista completa «azul, verde, blanca» y «blanca, azul, verde». ¿Qué catálogo aprobarías? Justificá.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Aprobaría azul, verde, blanca; azul, blanca, verde; y blanca, azul, verde. La azul y la verde van en ese orden. La blanca puede quedar después de las dos, entre ellas o antes de ambas.",
+      "explicacion": "Aprobaría azul, verde, blanca; azul, blanca, verde; y blanca, azul, verde. La azul y la verde van en ese orden. La blanca puede quedar después de las dos, entre ellas o antes de ambas. Las dos filas impresas cumplen la condición, pero eso no prueba que el catálogo esté completo. La hebra del medio también puede ser la blanca."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Caso ficticio. Una imprenta tiene dos cabezales independientes en tableros iguales. Los dos salen de C4 mirando arriba y deben terminar en D2. Hoja azul: «Avanzá. Avanzá. Girá un cuarto de vuelta. Avanzá». Hoja gris: «Avanzá. Girá a tu derecha. Avanzá». Un operario dice que el mismo arreglo sirve para ambas: aclarar el lado del giro. Emití un dictamen para cada hoja. Escribí las versiones que entregarías. Antes de mover anotá tus predicciones; defendé el dictamen con los recorridos y una prueba de tus cambios.",
+      "tipo": "abierta",
+      "respuesta_modelo": "No sirve el mismo arreglo. Espero B2 o D2 con la azul y solo D3 con la gris. Azul: C4 arriba → C3 arriba → C2 arriba. En C2 girar a la izquierda deja la punta a la izquierda y lleva a B2; girar a la derecha deja la punta a la derecha y lleva a D2. Falta el lado. Gris: C4 arriba → C3 arriba → C3 derecha → D3 derecha. Es precisa y se queda una fila abajo.",
+      "explicacion": "No sirve el mismo arreglo. Espero B2 o D2 con la azul y solo D3 con la gris. Azul: C4 arriba → C3 arriba → C2 arriba. En C2 girar a la izquierda deja la punta a la izquierda y lleva a B2; girar a la derecha deja la punta a la derecha y lleva a D2. Falta el lado. Gris: C4 arriba → C3 arriba → C3 derecha → D3 derecha. Es precisa y se queda una fila abajo. En la azul fijo derecha; en la gris agrego un avance antes del giro. Para cada una entrego «Avanzá. Avanzá. Girá a tu derecha. Avanzá». Pronostico D2 y pruebo desde cada inicio: C4 arriba → C3 arriba → C2 arriba → C2 derecha → D2 derecha. Que las tiras corregidas coincidan no significa que tuvieran el mismo defecto.\n\nFuentes del bloque · Traducción y adaptación de [Kidbots, pasos 2 a 5 y 8 a 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tablero reducido, ficha individual, recorridos y pruebas propios."
+    }
+  ]
+}

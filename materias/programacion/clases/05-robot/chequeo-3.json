@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "Caso ficticio. El carrito de D4 mira a la izquierda y debe acabar en D5. El depósito pide aclarar «Girá a tu derecha. Avanzá». ¿Qué le responderías? Defendé la tira que entregarías.",
+      "tipo": "abierta",
+      "respuesta_modelo": "El lado ya está escrito. Al girar a su derecha mira arriba y avanza de D4 a D3. Entregaría «Girá a tu izquierda. Avanzá»: en D4 mira abajo y llega a D5.",
+      "explicacion": "El lado ya está escrito. Al girar a su derecha mira arriba y avanza de D4 a D3. Entregaría «Girá a tu izquierda. Avanzá»: en D4 mira abajo y llega a D5. La tira inicial falla aunque solo permita un recorrido. Recalcar el mismo lado no cambia el resultado."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Caso ficticio. Una ficha sale de B2 mirando arriba. Gira a su derecha, avanza, avanza y gira a su derecha. ¿En qué casilla queda cuando termina la tira?",
+      "tipo": "opcion",
+      "opciones": [
+        "E2",
+        "D2",
+        "C2"
+      ],
+      "correcta": 1,
+      "explicacion": "D2. Gira en B2, atraviesa C2 y gira en D2 para quedar mirando abajo. Con un solo avance quedaría en C2 y con tres antes del último giro llegaría a E2."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Caso ficticio. Desde C5 mirando a la izquierda hay que llegar a C4. La tira dice «Girá un cuarto de vuelta. Avanzá». Una persona afirma que el texto es preciso porque solo hay una forma de llegar. ¿Qué le contestás?",
+      "tipo": "abierta",
+      "respuesta_modelo": "No está fijado el giro. El giro a la derecha deja la punta arriba y el avance llega a C4. Girar a la izquierda deja la punta abajo; el avance saldría de la pista y la prueba se corta en C5. Entregaría «Girá a tu derecha. Avanzá».",
+      "explicacion": "No está fijado el giro. El giro a la derecha deja la punta arriba y el avance llega a C4. Girar a la izquierda deja la punta abajo; el avance saldría de la pista y la prueba se corta en C5. Entregaría «Girá a tu derecha. Avanzá». Hay una sola versión que sirve, pero la frase inicial no fija el lado. El borde impide completar uno de los viajes; no escribe el giro que falta.\n\nFuentes del bloque · Traducción y adaptación de [Kidbots, pasos 2 a 5 y 8 a 9](https://www.csunplugged.org/en/at-home/kidbots/), Computer Science Education Research Group, University of Canterbury. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Tablero reducido, ficha individual, recorridos y pruebas propios."
+    }
+  ]
+}
