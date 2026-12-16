@@ -1,5 +1,5 @@
 ---
-original: a4fd3c275910
+original: b8728f9a3b28
 ---
 
 # Cases to check yourself in Critical Thinking
@@ -70,11 +70,11 @@ The cooperative's complaint log records leak complaints each month. The technica
 
 **Sarmiento data.** The pipes were replaced. The next two months had 5 and 6 complaints. Were you right? Explain the difference or the match and what this data does not show.
 
-- **Reconstruct.** Premises: the pipes on Belgrano were replaced in June; complaints on Belgrano went down from 6–8 to 1–2; on the other streets, with no change, they stayed the same; Sarmiento has the same old pipe. Intermediate: the new pipes reduce leaks. Final: the ones on Sarmiento should be replaced. Implicit: on Sarmiento the leaks come from the pipes, as on Belgrano, and complaints reflect leaks.
+- **Reconstruct.** Premises: the pipes on Belgrano were replaced in June; complaints on Belgrano went down from 7 and 8 before the change to 1 and 2 after it; on the other streets, with no change, they stayed the same; Sarmiento has the same old pipe. Intermediate: the new pipes reduce leaks. Final: the ones on Sarmiento should be replaced. Implicit: on Sarmiento the leaks come from the pipes, as on Belgrano, and complaints reflect leaks.
 - **Justification.** This time it follows, with limits. Unlike an “after this, therefore because of this”, there is a comparison over the same period with streets that did not change, the technical report rules out cuts and pressure changes, and the drop holds for two months. The conclusion is moderate (“we should”). The weakest part is the implicit premise about Sarmiento: having the same pipe does not ensure it leaks for the same reason.
 - **Evidence.** The complaint log is primary for complaints, not for leaks: a neighbour may stop complaining while the leak goes on. It would be ruled out by a night-flow measurement on Belgrano that does not go down, or by complaints rising again with the same pipe. Certainty: probable.
 - **Biases.** Confirmation: the member remembers a 2019 episode that fits their idea and does not look at the log; they also attack the cooperative instead of discussing the argument. The assistant's report has to be looked for at the regulator. If it does not turn up, it is not used, and even if it existed it would be about how long the pipe lasts, not about leaks in this network.
-- **Decide, predict and check.** Reasonable recommendation: replace the pipes on Sarmiento, or one stretch first, and measure before and after. Reasonable prediction with what was known: about 1 or 2 a month, as on Belgrano. The data (5 and 6) contradicts it. That does not make what happened on Belgrano false: it shows the implicit premise failed. On Sarmiento the leaks came from somewhere else, for example the connections to the houses. A well-supported argument can fail when carried to another place: that is why you measure.
+- **Decide, predict and check.** Reasonable recommendation: replace the pipes on Sarmiento, or one stretch first, and measure before and after. Reasonable prediction with what was known: about 1 or 2 a month, as on Belgrano. The data (5 and 6) contradicts it. That does not make what happened on Belgrano false. An implicit premise probably failed: perhaps on Sarmiento the leaks come from somewhere else, such as the connections to the houses, or complaints do not reflect leaks, or the work was done badly. The data does not say which; finding out takes measuring. A well-supported argument can fail when carried to another place: that is why you measure.
 
 ---
 
