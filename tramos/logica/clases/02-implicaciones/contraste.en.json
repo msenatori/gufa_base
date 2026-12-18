@@ -1,0 +1,28 @@
+{
+  "original": "64bba5a89d6d",
+  "preguntas": {
+    "con-1": {
+      "enunciado": "Look back at your notes on Jean. Which sentence from the book could fail if Jean is in Lyon, France, outside Paris?",
+      "opciones": [
+        "Only 25",
+        "Only 26",
+        "Both 25 and 26"
+      ],
+      "explicacion": "In 26, being in France requires being in Paris. The Lyon case refutes it. Sentence 25 starts from being in Paris, so its antecedent is false.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "con-2": {
+      "enunciado": "For $[(A \\land B) \\land C] \\to B$, what did your final column give for TTT, TTF, TFT, TFF, FTT, FTF, FFT, FFF?",
+      "opciones": [
+        "T T T T T T T T",
+        "T F F F F F F F",
+        "T T F F T T F F"
+      ],
+      "explicacion": "The requirement is triggered only in TTT, and there B is already T. The other proposed columns copy the antecedent or the consequent.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "con-3": {
+      "enunciado": "In your last table, which rows told the two groupings apart, and why?",
+      "respuesta_modelo": "The differences are in FTF and FFF.",
+      "explicacion": "With A false, the outer arrow of the second expression gives T. In the first, the inner arrow gives T and the outer one fails if C is false. With A true, both expressions reduce to the same arrow from B to C.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "original": "2109e10fa556",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Imagine a fair where one stall accepts $\\neg(P \\land Q)$ and another accepts $\\neg P \\land \\neg Q$. P and Q stand for two coupons. Which presentation tells the stalls apart?",
+      "opciones": [
+        "Both coupons",
+        "Only coupon Q",
+        "No coupons"
+      ],
+      "explicacion": "With Q alone, the first stall accepts because P is missing. The second rejects because it requires both to be missing. With both coupons, both stalls reject, and with none, both accept.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "final-2": {
+      "enunciado": "Imagine a cinema rule: “The screen opens only if the cleaning is finished or the relief crew has arrived.” Which record disproves the rule?",
+      "opciones": [
+        "Screen open, cleaning pending and relief crew absent",
+        "Screen closed, cleaning finished and relief crew absent",
+        "Screen open, cleaning pending and relief crew present"
+      ],
+      "explicacion": "Opening requires at least one of the two conditions. The relief crew alone is enough. A closed screen doesn’t trigger the requirement.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "final-3": {
+      "enunciado": "Which ABC rows make $A \\to \\neg(B \\land C)$ false? Explain why none are missing.",
+      "respuesta_modelo": "Only TTT. A must be T, and so must the conjunction, for its negation to give F.",
+      "explicacion": "If you switch off A, the antecedent no longer holds. If you switch off B or C, the consequent becomes true. Each letter is fixed.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "final-4": {
+      "enunciado": "Imagine an archive rule: “If the envelope is sealed, it has a date.” Suppose the rule holds. You find an envelope with no date. What can you conclude?",
+      "opciones": [
+        "It’s sealed",
+        "It could be either",
+        "It’s unsealed"
+      ],
+      "explicacion": "If it were sealed and undated, it would be a counterexample. Since the rule holds, that possibility is ruled out. Seeing a date, by contrast, would leave both possibilities open.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "final-5": {
+      "enunciado": "Someone claims that $(M \\lor N) \\to M$ and $M \\to (M \\lor N)$ always agree. What would you show them? Can the second one fail?",
+      "respuesta_modelo": "In FT the first gives F and the second gives T. The second never fails.",
+      "explicacion": "With N alone, the disjunction is true and M is missing. In the other direction, when M is T that’s already enough to make the disjunction true. The only way to refute it is ruled out.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # ¿Firmarías este informe? (20 min)
 
-**Ayuda permitida:** sin ayuda. Leé el informe ficticio del depósito. Antes de calcular, marcá qué afirmaciones firmarías. Para cada una que rechaces, presentá evidencia que la refute y una corrección. Defendé también las que mantengas.
+**Ayuda permitida:** sin ayuda. Leé el informe ficticio del depósito. Contiene **dos afirmaciones equivocadas**. Antes de calcular, marcá cuáles firmarías. Para cada una que rechaces, presentá evidencia que la refute y una corrección. Defendé también las que mantengas.
 
 El depósito usa R para «sale el paquete», S para «lleva sello» y G para «lleva guía». Cada fila describe un paquete. El reglamento dice «El paquete sale solo si lleva sello o guía, o ambos».
 

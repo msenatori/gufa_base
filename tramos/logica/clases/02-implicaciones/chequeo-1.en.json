@@ -1,0 +1,28 @@
+{
+  "original": "848fb2a3aa4a",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "In the two-wire AND gate from the video, you see the output on. Which inputs are compatible with that?",
+      "opciones": [
+        "Only one on",
+        "Only both on",
+        "One or both on"
+      ],
+      "explicacion": "AND requires two signals that are on. With only one, the output stays off. Accepting one or both would mean using OR.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "c1-2": {
+      "enunciado": "Imagine a café that advertises, “If you order the set menu, we give you fruit.” Which tray disproves the ad?",
+      "opciones": [
+        "Set menu and no fruit",
+        "No set menu and fruit",
+        "No set menu and no fruit"
+      ],
+      "explicacion": "The set menu triggers the promise and the fruit is missing. Without the set menu, the ad requires nothing: giving fruit anyway or not giving it leaves the promise standing, because it never said the fruit was only for people who order the set menu.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "c1-3": {
+      "enunciado": "In the same imaginary café, a tray with neither the set menu nor fruit gives T for the promise. What can you conclude about the trays with the set menu?",
+      "respuesta_modelo": "Nothing yet. The tray you observed has a false antecedent.",
+      "explicacion": "FF gives T for that tray. To find out whether anyone who ordered the set menu was let down, you have to check whether any of them went without fruit.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "3b044634da3f",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "You want to make $\\neg A \\to (B \\land C)$ false. Before choosing a row, what does each side of the arrow require?",
+      "opciones": [
+        "A false, and B or C false",
+        "A true, and B and C false",
+        "A false, and B and C true"
+      ],
+      "explicacion": "The left side has to give T, so A is F. The right side has to give F, and switching off B, C or both is enough for that. That leaves FTF, FFT and FFF. With A true, the antecedent fails. With B and C true, the consequent holds.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "c3-2": {
+      "enunciado": "Can you make $(A \\land B) \\to B$ false? Explain without listing rows.",
+      "respuesta_modelo": "No. B would have to be true for the conjunction and false for the consequent.",
+      "explicacion": "A letter keeps the same value throughout a row. A row with B false already switches off the antecedent, even if A is true.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "c3-3": {
+      "enunciado": "How many ABC rows make $(A \\lor B) \\to C$ false?",
+      "opciones": [
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "explicacion": "They are TTF, TFF and FTF. If you got two, review inclusive disjunction. If you got four, remember that in FFF the antecedent is missing too.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    }
+  }
+}

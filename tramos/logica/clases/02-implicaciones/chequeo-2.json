@@ -24,11 +24,11 @@
       "tipo": "opcion",
       "enunciado": "¿Qué expresa la negación de $A \\to B$?",
       "opciones": [
-        "Se cumple A y falta B",
         "Se cumple B y falta A",
-        "Faltan tanto A como B"
+        "Faltan tanto A como B",
+        "Se cumple A y falta B"
       ],
-      "correcta": 0,
+      "correcta": 2,
       "explicacion": "La negación vale V solo donde falla la flecha, en VF. En FV falla la recíproca y en FF ambas flechas dan V.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
     }
   ]
