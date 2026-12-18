@@ -1,5 +1,5 @@
 {
-  "original": "a7805c308cd6",
+  "original": "7debbb246d01",
   "recursos": {
     "forallx": {
       "titulo": "forall x: Calgary (fall 2025)",
@@ -16,6 +16,10 @@
     "algoritmos": {
       "titulo": "Algorithms (4th edition)",
       "por_que": "In §4.2, follow a path in a directed graph and justify reachability. Apply that distinction to the attack paths of the test domain. To estimate complexity, consult §1.4."
+    },
+    "circuitos": {
+      "titulo": "How Computers Work: Circuits & Logic",
+      "por_que": "Trace a signal through a NOT gate and two signals through an AND gate. Flip one input and see how the output changes."
     }
   }
 }

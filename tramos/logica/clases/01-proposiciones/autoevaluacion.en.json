@@ -1,0 +1,38 @@
+{
+  "original": "466c09838e15",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Imagine a system that accepts files containing text or audio or both, but rejects any file containing an image. Let T, A and I stand for the presence of text, audio and images respectively. Which rule fits?",
+      "explicacion": "The restriction on images applies to the whole combination. The first rule lets a file with text and an image through. The second rejects a text-only file that should pass.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "opciones": [
+        "T ∨ (A ∧ ¬I)",
+        "(T ∧ A) ∧ ¬I",
+        "(T ∨ A) ∧ ¬I"
+      ]
+    },
+    "final-2": {
+      "enunciado": "Imagine a test in which inputs A and B change state several times. The only note says, “The input is on.” What information do you need to know what to check? Rewrite the note and explain whether you could assign it a letter even if the recording were lost.",
+      "explicacion": "The note sounds like a complete statement, but two people could check different wires or different times and reach opposite conclusions. Specifying both makes it clear what fact would settle the question. Losing the recording doesn’t make the statement false.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 1](https://forallx.openlogicproject.org/html/Ch1.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "respuesta_modelo": "The input and the time are missing. I’d use P for “Input B was on at the start of the test.” P has a truth value even if I don’t know it."
+    },
+    "final-3": {
+      "enunciado": "Imagine two designs. The first outputs T, F, T, F for TT, TF, FT, FF. The second outputs F, T, F, T for FF, FT, TF, TT. What can you conclude?",
+      "explicacion": "They agree. Line up the inputs. Both give T for TT and FT, and F for TF and FF. Comparing outputs by position pairs up different cases.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "opciones": [
+        "They agree in all four cases",
+        "They differ in all four cases",
+        "They differ in two cases"
+      ]
+    },
+    "final-4": {
+      "enunciado": "Imagine a reader that requires a card plus a code or a fingerprint. A replacement accepts a card with a code, or a fingerprint alone. Both use inclusive “or.” Propose one test that distinguishes the readers and one that doesn’t. Predict the outputs.",
+      "explicacion": "The first rule always requires a card. Under the second rule, a fingerprint alone is enough. If you always tested with a card, both rules simply required a code or a fingerprint, hiding the change.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 12](https://forallx.openlogicproject.org/html/Ch12.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "respuesta_modelo": "With a fingerprint alone, the original denies access and the replacement grants it. With a card and a code but no fingerprint, both grant access."
+    },
+    "final-5": {
+      "enunciado": "Without notes, compare $\\neg(P \\land \\neg Q)$ and $\\neg P \\lor Q$. Show the intermediate column and both final columns. What evidence would change your conclusion?",
+      "explicacion": "The first formula is false only when P is true and Q is false. The second is false in exactly that case because neither term is true. Negating only P in the first formula would change the scope of the negation. Four distinct rows cover the whole table.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "respuesta_modelo": "For TT, TF, FT, FF, the column for P ∧ ¬Q reads F, T, F, F. Both final columns read T, F, T, T. A single row with different outputs would disprove equivalence."
+    }
+  }
+}

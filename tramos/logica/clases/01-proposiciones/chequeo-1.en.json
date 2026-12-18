@@ -1,0 +1,28 @@
+{
+  "original": "6dcf4eb2a0c8",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "Imagine a conversation about a control panel. Which of these sentences could be false even if nobody can see the panel?",
+      "explicacion": "If the light is on, the statement is false. Covering the panel changes what you know. The question asks for information and the command calls for action.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 1](https://forallx.openlogicproject.org/html/Ch1.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "opciones": [
+        "Did the light go out?",
+        "The light is off.",
+        "Turn the light off now."
+      ]
+    },
+    "c1-2": {
+      "enunciado": "Look back at your drawing from the video. With the first input on, which circuit requires you to check another input to determine the output?",
+      "explicacion": "AND gives T for two Ts and F for T and F. NOT already has everything it needs to invert its single input. If you’re unsure, trace the wires from input to output.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "opciones": [
+        "AND only",
+        "NOT only",
+        "Both circuits"
+      ]
+    },
+    "c1-3": {
+      "enunciado": "On our imaginary panel, A and B are both off. What are the values of $\\neg A$ and $A \\land B$? Explain one of the outputs.",
+      "explicacion": "NOT flips F to T. AND gives F because neither input is true. Matching inputs alone aren’t enough for AND.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "respuesta_modelo": "The first gives T and the second gives F. AND requires both inputs to be on."
+    }
+  }
+}
