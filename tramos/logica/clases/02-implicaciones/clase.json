@@ -1,0 +1,147 @@
+{
+  "id": "logica/02",
+  "titulo": "Implicaciones y contraejemplos",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 01, recuperá cómo negar una expresión y armar una tabla completa con dos o tres entradas."
+  ],
+  "entender": [
+    "Qué observación desmiente una promesa y por qué intercambiar sus dos partes puede cambiar el veredicto.",
+    "Cuándo una fila alcanza para refutar una regla y cómo justificar que ninguna puede refutarla."
+  ],
+  "construir": {
+    "que": "Un informe con tablas y contraejemplos para dos reglas que solo difieren en los paréntesis.",
+    "comprobar": "Compará tus columnas con la resolución y la devolución automática. Probá una fila con las tres entradas falsas para detectar si aplicaste la flecha equivocada primero."
+  },
+  "objetivos": [
+    "Identificar antecedente y consecuente en expresiones con «si» y «solo si».",
+    "Construir una asignación que haga falsa una implicación o justificar por qué no existe.",
+    "Distinguir una regla de su recíproca y de su negación."
+  ],
+  "requiere": [
+    "logica/01"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "forallx",
+      "grupo": "base",
+      "para_que": "En inglés. Identificá las partes del condicional en §5.4 y contrastá tus tablas con los capítulos 9, 11 y 12."
+    },
+    {
+      "ref": "circuitos",
+      "grupo": "base",
+      "para_que": "En inglés con subtítulos en español. Reconstruí qué entradas admite una salida encendida en AND."
+    },
+    {
+      "ref": "matematica",
+      "grupo": "profundizar",
+      "para_que": "En inglés. En §1.5, Proving an Implication, compará dos formas de demostrar una implicación."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-2"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Un reclamo en la boletería · 10 min",
+      "texto": "Festival ficticio. El cartel promete «Si comprás en preventa, recibís un afiche». Una persona que compró en puerta muestra su afiche y denuncia que el festival incumplió. ¿Darías curso al reclamo por ese motivo? Escribí qué comprobante y qué entrega buscarías para cambiar tu decisión. Guardá tu respuesta.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Volvé al tablero sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "apertura",
+      "tipo": "recurso",
+      "titulo": "Seguí la señal en los cables · 2 min",
+      "ref": "circuitos",
+      "desde": "0:06",
+      "hasta": "2:06",
+      "para_que": "En inglés con subtítulos en español (⚙). Volvé al video de la clase 01 con otra pregunta. De 0:06 a 2:06 seguí cómo viaja una señal. Al llegar a AND, tapá la salida y dibujá qué esperás ver si hay una sola entrada encendida. Después tapá las entradas. Si ves la salida encendida, ¿qué podés reconstruir?"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Qué promete la flecha · 6 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Qué cambia al darla vuelta · 6 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Cómo buscar una falla · 6 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "A prueba en papel · 165 min",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "archivo": "practica.md"
+    },
+    {
+      "id": "contraste",
+      "tipo": "autoevaluacion",
+      "titulo": "Contrastá tus predicciones · 10 min",
+      "sin_ia": true,
+      "archivo": "contraste.json"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá el dictamen · 20 min",
+      "solucion": "error-solucion.md",
+      "archivo": "error.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y su prueba · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

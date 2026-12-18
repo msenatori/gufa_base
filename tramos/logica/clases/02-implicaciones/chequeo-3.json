@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "Para el caso del último bloque, ¿qué fila ABC refuta $(A \\lor B) \\to C$?",
+      "opciones": [
+        "FFV",
+        "VVV",
+        "FVF"
+      ],
+      "correcta": 2,
+      "explicacion": "En FVF alcanza B para que la izquierda dé V y falta C. En las otras dos filas C ya vale V.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "abierta",
+      "enunciado": "¿Podés hacer falsa $(A \\land B) \\to B$? Justificá sin enumerar.",
+      "respuesta_modelo": "No. Haría falta B verdadera para la conjunción y falsa para el consecuente.",
+      "explicacion": "La misma letra conserva su valor en toda la fila. Una fila con B falsa ya apaga el antecedente, aunque A sea verdadera.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "¿Cuántas filas ABC hacen falsa $(A \\lor B) \\to C$?",
+      "opciones": [
+        "Dos",
+        "Tres",
+        "Cuatro"
+      ],
+      "correcta": 1,
+      "explicacion": "Son VVF, VFF y FVF. Si te dieron dos, revisá la disyunción inclusiva. Si te dieron cuatro, en FFF falta también el antecedente.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    }
+  ]
+}

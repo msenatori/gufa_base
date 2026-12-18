@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Biblioteca ficticia. «Retirás el libro solo si mostrás el carnet». ¿Qué caso incumple la regla?",
+      "opciones": [
+        "Mostrás el carnet y no retirás",
+        "Retirás y no mostrás el carnet",
+        "Ni retirás ni mostrás el carnet"
+      ],
+      "correcta": 1,
+      "explicacion": "Mostrar el carnet es un requisito para retirar. Podés mostrarlo y decidir dejar el libro. Retirar sin mostrarlo viola el requisito.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "abierta",
+      "enunciado": "Completá el caso de la ficha del taller ficticio. ¿Por qué la fila FV distingue las dos flechas?",
+      "respuesta_modelo": "Con ficha ausente y pieza entregada, la primera da V y la recíproca F.",
+      "explicacion": "La primera exige entregar cuando hay ficha. La recíproca exige ficha cuando se entrega, justo lo que falta en FV.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "¿Qué expresa la negación de $A \\to B$?",
+      "opciones": [
+        "Se cumple A y falta B",
+        "Se cumple B y falta A",
+        "Faltan tanto A como B"
+      ],
+      "correcta": 0,
+      "explicacion": "La negación vale V solo donde falla la flecha, en VF. En FV falla la recíproca y en FF ambas flechas dan V.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    }
+  ]
+}
