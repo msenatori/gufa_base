@@ -41,6 +41,7 @@
     {
       "numero": 3,
       "titulo": "Predicados y cuantificadores",
+      "carpeta": "03-cuantificadores",
       "practica": "Leer las partes V y VI de forall x: Calgary en inglés para interpretar cuantificadores. Expresar una condición sobre un conjunto finito y escribir su negación."
     },
     {

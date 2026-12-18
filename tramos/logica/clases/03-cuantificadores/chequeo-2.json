@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Edificio ficticio. Cada puerta está abierta o cerrada. Un informe dice «Todas las puertas del edificio están cerradas». ¿Qué afirmación es su negación?",
+      "opciones": [
+        "Ninguna puerta está cerrada",
+        "Hay alguna puerta abierta",
+        "Hay alguna puerta cerrada"
+      ],
+      "correcta": 1,
+      "explicacion": "Para que «todas cerradas» falle alcanza con una puerta que no esté cerrada, es decir, abierta. «Ninguna cerrada» puede ser falsa a la vez que el informe: con una puerta abierta y otra cerrada, las dos frases fallan. «Hay alguna cerrada» puede ser verdadera a la vez que el informe: si todas están cerradas, las dos se cumplen. La negación tiene que dar el valor opuesto en cada caso posible.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "abierta",
+      "enunciado": "Completá el caso del laboratorio ficticio. ¿Cuál es la negación de ∃x (C(x) ∧ ¬D(x)) escrita con una flecha? ¿Cuál de las dos es verdadera en el cuadro y qué notebook lo muestra?",
+      "respuesta_modelo": "∀x (C(x) → D(x)), «toda notebook cifrada tiene el sistema al día». Es falsa por b, y la original es verdadera con b como testigo.",
+      "explicacion": "Primero cambiá el cuantificador: ∀x ¬(C(x) ∧ ¬D(x)). Lo que quedó negado es justo la única falla de C(x) → D(x), así que negarlo da esa flecha. En el cuadro, b y e están cifradas sin el sistema al día. Cualquiera de las dos sirve como testigo de la original y como contraejemplo de la negación. Si escribiste ∀x (C(x) → ¬D(x)), negaste la parte de adentro sin cambiar el cuantificador.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "¿Qué expresión dice lo mismo que ¬∃x (M(x) ∧ N(x))?",
+      "opciones": [
+        "∃x (M(x) ∧ ¬N(x))",
+        "∀x (¬M(x) ∧ ¬N(x))",
+        "∀x (M(x) → ¬N(x))"
+      ],
+      "correcta": 2,
+      "explicacion": "La negación pasa adentro y el existencial se vuelve universal: ∀x ¬(M(x) ∧ N(x)). Para cada objeto, no pueden darse las dos. Si tiene M, le falta N. Esa es la forma de «ningún M es N». ∀x (¬M(x) ∧ ¬N(x)) exige que a todos les falten las dos: es «ninguna», no «no ambas». La primera opción conserva el existencial, así que no cambió el cuantificador.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    }
+  ]
+}

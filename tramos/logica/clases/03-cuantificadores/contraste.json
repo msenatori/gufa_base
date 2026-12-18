@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "con-1",
+      "tipo": "opcion",
+      "enunciado": "Revisá tu bloque del zoológico. ¿En qué oraciones el cuantificador quedó solo dentro del antecedente de la flecha?",
+      "opciones": [
+        "Solo en la 8",
+        "En la 7 y en la 8",
+        "Solo en la 7"
+      ],
+      "correcta": 2,
+      "explicacion": "En la 7 el consecuente habla de Amos, que tiene nombre, así que el existencial puede cerrarse antes de la flecha: ∃x E(x) → E(a). En la 8, «un animal cualquiera» habla de cada animal y «ese animal» necesita la misma variable a los dos lados, así que el universal abarca la flecha. Si las escribiste iguales, volvé a buscar a quién se refiere el consecuente.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §24.4](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "con-2",
+      "tipo": "opcion",
+      "enunciado": "En tu cuadro de Lemmy, Courtney y Eddy, ¿qué valores daban ∀x (H(x) ∨ M(x)) y su negación, en ese orden?",
+      "opciones": [
+        "F y V",
+        "V y F",
+        "V y V"
+      ],
+      "correcta": 1,
+      "explicacion": "Courtney tiene H, y Lemmy y Eddy tienen M, así que la oración es verdadera. Su negación, ∃x (¬H(x) ∧ ¬M(x)), necesita a alguien sin H y sin M, y no lo hay. Una oración y su negación nunca coinciden. Si te dieron dos V, revisá si negaste solo una parte de la disyunción.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 31](https://forallx.openlogicproject.org/html/Ch31.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "con-3",
+      "tipo": "abierta",
+      "enunciado": "En tu dictamen, ¿qué cuenta parecía violar la política y por qué no la viola?",
+      "respuesta_modelo": "bruno: es administradora sin segundo factor, pero está dada de baja, así que no activa la política.",
+      "explicacion": "Para bruno, A(x) ∧ ¬B(x) da F y la flecha da V. Es la cuenta que desmiente el borrador (i), que olvida la baja. Una cuenta que viole la política tendría que ser administradora, activa y sin segundo factor a la vez.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    }
+  ]
+}

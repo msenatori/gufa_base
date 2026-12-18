@@ -55,6 +55,18 @@
       "subtitulos": ["en", "es"],
       "revisado": null,
       "por_que": "Seguí las señales que entran y salen de NOT y AND. Compará qué pasa al cambiar una entrada."
+    },
+    {
+      "id": "cuervos",
+      "titulo": "PHILOSOPHY - Epistemology: The Paradox of the Ravens",
+      "autor": "Marc Lange, para Wireless Philosophy",
+      "url": "https://www.youtube.com/watch?v=_SKmqh5Eu4Y",
+      "tipo": "video",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "subtitulos": ["en"],
+      "revisado": null,
+      "por_que": "Compará dos maneras de decir «todos los cuervos son negros» y decidí qué observación podría desmentirlas."
     }
   ]
 }

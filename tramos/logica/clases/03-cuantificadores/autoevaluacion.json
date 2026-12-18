@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Gimnasio ficticio. El reglamento dice «Cada persona entra a la sala solo si tiene el apto médico». ¿Qué afirmación es su negación?",
+      "opciones": [
+        "Alguien entra a la sala sin el apto médico",
+        "Nadie con el apto médico entra a la sala",
+        "Alguien con el apto médico no entra a la sala"
+      ],
+      "correcta": 0,
+      "explicacion": "«Solo si» introduce el requisito, así que el reglamento es ∀x (E(x) → M(x)), con E para «entra» y M para «tiene el apto». Negarlo da ∃x (E(x) ∧ ¬M(x)). Alguien con apto que no entra no viola nada. Si elegiste esa opción, leíste el requisito como una obligación, como con la recíproca de la clase 02. «Nadie con apto entra» puede ser falsa a la vez que el reglamento.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Tienda ficticia con tres pedidos. El 1 está pagado y no salió. El 2 no está pagado y no salió. El 3 no está pagado y salió. Con G para «está pagado» y N para «salió», ¿qué valores tienen ∀x (G(x) → N(x)) y ∃x (G(x) → N(x)), en ese orden?",
+      "opciones": [
+        "Falsa y falsa",
+        "Verdadera y verdadera",
+        "Falsa y verdadera"
+      ],
+      "correcta": 2,
+      "explicacion": "El pedido 1 está pagado y no salió, así que es contraejemplo del universal. El existencial con flecha se cumple con el pedido 2 o el 3, que no están pagados. Por eso no sirve para decir «algún pedido pagado salió», que sería ∃x (G(x) ∧ N(x)) y en este cuadro es falsa.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "final-3",
+      "tipo": "abierta",
+      "enunciado": "Alarma ficticia. S significa que suena la alarma y P que la puerta está abierta. Alguien dice que S → P y P → S dicen lo mismo. ¿Qué estado de S y P le mostrarías? ¿Hay más de uno?",
+      "respuesta_modelo": "VF: la primera da F y la segunda V. También FV, donde pasa al revés. Son dos.",
+      "explicacion": "Cada flecha falla solo cuando su antecedente es V y su consecuente F. Para S → P eso es VF. Para la recíproca P → S es FV, en orden S, P. En VV y FF las dos dan V. Intercambiar las partes cambia la fila que refuta la regla.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "Taller ficticio con dos máquinas, a y b. D(x) significa que x está dañada y R(x), que x está en reparación. Solo b está dañada y ninguna está en reparación. Alguien dice que ∃x D(x) → R(a) y ∃x (D(x) → R(a)) dicen lo mismo. ¿Qué afirmación es correcta en este taller?",
+      "opciones": [
+        "Solo la segunda es verdadera, y a es su testigo",
+        "Las dos son falsas, porque b está dañada y a no está en reparación",
+        "Las dos son verdaderas, porque a no está dañada"
+      ],
+      "correcta": 0,
+      "explicacion": "En ∃x D(x) → R(a) manda la flecha y el existencial es solo su antecedente. b lo hace verdadero y R(a) es falsa, así que la flecha da F. En ∃x (D(x) → R(a)) manda el existencial, y alcanza con un objeto para el que la flecha dé V: a no está dañada, así que es testigo. Si marcaste que las dos son falsas, calculaste la segunda como si fuera la primera. Si marcaste que las dos son verdaderas, calculaste la primera objeto por objeto. Los paréntesis deciden qué abarca el cuantificador.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §24.5](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "¿Cuál es la negación de ∀x (M(x) → (N(x) ∨ J(x)))?",
+      "opciones": [
+        "∀x (M(x) → (¬N(x) ∧ ¬J(x)))",
+        "∃x (M(x) ∧ ¬N(x) ∧ ¬J(x))",
+        "∃x (M(x) ∧ (¬N(x) ∨ ¬J(x)))"
+      ],
+      "correcta": 1,
+      "explicacion": "Primero el universal pasa a existencial. Después se niega la flecha: antecedente verdadero y consecuente falso. El consecuente es una disyunción, así que para que falle tienen que fallar las dos partes. La tercera opción niega la disyunción como si fuera una conjunción. La primera conserva el universal y describe «ninguno», no «alguno no».\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    }
+  ]
+}
