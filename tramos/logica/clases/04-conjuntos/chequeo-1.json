@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "En el video, Sal Khan arma la unión de X = {3, 12, 5, 13} e Y = {14, 15, 6, 3}. ¿Cuántos elementos tiene X ∪ Y?",
+      "opciones": [
+        "Ocho, uno por cada número que aparece en las dos listas",
+        "Siete, porque el 3 se escribe una sola vez",
+        "Uno, porque el único número de las dos listas es el 3"
+      ],
+      "correcta": 1,
+      "explicacion": "X ∪ Y = {3, 12, 5, 13, 14, 15, 6}. Un conjunto es una colección de objetos distintos: el número 3 es un solo objeto, aunque figure en las dos listas. Por eso tiene siete elementos y no ocho. «Uno» es la respuesta para la intersección, X ∩ Y = {3}, la que Sal asocia con «y». A la unión le asocia «o».\n\nLos conjuntos son los del video de Sal Khan para Khan Academy, que solo se enlaza. Definiciones a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.1 y §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Una oficina ficticia tiene dos listas. Una tiene 5 equipos con acceso remoto y la otra, 4 equipos sin parches. ¿Cuántos equipos distintos hay entre las dos listas?",
+      "opciones": [
+        "Exactamente 9",
+        "Entre 4 y 9, según cuántos estén en las dos",
+        "Entre 5 y 9, según cuántos estén en las dos"
+      ],
+      "correcta": 2,
+      "explicacion": "Cada equipo que figura en las dos listas se cuenta una sola vez: |A ∪ B| = |A| + |B| − |A ∩ B|, como en la lectura. Si no comparten ninguno, son 5 + 4 = 9. Si los 4 sin parches también tienen acceso remoto, la unión es la lista de 5. Nunca puede haber menos de 5, porque la primera lista ya tiene 5 equipos distintos. Si elegiste 9, sumaste como si fueran listas sin repetidos, como en E ∪ S de la lectura, que tiene 6 elementos y no 8.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Con U = {a, b, c, d, e, f}, Q = {a, b, c, d} y R = {c, d, e}, escribí U \\ (Q ∪ R) y U \\ Q. ¿Por qué e está en uno y no en el otro?",
+      "respuesta_modelo": "U \\ (Q ∪ R) = {f} y U \\ Q = {e, f}. e no está en Q, así que queda en U \\ Q. Pero está en R, así que está en Q ∪ R y sale de su complemento.",
+      "explicacion": "El complemento de Q ∪ R se queda con los elementos del universo que no están en ninguno de los dos: x ∉ Q ∧ x ∉ R. El de Q solo pide x ∉ Q. Si escribiste {e, f} para U \\ (Q ∪ R), sacaste Q y te olvidaste de R. Es lo mismo que {print, nas} en la lectura: los equipos que no están en ninguna lista.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), y de los colaboradores de Wikipedia, [Álgebra de conjuntos](https://es.wikipedia.org/w/index.php?title=%C3%81lgebra_de_conjuntos&oldid=174054917), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    }
+  ]
+}

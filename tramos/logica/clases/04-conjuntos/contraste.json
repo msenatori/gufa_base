@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "con-1",
+      "tipo": "opcion",
+      "enunciado": "Revisá tu bloque de la red de diez nodos. ¿Qué daba (A ∩ B) \\ Z?",
+      "opciones": [
+        "{2}",
+        "{2, 7}",
+        "{1, 9}"
+      ],
+      "correcta": 0,
+      "explicacion": "A ∩ B = {2, 7}, y el nodo 7 está en la red de invitados, así que se va. Si te dio {2, 7}, calculaste la intersección y te olvidaste de Z. {1, 9} es A \\ (B ∪ Z), la otra lista del bloque, que pide no tener contraseña por defecto.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "con-2",
+      "tipo": "opcion",
+      "enunciado": "En tu dictamen, ¿qué daban E \\ (S ∩ C) y (E \\ S) ∩ (E \\ C), en ese orden?",
+      "opciones": [
+        "{web, vpn, dev} y {dev}",
+        "{dev} en los dos casos",
+        "{web, vpn, dev} en los dos casos"
+      ],
+      "correcta": 0,
+      "explicacion": "S ∩ C = {wiki, db, backup}, así que de E solo se va wiki y quedan web, vpn y dev. E \\ S = {web, dev} y E \\ C = {vpn, dev} comparten solo dev. Como dan distinto, la afirmación (iv) no vale siempre: para salir de S ∩ C alcanza con faltar en uno de los dos conjuntos, por De Morgan. Si te dieron iguales, revisá si calculaste E \\ (S ∪ C) en lugar de E \\ (S ∩ C).\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "con-3",
+      "tipo": "abierta",
+      "enunciado": "En tu demostración de «si A ⊆ B, entonces A ∪ B = B», ¿en qué paso usaste la hipótesis A ⊆ B?",
+      "respuesta_modelo": "Al probar A ∪ B ⊆ B, en el caso de un x de A ∪ B que está en A: por la hipótesis, también está en B.",
+      "explicacion": "La otra inclusión, B ⊆ A ∪ B, vale sin hipótesis, porque todo elemento de B está en la unión. Un x de A ∪ B puede venir de A o de B. Si viene de B no hay nada que probar. Si viene de A, la hipótesis lo lleva a B. Si no separaste esos dos casos, tu demostración saltó un paso.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, problema 1.4 y proposición 1.8, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

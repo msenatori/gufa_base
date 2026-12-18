@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "En los servidores ficticios norte y sur, ¿qué dan G \\ H y H \\ G, en ese orden?",
+      "opciones": [
+        "{22, 3306} y {8080}",
+        "{8080} y {22, 3306}",
+        "{22, 3306, 8080} en los dos casos"
+      ],
+      "correcta": 0,
+      "explicacion": "G \\ H se queda con los puertos de norte que sur no tiene abiertos: 22 y 3306. H \\ G, con los de sur que norte no tiene: 8080. 80 y 443 no quedan en ninguna diferencia, porque están en los dos. Si marcaste la segunda, invertiste el orden. Si marcaste la tercera, juntaste las dos diferencias en una.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "abierta",
+      "enunciado": "¿Vale H ⊆ G? ¿Qué puerto lo decide? ¿Y si sur cierra el 8080?",
+      "respuesta_modelo": "No vale: 8080 está en H y no en G. Si sur lo cierra, H = {80, 443} y vale H ⊆ G, porque revisé los dos puertos y los dos están en G.",
+      "explicacion": "Un solo elemento de H fuera de G refuta la inclusión, y 8080 lo es. Sin él, para afirmar la inclusión hay que revisar todos los elementos de H, que son dos. G ⊆ H sigue siendo falsa en los dos casos, por 22 o por 3306. La inclusión no depende de que los conjuntos tengan el mismo tamaño.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "¿Cuántos elementos tiene G ∪ H?",
+      "opciones": [
+        "7",
+        "5",
+        "2"
+      ],
+      "correcta": 1,
+      "explicacion": "G ∪ H = {22, 80, 443, 3306, 8080}. G tiene 4 puertos y H tiene 3, pero 80 y 443 están en los dos y cuentan una vez: 4 + 3 − 2 = 5. 7 es la suma sin restar los repetidos. 2 es la cantidad de elementos de la intersección.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}
