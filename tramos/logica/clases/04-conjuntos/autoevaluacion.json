@@ -34,14 +34,14 @@
     {
       "id": "final-4",
       "tipo": "opcion",
-      "enunciado": "Club ficticio. Todas las personas de la comisión directiva son socias. Lucía es socia. ¿Qué podés afirmar sobre Lucía y la comisión?",
+      "enunciado": "Club ficticio. Todas las personas de la comisión directiva son socias. Rocío no es socia. ¿Qué podés afirmar sobre Rocío y la comisión?",
       "opciones": [
-        "Que está en la comisión, porque la comisión está incluida en las socias",
-        "Nada: la inclusión no dice nada sobre las socias que no están en la comisión",
-        "Que no está en la comisión, porque si estuviera no haría falta decir que es socia"
+        "Nada: la inclusión solo habla de quienes están en la comisión",
+        "Que no está en la comisión, porque si estuviera sería una persona de la comisión que no es socia",
+        "Que la regla no se cumple, porque encontraste a alguien que no es socia"
       ],
       "correcta": 1,
-      "explicacion": "La regla es una inclusión, comisión ⊆ socias, es decir, «si x está en la comisión, x es socia». Saber que Lucía es socia es saber que el consecuente es verdadero, y con eso la flecha da V esté o no en la comisión. Concluir que está en la comisión sería usar la recíproca, socias ⊆ comisión, como en la clase 02. La tercera opción saca una conclusión que la regla tampoco permite.\n\nCaso propio a partir de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), y de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.2, ambas [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+      "explicacion": "La regla es una inclusión, comisión ⊆ socias, es decir, «si x está en la comisión, x es socia». La flecha falla solo con el antecedente verdadero y el consecuente falso. Si Rocío estuviera en la comisión, sería esa falla: un elemento de la comisión fuera de las socias. Como la regla vale, Rocío no está en la comisión. Es la contrarrecíproca, «si x no es socia, x no está en la comisión», que dice lo mismo que la regla. No la confundas con la recíproca: saber que alguien es socia no dice nada, pero saber que no lo es, sí. Rocío tampoco rompe la regla: solo la rompería alguien de la comisión que no fuera socia.\n\nCaso propio a partir de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), y de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.2, ambas [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
     },
     {
       "id": "final-5",

@@ -10,7 +10,7 @@ Abrí [Discrete Mathematics: An Open Introduction, §5.1](https://discrete.openm
 
 1. En el ejemplo 5.1.4 hay nueve afirmaciones. Para cada una, decidí si es verdadera, falsa o si no tiene sentido (*meaningless*), y escribí por qué en una línea. Recién después abrí *Solution* y compará.
 2. Leé *Operations on Sets*. En el ejemplo 5.1.7, calculá los nueve conjuntos en tu hoja antes de abrir la solución.
-3. Resolvé los ejercicios 1 y 8 de §5.1. Anotá tu respuesta en papel, después tocá *Activate*, escribila en el libro y usá la corrección automática. Si al activarlo el libro cambia los números, trabajá con los que muestra.
+3. Resolvé los ejercicios 1 y 8 de §5.1. Anotá tu respuesta en papel, después tocá *Activate*, escribila en el libro y usá la corrección automática. Si tocás *Randomize*, el libro cambia los números; trabajá con los que muestra.
 
 En el ejemplo 5.1.4, ¿qué afirmación usa ⊂ con un número a la izquierda? Escribí dos versiones de ella que sí tengan sentido, una con ∈ y otra con ⊆.
 

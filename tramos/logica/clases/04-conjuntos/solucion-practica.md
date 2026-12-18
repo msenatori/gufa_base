@@ -36,7 +36,7 @@ La cuenta da 5 + 4 − 2 = 7: los nodos 2 y 7 están en A y en B, y la suma sin 
 | 9 | V | F | F | F | V |
 | 10 | F | F | V | V | V |
 
-Coinciden U \ (A ∪ B) y (U \ A) ∩ (U \ B): las dos dan {5, 6, 10}. Es la ley de De Morgan de la clase 01, ¬(P ∨ Q) ≡ ¬P ∧ ¬Q, aplicada a «x está en A» y «x está en B». La tercera columna da F solo en 2 y 7: es U \ (A ∩ B), la otra ley de De Morgan.
+Coinciden U \ (A ∪ B) y (U \ A) ∩ (U \ B): las dos dan {5, 6, 10}. Es la ley de De Morgan de la clase 01, ¬(P ∨ Q) ≡ ¬P ∧ ¬Q, aplicada a «x está en A» y «x está en B». La columna de (U \ A) ∪ (U \ B), la última del cuadro, da F solo en 2 y 7: es U \ (A ∩ B), la otra ley de De Morgan.
 
 A ∩ (B ∪ Z) = {2, 4, 7} y (A ∩ B) ∪ (A ∩ Z) = {2, 7} ∪ {4, 7} = {2, 4, 7}. Coinciden porque x ∈ A ∧ (x ∈ B ∨ x ∈ Z) equivale a (x ∈ A ∧ x ∈ B) ∨ (x ∈ A ∧ x ∈ Z), la distributiva de los conectores.
 

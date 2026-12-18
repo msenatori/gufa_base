@@ -49,7 +49,7 @@
     {
       "ref": "algebra-conjuntos",
       "grupo": "profundizar",
-      "para_que": "En castellano y en inglés. Después de la clase, compará tus cuadros de pertenencia con las leyes distributivas y de De Morgan del artículo."
+      "para_que": "En castellano; en inglés está como «Algebra of sets». Después de la clase, compará tus cuadros de pertenencia con las leyes distributivas y de De Morgan del artículo."
     }
   ],
   "decision": {
@@ -78,7 +78,7 @@
       "ref": "union-interseccion",
       "desde": "1:19",
       "hasta": "4:13",
-      "para_que": "En inglés con subtítulos en inglés (⚙). De 1:19 a 4:13, anotá qué elementos quedan en la intersección y en la unión de X e Y, qué palabra asocia Sal Khan a cada operación y cuántas veces escribe el 3 en la unión. ¿Por qué lo hace así?"
+      "para_que": "En inglés con subtítulos en inglés (⚙). De 1:19 a 4:13, anotá qué elementos quedan en la intersección y en la unión de X e Y, qué palabra asocia Sal Khan a cada operación y cuántas veces escribe el 3 en la unión. ¿Por qué lo hace así? Si no seguís el inglés, mirá lo que escribe en pantalla: los conjuntos entre llaves alcanzan para contestar. O leé «Unión» e «Intersección» en «Álgebra de conjuntos», en castellano, y contestá con X = {3, 12, 5, 13} e Y = {14, 15, 6, 3}."
     },
     {
       "id": "lectura",

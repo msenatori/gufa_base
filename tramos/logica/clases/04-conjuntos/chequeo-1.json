@@ -22,14 +22,14 @@
         "Entre 5 y 9, según cuántos estén en las dos"
       ],
       "correcta": 2,
-      "explicacion": "Cada equipo que figura en las dos listas se cuenta una sola vez: |A ∪ B| = |A| + |B| − |A ∩ B|, donde |A| es la cantidad de elementos de A. Si no comparten ninguno, son 5 + 4 = 9. Si los 4 sin parches también tienen acceso remoto, la unión es la lista de 5. Nunca puede haber menos de 5, porque la primera lista ya tiene 5 equipos distintos. Si elegiste 9, sumaste como si fueran listas sin repetidos, como en E ∪ S de la lectura, que tiene 6 elementos y no 8.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+      "explicacion": "Cada equipo que figura en las dos listas se cuenta una sola vez: |A ∪ B| = |A| + |B| − |A ∩ B|, como en la lectura. Si no comparten ninguno, son 5 + 4 = 9. Si los 4 sin parches también tienen acceso remoto, la unión es la lista de 5. Nunca puede haber menos de 5, porque la primera lista ya tiene 5 equipos distintos. Si elegiste 9, sumaste como si fueran listas sin repetidos, como en E ∪ S de la lectura, que tiene 6 elementos y no 8.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
     },
     {
       "id": "c1-3",
       "tipo": "abierta",
-      "enunciado": "Con Q = {a, b, c, d} y Y = {c, d, e}, escribí Q \\ Y y Y \\ Q. ¿Por qué no dan lo mismo?",
-      "respuesta_modelo": "Q \\ Y = {a, b} y Y \\ Q = {e}. Cada diferencia se queda con los elementos del primer conjunto que no están en el segundo.",
-      "explicacion": "La condición de Q \\ Y es x ∈ Q ∧ x ∉ Y: arranca en Q. La de Y \\ Q arranca en Y. c y d no quedan en ninguna de las dos porque están en ambos conjuntos. Si escribiste {a, b, e} en las dos, calculaste los elementos que están en uno solo, que es la unión de las dos diferencias.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+      "enunciado": "Con U = {a, b, c, d, e, f}, Q = {a, b, c, d} y R = {c, d, e}, escribí U \\ (Q ∪ R) y U \\ Q. ¿Por qué e está en uno y no en el otro?",
+      "respuesta_modelo": "U \\ (Q ∪ R) = {f} y U \\ Q = {e, f}. e no está en Q, así que queda en U \\ Q. Pero está en R, así que está en Q ∪ R y sale de su complemento.",
+      "explicacion": "El complemento de Q ∪ R se queda con los elementos del universo que no están en ninguno de los dos: x ∉ Q ∧ x ∉ R. El de Q solo pide x ∉ Q. Si escribiste {e, f} para U \\ (Q ∪ R), sacaste Q y te olvidaste de R. Es lo mismo que {print, nas} en la lectura: los equipos que no están en ninguna lista.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), y de los colaboradores de Wikipedia, [Álgebra de conjuntos](https://es.wikipedia.org/w/index.php?title=%C3%81lgebra_de_conjuntos&oldid=174054917), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
     }
   ]
 }

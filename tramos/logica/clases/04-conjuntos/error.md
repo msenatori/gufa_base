@@ -11,11 +11,11 @@ El club tiene seis estudiantes en sus talleres. El universo es U = {lola, nico, 
 ## Informe de control
 
 1. L ∩ P = {nico, omar}, así que |L ∪ P| = 3 + 4 − 2 = 5.
-2. |P \ L| = 2: pia y sol están en programación y no en literatura.
-3. D ⊆ L ∪ P es falsa, y quique alcanza para mostrarlo.
-4. L ⊆ P ∪ D es verdadera: nico y omar están en programación.
-5. L ∩ D ⊆ P es verdadera: el único elemento de L ∩ D es nico, y nico está en programación.
-6. U \ (L ∪ P) = (U \ L) ∩ (U \ P), y los dos lados dan {quique}.
-7. U \ (L ∩ P) = (U \ L) ∩ (U \ P), y los dos lados dan {quique}.
+2. L ⊆ P ∪ D es verdadera: nico y omar están en programación.
+3. |P \ L| = 2: pia y sol están en programación y no en literatura.
+4. U \ (L ∪ P) = (U \ L) ∩ (U \ P), y los dos lados dan {quique}.
+5. D ⊆ L ∪ P es falsa, y quique alcanza para mostrarlo.
+6. Quienes no cursan los dos talleres a la vez forman U \ (L ∩ P). Ese conjunto es (U \ L) ∩ (U \ P) = {quique}.
+7. En L ∩ D hay un solo estudiante, nico, y también cursa programación. Por eso L ∩ D ⊆ P es verdadera.
 
 > **Fuente.** Aplicación propia de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.2 y §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), a un informe ficticio.

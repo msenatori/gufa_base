@@ -5,7 +5,7 @@ Para resolver una pregunta sobre conjuntos finitos, seguí estos pasos.
 1. **Escribí cada conjunto por extensión**, con todos sus elementos entre llaves. Si un elemento se repite, anotalo una vez.
 2. **Para una operación, recorré los elementos de a uno** y aplicá su conector: ∧ para la intersección, ∨ para la unión y «está en el primero y no en el segundo» para la diferencia. Con muchos elementos, armá un cuadro de pertenencia.
 3. **Para una inclusión A ⊆ B, buscá un elemento de A fuera de B.** Si lo encontrás, nombralo. Si no, explicá cómo revisaste todos los elementos de A.
-4. **Para contar una unión, no sumes sin mirar.** Fijate qué elementos están en los dos conjuntos y contalos una sola vez.
+4. **Para contar una unión, no sumes sin mirar.** Fijate qué elementos están en los dos conjuntos y contalos una sola vez: |A ∪ B| = |A| + |B| − |A ∩ B|.
 
 Escribí siempre qué elemento decide cada respuesta. Así otra persona puede comprobarla sin rehacer todo.
 

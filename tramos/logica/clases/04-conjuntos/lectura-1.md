@@ -44,6 +44,10 @@ Cada columna nueva se lee hacia abajo y da un conjunto: los equipos con V.
 - E ∪ S = {web, vpn, wiki, dev, db, backup}. Tiene seis elementos y no ocho, porque vpn y wiki están en las dos listas y cuentan una sola vez.
 - E \ S = {web, dev}. En cambio, S \ E = {db, backup}: la diferencia depende del orden.
 
+Para contar una unión sin listarla, |A| es la cantidad de elementos de A y |A ∪ B| = |A| + |B| − |A ∩ B|: se resta lo que se contó dos veces. Acá, |E ∪ S| = 4 + 4 − 2 = 6.
+
+Los dos extremos: si A y B no comparten elementos, |A ∪ B| = |A| + |B|. Si todos los elementos de B están en A, |A ∪ B| = |A|.
+
 Los equipos que no están en ninguna lista forman U \ (E ∪ S) = {print, nas}. La diferencia con el universo se llama **complemento** (*complement*).
 
 El diagrama de Venn muestra lo mismo con regiones. Cada equipo queda en un solo lugar del rectángulo.
@@ -52,4 +56,4 @@ El diagrama de Venn muestra lo mismo con regiones. Cada equipo queda en un solo 
 
 Volvé al video. ¿Qué hizo Sal Khan con el 3 al armar la unión? Contestalo de memoria en el chequeo.
 
-> **Fuente.** Adaptación de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.1 y §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Traducción, red ficticia, cuadro de pertenencia por elemento y diagrama propio.
+> **Fuente.** Adaptación de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.1 y §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Las definiciones de universo y de complemento, con redacción propia, siguen a los colaboradores de Wikipedia, [Álgebra de conjuntos](https://es.wikipedia.org/w/index.php?title=%C3%81lgebra_de_conjuntos&oldid=174054917), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Traducción, red ficticia, cuadro de pertenencia por elemento y diagrama propio.
