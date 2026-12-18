@@ -1,0 +1,46 @@
+{
+  "original": "afc91218627c",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Imagine a gym whose rules say, “Each person enters the weight room only if they have a medical clearance.” Which claim is its negation?",
+      "opciones": [
+        "Someone enters the weight room without a medical clearance",
+        "No one with a medical clearance enters the weight room",
+        "Someone with a medical clearance doesn’t enter the weight room"
+      ],
+      "explicacion": "“Only if” introduces the requirement, so the rule is ∀x (E(x) → M(x)), with E for “enters” and M for “has the clearance.” Negating it gives ∃x (E(x) ∧ ¬M(x)). Someone with a clearance who doesn’t go in violates nothing. If you chose that option, you read the requirement as an obligation, as with the converse in class 02. “No one with a clearance enters” can be false at the same time as the rule.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "final-2": {
+      "enunciado": "Imagine a shop with three orders. Order 1 is paid and hasn’t shipped. Order 2 isn’t paid and hasn’t shipped. Order 3 isn’t paid and has shipped. With G for “is paid” and N for “has shipped,” what values do ∀x (G(x) → N(x)) and ∃x (G(x) → N(x)) have, in that order?",
+      "opciones": [
+        "False and false",
+        "True and true",
+        "False and true"
+      ],
+      "explicacion": "Order 1 is paid and hasn’t shipped, so it’s a counterexample to the universal. The existential with an arrow holds thanks to order 2 or 3, which aren’t paid. That’s why it can’t be used to say “some paid order has shipped,” which would be ∃x (G(x) ∧ N(x)) and is false in this table.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "final-3": {
+      "enunciado": "Imagine an alarm. S means the alarm goes off and P means the door is open. Someone says that S → P and P → S say the same thing. Which state of S and P would you show them? Is there more than one?",
+      "explicacion": "Each arrow fails only when its antecedent is T and its consequent is F. For S → P that’s TF. For the converse P → S it’s FT, in the order S, P. In TT and FF both give T. Swapping the parts changes the row that refutes the rule.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "respuesta_modelo": "TF: the first gives F and the second T. Also FT, where it’s the other way around. There are two."
+    },
+    "final-4": {
+      "enunciado": "Imagine a workshop with two machines, a and b. D(x) means x is damaged and R(x) means x is under repair. Only b is damaged and neither is under repair. Someone says that ∃x D(x) → R(a) and ∃x (D(x) → R(a)) say the same thing. Which claim is correct in this workshop?",
+      "opciones": [
+        "Only the second is true, and a is its witness",
+        "Both are false, because b is damaged and a isn’t under repair",
+        "Both are true, because a isn’t damaged"
+      ],
+      "explicacion": "In ∃x D(x) → R(a) the arrow is in charge and the existential is only its antecedent. b makes it true and R(a) is false, so the arrow gives F. In ∃x (D(x) → R(a)) the existential is in charge, and one object for which the arrow gives T is enough: a isn’t damaged, so it’s a witness. If you marked that both are false, you evaluated the second as if it were the first. If you marked that both are true, you evaluated the first object by object. The parentheses decide what the quantifier covers.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §24.5](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "final-5": {
+      "enunciado": "What is the negation of ∀x (M(x) → (N(x) ∨ J(x)))?",
+      "opciones": [
+        "∀x (M(x) → (¬N(x) ∧ ¬J(x)))",
+        "∃x (M(x) ∧ ¬N(x) ∧ ¬J(x))",
+        "∃x (M(x) ∧ (¬N(x) ∨ ¬J(x)))"
+      ],
+      "explicacion": "First the universal becomes an existential. Then the arrow is negated: antecedent true and consequent false. The consequent is a disjunction, so for it to fail both parts have to fail. The third option negates the disjunction as if it were a conjunction. The first keeps the universal and describes “none,” not “some don’t.”\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    }
+  }
+}

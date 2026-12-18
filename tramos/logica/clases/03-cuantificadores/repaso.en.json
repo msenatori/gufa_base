@@ -1,0 +1,24 @@
+{
+  "original": "4eb5a0ff0daa",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Imagine a club whose sign says, “You get in only if you have a pass or an invitation.” Someone has a pass and stays outside. Does that refute the sign? What would have to happen to refute it?",
+      "explicacion": "With E for “gets in,” P for “has a pass” and I for “has an invitation,” the sign is E → (P ∨ I). “Only if” introduces the requirement. Having a pass doesn’t force you to go in: with E false, the arrow gives T. The only failure is someone getting in with both backings missing.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "respuesta_modelo": "It doesn’t refute it. Only someone who gets in with neither a pass nor an invitation refutes it: TFF, in the order entry, pass, invitation."
+    },
+    "rep-2": {
+      "enunciado": "For three signals A, B and C, someone claims that (A → B) → C and A → (B ∧ C) always agree. Which rows tell them apart, and how do you know you have them all?",
+      "explicacion": "With A false, the first copies C and the second gives T, so they differ in FTF and FFF. With A true, what’s left is B → C and B ∧ C. If B is true, both copy C. If B is false, the first gives T and the second F: that adds TFT and TFF. The four cases by A and B cover all eight rows.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "respuesta_modelo": "TFT, TFF, FTF and FFF. I split the cases by the value of A and then by the value of B."
+    },
+    "rep-3": {
+      "enunciado": "Which expression gives the same as ¬(P ∧ Q) in all four PQ rows?",
+      "opciones": [
+        "¬P ∧ ¬Q",
+        "¬P ∨ ¬Q",
+        "P ∨ Q"
+      ],
+      "explicacion": "¬(P ∧ Q) gives F only in TT, when both are present. ¬P ∨ ¬Q also gives F only in TT: one missing is enough. ¬P ∧ ¬Q gives T only in FF: it’s “neither,” not “not both.” P ∨ Q gives F in FF, exactly where the original gives T.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "4842e267ca97",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "In the video, Marc Lange looks at his red chair. What does that observation do to “all ravens are black”?",
+      "opciones": [
+        "It disproves it, because the chair isn’t black",
+        "It proves it, because it’s an instance of the general form",
+        "It doesn’t disprove it, because the chair isn’t a raven"
+      ],
+      "explicacion": "The hypothesis rules out a single possibility: a raven that isn’t black. The chair isn’t a raven, so it’s a row with a false antecedent, like c and d in the laptop table. Not disproving it isn’t proving it: for that you’d have to check every raven. Whether the chair also supports it a little is the question the video leaves open, and logic alone doesn’t answer it.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "c1-2": {
+      "enunciado": "Imagine an on-call rota from Monday to Thursday. Monday and Wednesday are night shifts with two people. Tuesday is a day shift with one person. Thursday is a night shift with one person. What value does “Every night shift has two people” have, and which shift decides it?",
+      "opciones": [
+        "False, because of Thursday",
+        "True, because of Monday and Wednesday",
+        "False, because of Tuesday"
+      ],
+      "explicacion": "It’s ∀x (N(x) → P(x)), with N for “night shift” and P for “has two people.” Thursday is a night shift with only one person: it’s the counterexample. Tuesday doesn’t trigger the requirement because it’s a day shift. Two shifts that comply aren’t enough to claim they all do.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "c1-3": {
+      "enunciado": "Imagine a storeroom with five boxes. What is the smallest number of boxes you have to show to prove that “some box is open” is true? And to prove that it’s false?",
+      "explicacion": "An existential is proved with a witness. To refute it there’s no shortcut: you have to rule out every object, because any box you haven’t checked could be the witness. With the universal it’s the other way around. One counterexample refutes it, and to prove it you have to check the whole domain.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §31.3](https://forallx.openlogicproject.org/html/Ch31.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "respuesta_modelo": "For true, one open box. For false, all five closed."
+    }
+  }
+}

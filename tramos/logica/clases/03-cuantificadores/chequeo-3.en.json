@@ -1,0 +1,28 @@
+{
+  "original": "1e89fb3dcd41",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "In the table of the imaginary lockers, what values do claims 1, 2 and 3 have, in that order?",
+      "opciones": [
+        "T, T, F",
+        "T, F, F",
+        "F, T, F"
+      ],
+      "explicacion": "Claim 1 is true: the only occupied locker is g, and its key has been handed out. h and n have no key, but they aren’t occupied, so they don’t trigger the arrow. Claim 2 is true because h is a witness: unoccupied, the arrow gives T. Claim 3 is false: you’d have to find an occupied locker without a key, and the only occupied one has it. If you marked F for claim 2, you read it as if it were claim 3.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "c3-2": {
+      "enunciado": "Why doesn’t claim 2 say “some occupied locker doesn’t have its key handed out”? Name a locker that makes it true.",
+      "explicacion": "An existential with an arrow holds for any object that doesn’t satisfy the antecedent. That’s why it almost never says what you mean. For “some occupied locker without a key,” the existential goes with ∧, which requires both things of the same object. The universal, by contrast, goes with →, as in claim 1. m and n also work as witnesses for claim 2.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "respuesta_modelo": "h makes it true, since it isn’t occupied: with a false antecedent, the arrow gives T. “Some occupied locker without a key” is claim 3, with a conjunction."
+    },
+    "c3-3": {
+      "enunciado": "If locker g is freed and no locker is left occupied, what happens to claim 1?",
+      "opciones": [
+        "It becomes false",
+        "It stays true",
+        "It no longer has a value"
+      ],
+      "explicacion": "With no occupied locker, no arrow is triggered: all four give T and the universal holds. The predicate O became empty, and a universal of the form ∀x (O(x) → …) is true without anyone complying with anything. Claim 3 stays false, because there’s no occupied locker that could be a witness. A claim with “every” doesn’t guarantee that any case exists.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §24.2](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "2b29ae4c2f96",
+  "preguntas": {
+    "con-1": {
+      "enunciado": "Review your zoo block. In which sentences did the quantifier end up only inside the antecedent of the arrow?",
+      "opciones": [
+        "Only in 8",
+        "In 7 and in 8",
+        "Only in 7"
+      ],
+      "explicacion": "In 7 the consequent is about Amos, who has a name, so the existential can close before the arrow: ∃x R(x) → R(a). In 8, “any animal” is about every animal, and “it” needs the same variable on both sides, so the universal covers the arrow. If you wrote them the same way, look again at who the consequent refers to.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §24.4](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "con-2": {
+      "enunciado": "In your table for Lemmy, Courtney and Eddy, what values did ∀x (H(x) ∨ M(x)) and its negation have, in that order?",
+      "opciones": [
+        "F and T",
+        "T and F",
+        "T and T"
+      ],
+      "explicacion": "Courtney has H, and Lemmy and Eddy have M, so the sentence is true. Its negation, ∃x (¬H(x) ∧ ¬M(x)), needs someone without H and without M, and there’s no one like that. A sentence and its negation never agree. If you got two Ts, check whether you negated only one part of the disjunction.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 31](https://forallx.openlogicproject.org/html/Ch31.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "con-3": {
+      "enunciado": "In your verdict, which account seemed to violate the policy, and why doesn’t it?",
+      "explicacion": "For bruno, A(x) ∧ ¬B(x) gives F and the arrow gives T. It’s the account that disproves draft (i), which forgets about deactivation. An account that violates the policy would have to be an admin, active and without two-factor authentication, all at once.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "respuesta_modelo": "bruno: it’s an admin account without two-factor authentication, but it has been deactivated, so it doesn’t trigger the policy."
+    }
+  }
+}

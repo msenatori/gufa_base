@@ -1,5 +1,5 @@
 {
-  "original": "7debbb246d01",
+  "original": "764c207fab7a",
   "recursos": {
     "forallx": {
       "titulo": "forall x: Calgary (fall 2025)",
@@ -20,6 +20,10 @@
     "circuitos": {
       "titulo": "How Computers Work: Circuits & Logic",
       "por_que": "Trace a signal through a NOT gate and two signals through an AND gate. Flip one input and see how the output changes."
+    },
+    "cuervos": {
+      "titulo": "PHILOSOPHY - Epistemology: The Paradox of the Ravens",
+      "por_que": "Compare two ways of saying “all ravens are black” and decide which observation could disprove them."
     }
   }
 }

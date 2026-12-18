@@ -1,0 +1,78 @@
+{
+  "original": "fb739219620b",
+  "titulo": "Predicates and quantifiers",
+  "objetivos": [
+    "Symbolize sentences with “every,” “some” and “no” using a predicate, a domain and the connective that goes with each quantifier.",
+    "Decide the value of a quantified claim in a finite domain and point out the counterexample or the witness that decides it.",
+    "Write the negation of a quantified claim with the negation attached to the predicates, and check that it gives the opposite value."
+  ],
+  "saber_antes": [
+    "From Logic 02, recall which row makes an arrow false and how to write the negation of a conditional.",
+    "From Logic 01, recall the difference between “neither” and “not both” in a table with two inputs."
+  ],
+  "entender": [
+    "Which object in the domain decides the value of a claim with “all” or with “some,” and when you have to check every object.",
+    "Why the negation of “all comply” is “some don’t comply” and not “none comply.”"
+  ],
+  "construir": {
+    "que": "A verdict on a policy written with “every” for a table of six accounts, with its negation and the interpretations that tell similar formulas apart.",
+    "comprobar": "Compare your values with the worked solution and with the book’s solutions. Try emptying the antecedent’s predicate: if your universal stops being true, you applied the arrow wrong."
+  },
+  "bibliografia": {
+    "forallx": {
+      "para_que": "In English. Symbolize with Chapters 23 and 24, evaluate in a finite domain with Chapter 31 and tell formulas apart with the interpretations in Chapter 33."
+    },
+    "cuervos": {
+      "para_que": "In English, with English subtitles. Work out which possibility “all ravens are black” rules out and why a red chair doesn’t disprove it."
+    },
+    "discreta": {
+      "para_que": "In English. In §1.3, Equivalence for Quantified Statements, compare your way of negating a universal with the book’s."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The auditor’s report · 10 min",
+      "texto": "Imagine an office with six accounts and a policy: “Every admin account that hasn’t been deactivated uses two-factor authentication.” The auditor finds an admin account without two-factor authentication and wants to report that the policy isn’t met. Would you sign her report? Write down which detail about that account you’d ask for first and how you’d say in a single sentence that the policy isn’t met. Save your answer."
+    },
+    "repaso": {
+      "titulo": "Back to the arrows, without looking · 5 min"
+    },
+    "apertura": {
+      "titulo": "A red chair and the ravens · 3 min",
+      "para_que": "In English, with English subtitles (⚙). From 3:22 to 6:21, write down the one possibility that, according to the video, “all ravens are black” rules out, and which objects in his room Marc Lange uses as evidence. Could any of those objects disprove the hypothesis? If you turn on the Spanish subtitle track, note that at 4:13 it says “que no es un cuervo” (“that is not a raven”), while the audio says “that is a raven.”"
+    },
+    "lectura": {
+      "titulo": "What “every” claims · 6 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "How to negate “every” · 6 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-3": {
+      "titulo": "Decide in a new table · 6 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 4 min"
+    },
+    "practica": {
+      "titulo": "Domains on paper · 165 min"
+    },
+    "contraste": {
+      "titulo": "Check your predictions · 10 min"
+    },
+    "error": {
+      "titulo": "Review the classroom report · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Your decision and its evidence · 30 min"
+    }
+  }
+}
