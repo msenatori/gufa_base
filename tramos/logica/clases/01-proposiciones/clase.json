@@ -30,7 +30,7 @@
     {
       "ref": "circuitos",
       "grupo": "base",
-      "para_que": "En inglés. Volvé a las señales del video para reconstruir una fila de NOT o AND."
+      "para_que": "En inglés, con subtítulos en español. Volvé a las señales del video para reconstruir una fila de NOT o AND."
     },
     {
       "ref": "matematica",
@@ -57,7 +57,7 @@
       "ref": "circuitos",
       "desde": "0:00",
       "hasta": "4:44",
-      "para_que": "En inglés. Seguí una señal en NOT y dos en AND. Dibujá las entradas y la salida en cada caso. ¿En cuál necesitás saber qué pasa en un segundo cable para predecir el resultado cuando el primero está encendido?"
+      "para_que": "En inglés, con subtítulos en español. Activalos en ⚙. ¿Con qué compuertas armarías el pedido «No quiero sopa y ensalada juntas»? Seguí una señal en NOT y dos en AND. Dibujá las entradas y la salida en cada caso. ¿En cuál necesitás saber qué pasa en un segundo cable para predecir el resultado cuando el primero está encendido?"
     },
     {
       "id": "lectura",

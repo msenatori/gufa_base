@@ -52,7 +52,7 @@
       "tipo": "video",
       "licencia": "CC-BY-NC-ND-4.0",
       "idioma": "en",
-      "subtitulos": [],
+      "subtitulos": ["en", "es"],
       "revisado": null,
       "por_que": "Seguí las señales que entran y salen de NOT y AND. Compará qué pasa al cambiar una entrada."
     }
