@@ -5,11 +5,11 @@
       "tipo": "opcion",
       "enunciado": "En la compuerta AND de dos cables del video, ves la salida encendida. ¿Qué entradas son compatibles?",
       "opciones": [
-        "Solo las dos encendidas",
         "Solo una encendida",
+        "Solo las dos encendidas",
         "Una o dos encendidas"
       ],
-      "correcta": 0,
+      "correcta": 1,
       "explicacion": "AND exige dos señales encendidas. Con una sola, la salida queda apagada. Aceptar una o dos sería usar OR.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
     },
     {
@@ -17,12 +17,12 @@
       "tipo": "opcion",
       "enunciado": "Café ficticio. «Si pedís el menú, te damos fruta». ¿Qué bandeja desmiente el anuncio?",
       "opciones": [
+        "Con menú y sin fruta",
         "Sin menú y con fruta",
-        "Sin menú y sin fruta",
-        "Con menú y sin fruta"
+        "Sin menú y sin fruta"
       ],
-      "correcta": 2,
-      "explicacion": "El menú activa la promesa y falta la fruta. Dar fruta a alguien más sería incompatible con reservarla exclusivamente para el menú, algo que el anuncio no exige.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+      "correcta": 0,
+      "explicacion": "El menú activa la promesa y falta la fruta. Sin menú, el anuncio no exige nada: dar fruta igual o no darla lo deja en pie, porque nunca dijo que la fruta fuera solo para quien pide el menú.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
     },
     {
       "id": "c1-3",

@@ -2,16 +2,16 @@
 
 ## Dos frases sobre Jean
 
-En 25, P activa la exigencia F. En 26, *only if* introduce el requisito P para estar en Francia. En los encabezados F representa Francia.
+En 25, P activa la exigencia Q. En 26, *only if* introduce el requisito P para estar en Francia.
 
-| P | F | 25, $P \to F$ | 26, $F \to P$ |
+| P | Q | 25, $P \to Q$ | 26, $Q \to P$ |
 |---|---|---|---|
 | V | V | V | V |
-| V | falso | falso | V |
-| falso | V | V | falso |
-| falso | falso | V | V |
+| V | F | F | V |
+| F | V | V | F |
+| F | F | V | V |
 
-Lyon realiza la tercera fila. Desmiente 26. La segunda fila desmentiría 25, pero el mapa del ejemplo la descarta. La tabla considera asignaciones sin incorporar ese dato geográfico. Por eso 25 puede estar garantizada por el mapa aunque su columna contenga un falso.
+Lyon realiza la tercera fila. Desmiente 26. La segunda fila desmentiría 25, pero el mapa del ejemplo la descarta. La tabla considera asignaciones sin incorporar ese dato geográfico. Por eso 25 puede estar garantizada por el mapa aunque su columna contenga una F.
 
 ## Cuando se repite una letra
 

@@ -3,14 +3,14 @@
     {
       "id": "c3-1",
       "tipo": "opcion",
-      "enunciado": "Para el caso del último bloque, ¿qué fila ABC refuta $(A \\lor B) \\to C$?",
+      "enunciado": "Querés hacer falsa $\\neg A \\to (B \\land C)$. Antes de elegir una fila, ¿qué te exige cada lado de la flecha?",
       "opciones": [
-        "FFV",
-        "VVV",
-        "FVF"
+        "A falsa, y B o C falsas",
+        "A verdadera, y B y C falsas",
+        "A falsa, y B y C verdaderas"
       ],
-      "correcta": 2,
-      "explicacion": "En FVF alcanza B para que la izquierda dé V y falta C. En las otras dos filas C ya vale V.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+      "correcta": 0,
+      "explicacion": "La izquierda tiene que dar V, así que A vale F. La derecha tiene que dar F, y para eso alcanza con apagar B, C o las dos. Quedan FVF, FFV y FFF. Con A verdadera falla el antecedente. Con B y C verdaderas se cumple el consecuente.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
     },
     {
       "id": "c3-2",

@@ -6,7 +6,7 @@ Antes de cada tabla, anotá qué filas esperás que fallen. Antes de abrir la re
 
 ## Dos frases sobre Jean (30 min)
 
-Caso ficticio. P significa que Jean está en París y F que está en Francia. Usá «V» y «falso» en tu primera hoja para distinguir la letra F del valor falso.
+Caso ficticio. P significa que Jean está en París y Q que está en Francia. Elegimos Q para que la letra no se confunda con F, el valor falso.
 
 25. Si Jean está en París, está en Francia.
 26. Jean está en Francia solo si está en París.
@@ -19,7 +19,7 @@ Ahora buscá *Conditional* en la [parte II, §5.4](https://forallx.openlogicproj
 
 ## Cuando se repite una letra (35 min)
 
-Para cada expresión escribí qué tendría que pasar a ambos lados de la flecha para que falle. Decidí si es posible y defendé la respuesta con una tabla por expresión. Usá V y F como valores de ahora en más.
+Para cada expresión escribí qué tendría que pasar a ambos lados de la flecha para que falle. Decidí si es posible y defendé la respuesta con una tabla por expresión.
 
 1. $A \to A$
 2. $C \to \neg C$

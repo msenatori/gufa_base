@@ -3,7 +3,7 @@
     {
       "id": "rep-1",
       "tipo": "abierta",
-      "enunciado": "Tablero ficticio. S indica que suena la sirena y E que se enciende la luz. ¿En qué estados dan resultados distintos $\\neg S \\land E$ y $\\neg(S \\land E)$? Explicá por qué son todos.",
+      "enunciado": "Tablero ficticio. S indica que suena la sirena y E que se enciende la luz. ¿En qué estados dan resultados distintos $\\neg S \\land E$ y $\\neg(S \\land E)$? Explicá por qué no hay otros.",
       "respuesta_modelo": "En orden S, E son VF y FF. Con E verdadera ambas expresiones se reducen a $\\neg S$.",
       "explicacion": "Con la luz apagada, la primera exige algo que falta y da F. La segunda da V porque las señales no están activas juntas. Si solo encontraste FF, cambiá la sirena sin tocar la luz.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
     },
@@ -17,14 +17,14 @@
     {
       "id": "rep-3",
       "tipo": "opcion",
-      "enunciado": "¿Qué columna da $\\neg(A \\lor B)$ en orden VV, VF, FV, FF?",
+      "enunciado": "¿Qué columna da $\\neg A \\lor B$ en orden VV, VF, FV, FF?",
       "opciones": [
-        "F V V V",
-        "F F F V",
-        "V F F F"
+        "F V F F",
+        "V V F V",
+        "V F V V"
       ],
-      "correcta": 1,
-      "explicacion": "La disyunción incluye VV. Al negarla solo queda V cuando las dos entradas son F. La columna F V V V correspondería a negar la conjunción.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+      "correcta": 2,
+      "explicacion": "Negar A deja V en las filas que empiezan con F, y la disyunción suma VV porque B es V. La única fila con F es VF: A verdadera y B falsa. F V F F es $A \\land \\neg B$, justo lo contrario. Guardá esta columna: en la lectura vas a encontrarla otra vez.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
     }
   ]
 }
