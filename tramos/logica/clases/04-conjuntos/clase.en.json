@@ -1,0 +1,85 @@
+{
+  "original": "b9f91c8508c1",
+  "titulo": "Sets of elements",
+  "objetivos": [
+    "Work out the union, intersection, difference and complement of finite sets with a membership table by element.",
+    "Decide whether one set is included in another and point out the element that refutes it or explain how every element was checked.",
+    "Check an equality between sets with a membership table or refute it with a small example.",
+    "Prove an inclusion by following an arbitrary element from one set to the other."
+  ],
+  "saber_antes": [
+    "From Logic 03, recall how to negate a universal and why a universal with an empty antecedent is true.",
+    "From Logic 01 and 02, recall which row makes a conjunction, a disjunction and an arrow false, and why the converse of an arrow doesn’t say the same thing."
+  ],
+  "entender": [
+    "Which elements end up in a union, an intersection and a difference, and why each operation corresponds to a connective.",
+    "Why “A is included in B” is a universal with an arrow: a single element of A outside B refutes it, and the empty set is included in every set."
+  ],
+  "construir": {
+    "que": "A verdict on the lists of a fictional test network: which devices have priority, which are missing from the inventory and which equalities between sets always hold.",
+    "comprobar": "Compare each list with the membership table, device by device, and with the worked solution. Try E \\ (S ∩ C): if you get the same as (E \\ S) ∩ (E \\ C), you negated the conjunction wrong."
+  },
+  "bibliografia": {
+    "slc": {
+      "para_que": "In English. The definitions of set, subset, union, intersection and difference in the readings come from Chapter 1 (§§1.1, 1.2 and 1.4). Problems 1.4, 1.5 and 1.7 in the practice come from there too. The book doesn’t publish its solutions."
+    },
+    "discreta": {
+      "para_que": "In English. In §5.1, practice the notation with Examples 5.1.4 and 5.1.7, which come with their solutions, and with exercises 1 and 8, which the book checks on the spot."
+    },
+    "union-interseccion": {
+      "para_que": "In English, with English subtitles. Sal Khan builds the intersection and the union of two sets of numbers and explains why a repeated element is written only once."
+    },
+    "forallx": {
+      "para_que": "In English. For the review, §23.4 shows how to negate a quantifier and §24.2 explains why a universal with an empty predicate is true."
+    },
+    "algebra-conjuntos": {
+      "para_que": "In Spanish; the English edition is “Algebra of sets.” After the class, compare your membership tables with the article’s distributive and De Morgan laws."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The priority list · 10 min",
+      "texto": "Imagine an office test network. A scanner delivers the list of devices that respond from the internet. The inventory delivers the list of devices that store sensitive data. The manager asks for the priority list, with the devices that appear on both. A colleague proposes merging the two lists into one and crossing out the duplicates. Would you accept his method? Write down how you’d build the priority list and how you’d check that it doesn’t leave out any device or add one too many. Save your answer."
+    },
+    "repaso": {
+      "titulo": "Back to quantifiers, without looking · 5 min"
+    },
+    "apertura": {
+      "titulo": "Two sets of numbers · 3 min",
+      "para_que": "In English, with English subtitles (⚙). From 1:19 to 4:13, write down which elements end up in the intersection and in the union of X and Y, which word Sal Khan associates with each operation and how many times he writes the 3 in the union. Why does he do it that way? If you can’t follow the narration, watch what he writes on screen: the sets between braces are enough to answer. Or read Definitions 1.15 and 1.17 in Sets, Logic, Computation and answer with X = {3, 12, 5, 13} and Y = {14, 15, 6, 3}."
+    },
+    "lectura": {
+      "titulo": "What’s on each list · 6 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "When one list is inside another · 6 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-3": {
+      "titulo": "Decide with two servers · 6 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 4 min"
+    },
+    "practica": {
+      "titulo": "Lists of nodes on paper · 165 min"
+    },
+    "contraste": {
+      "titulo": "Compare your predictions · 10 min"
+    },
+    "error": {
+      "titulo": "Review the workshop report · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Your decision and the evidence · 30 min"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original": "57feb4848e66",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "In the video, Sal Khan builds the union of X = {3, 12, 5, 13} and Y = {14, 15, 6, 3}. How many elements does X ∪ Y have?",
+      "opciones": [
+        "Eight, one for each number that appears on the two lists",
+        "Seven, because the 3 is written only once",
+        "One, because the only number on both lists is the 3"
+      ],
+      "explicacion": "X ∪ Y = {3, 12, 5, 13, 14, 15, 6}. A set is a collection of distinct objects: the number 3 is a single object, even if it shows up on both lists. That’s why it has seven elements and not eight. “One” is the answer for the intersection, X ∩ Y = {3}, the one Sal associates with “and.” He associates the union with “or.”\n\nThe sets are from Sal Khan’s video for Khan Academy, which is only linked. Definitions based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Chapter 1, §1.1 and §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c1-2": {
+      "enunciado": "An imaginary office has two lists. One has 5 devices with remote access and the other, 4 unpatched devices. How many distinct devices are there across the two lists?",
+      "opciones": [
+        "Exactly 9",
+        "Between 4 and 9, depending on how many are on both",
+        "Between 5 and 9, depending on how many are on both"
+      ],
+      "explicacion": "Each device on both lists counts only once: |A ∪ B| = |A| + |B| − |A ∩ B|, as in the reading. If they share none, there are 5 + 4 = 9. If the 4 unpatched devices also have remote access, the union is the list of 5. There can never be fewer than 5, because the first list already has 5 distinct devices. If you chose 9, you added as if no device could be on both lists: the same slip as counting 8 for E ∪ S in the reading, which has 6.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Chapter 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c1-3": {
+      "enunciado": "With U = {a, b, c, d, e, f}, Q = {a, b, c, d} and R = {c, d, e}, write U \\ (Q ∪ R) and U \\ Q. Why is e in one and not in the other?",
+      "respuesta_modelo": "U \\ (Q ∪ R) = {f} and U \\ Q = {e, f}. e isn’t in Q, so it stays in U \\ Q. But it’s in R, so it’s in Q ∪ R and leaves its complement.",
+      "explicacion": "The complement of Q ∪ R keeps the elements of the universe that are in neither of the two: x ∉ Q ∧ x ∉ R. The complement of Q only asks for x ∉ Q. If you wrote {e, f} for U \\ (Q ∪ R), you removed Q and forgot about R. It’s the same as {print, nas} in the reading: the devices that aren’t on either list.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Chapter 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and on Wikipedia contributors, [Algebra of sets](https://en.wikipedia.org/w/index.php?title=Algebra_of_sets&oldid=1391502820), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "original": "764c207fab7a",
+  "original": "7e6bd499a36d",
   "recursos": {
     "forallx": {
       "titulo": "forall x: Calgary (fall 2025)",
@@ -24,6 +24,18 @@
     "cuervos": {
       "titulo": "PHILOSOPHY - Epistemology: The Paradox of the Ravens",
       "por_que": "Compare two ways of saying “all ravens are black” and decide which observation could disprove them."
+    },
+    "slc": {
+      "titulo": "Sets, Logic, Computation (revision 17052d6, November 30, 2026)",
+      "por_que": "In Chapter 1, define set, subset, union, intersection and difference, and prove inclusions by following an arbitrary element."
+    },
+    "union-interseccion": {
+      "titulo": "Intersection and union of sets",
+      "por_que": "Follow how the intersection and the union of two sets of numbers are built and decide what happens to an element that is in both."
+    },
+    "algebra-conjuntos": {
+      "titulo": "Álgebra de conjuntos",
+      "por_que": "Compare your membership tables with the distributive and De Morgan laws for sets."
     }
   }
 }

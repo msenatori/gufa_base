@@ -1,0 +1,46 @@
+{
+  "original": "731c2a6b3345",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Let A = {1, {2}, 3}. Which of these claims is true?",
+      "opciones": [
+        "2 ∈ A",
+        "{2} ⊆ A",
+        "{2} ∈ A"
+      ],
+      "explicacion": "A has three elements: the number 1, the set {2} and the number 3. {2} is one of them, so {2} ∈ A. The number 2 isn’t an element of A: it’s inside an element, which isn’t the same thing. That’s why {2} ⊆ A is false: it would require 2 ∈ A. {{2}} ⊆ A does hold, because the only element of {{2}} is {2}.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Chapter 1, §1.2, Example 1.7, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-2": {
+      "enunciado": "An imaginary cooperative has two mailing lists. One has 12 people, the other 9, and across the two there are 15 distinct people. How many are on both lists?",
+      "opciones": [
+        "6",
+        "3",
+        "21"
+      ],
+      "explicacion": "With |A ∪ B| = |A| + |B| − |A ∩ B| you get 15 = 12 + 9 − |A ∩ B|, so |A ∩ B| = 6. 21 is the sum without subtracting, which would count twice the people on both lists. 3 comes from subtracting 12 − 9, which has nothing to do with the overlap.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Chapter 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-3": {
+      "enunciado": "Imagine a lab whose policy says, “Every server has a backup.” J is the set of servers and K, the set of devices with a backup. Write the policy as an inclusion and with a quantifier. Which set would you work out to list the servers that violate it? What does it have to give for the policy to be met?",
+      "respuesta_modelo": "J ⊆ K, which is ∀x (x ∈ J → x ∈ K). The ones that violate it form J \\ K. The policy is met if J \\ K = ∅.",
+      "explicacion": "The negation of the policy is ∃x (x ∈ J ∧ x ∉ K): some server without a backup. That condition is exactly the membership condition of J \\ K, so the policy fails if and only if J \\ K has some element. K \\ J doesn’t help: it lists the devices with a backup that aren’t servers, which don’t violate anything.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Chapter 1, §1.2 and §1.4, and on P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-4": {
+      "enunciado": "Imagine a club. Everyone on the board is a member. Rocío isn’t a member. What can you claim about Rocío and the board?",
+      "opciones": [
+        "Nothing: the inclusion only talks about the people on the board",
+        "That she isn’t on the board, because if she were, she’d be someone on the board who isn’t a member",
+        "That the rule isn’t met, because you found someone who isn’t a member"
+      ],
+      "explicacion": "The rule is an inclusion, board ⊆ members, that is, “if x is on the board, x is a member.” The arrow fails only with a true antecedent and a false consequent. If Rocío were on the board, she’d be that failure: an element of the board outside the members. Since the rule holds, Rocío isn’t on the board. It’s the contrapositive, “if x isn’t a member, x isn’t on the board,” which says the same as the rule. Don’t confuse it with the converse: knowing that someone is a member tells you nothing, but knowing that they aren’t does. Rocío doesn’t break the rule either: only someone on the board who isn’t a member would.\n\nOur own case based on P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 9](https://forallx.openlogicproject.org/html/Ch9.html), and on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Chapter 1, §1.2, both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-5": {
+      "enunciado": "With N = {2, 4, 6, 8} and Q = {4, 5, 6}, what is (N \\ Q) ∪ (Q \\ N)?",
+      "opciones": [
+        "{4, 6}",
+        "{2, 8}",
+        "{2, 5, 8}"
+      ],
+      "explicacion": "N \\ Q = {2, 8} and Q \\ N = {5}, so the union is {2, 5, 8}: the elements that are in only one of the two sets. {4, 6} is N ∩ Q, exactly what’s left out. {2, 8} is only the first difference: you’re missing the second, which starts from Q.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Chapter 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

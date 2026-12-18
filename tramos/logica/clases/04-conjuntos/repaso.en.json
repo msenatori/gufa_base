@@ -1,0 +1,28 @@
+{
+  "original": "7b2663ba01ca",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Imagine a shelf of five books. Someone claims, “Every book on loan has a record card.” How would you say that the claim fails without using “not every”? What would you have to show?",
+      "respuesta_modelo": "“Some book on loan has no record card,” ∃x (L(x) ∧ ¬R(x)), with L for “is on loan” and R for “has a record card.” It’s enough to show one book on loan without a card.",
+      "explicacion": "The claim is ∀x (L(x) → R(x)). When you negate it, the universal becomes an existential and the arrow is negated with its only failure: true antecedent and false consequent. “No book on loan has a record card” isn’t the negation: with one book on loan with a card and another without one, both sentences fail at the same time.\n\nOur own case based on P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "rep-2": {
+      "enunciado": "Imagine a domain of three sensors, none of them on. O means “is on” and A, “sends an alarm.” What are the values of ∀x (O(x) → A(x)), ∃x (O(x) ∧ A(x)) and ∃x (O(x) → A(x)), in that order?",
+      "opciones": [
+        "T, F, T",
+        "F, F, F",
+        "T, F, F"
+      ],
+      "explicacion": "The universal holds because no sensor triggers the arrow: the predicate O is empty. The existential with a conjunction needs a sensor that is on and sends an alarm, and there isn’t one. The existential with an arrow holds with any sensor that is off, because the arrow gives T for it. If you marked F for the universal, you looked for a sensor that complies instead of one that refutes it.\n\nOur own case based on P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §§24.1–24.2](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "rep-3": {
+      "enunciado": "Imagine a network rule: “If a device is on the guest network, it doesn’t get into the file server.” A device doesn’t get into the file server. What can you conclude?",
+      "opciones": [
+        "That it’s on the guest network, as the rule says",
+        "Nothing about the guest network: that would be the converse",
+        "That the rule isn’t met for that device"
+      ],
+      "explicacion": "The rule is G → ¬A, with G for “is on the guest network” and A for “gets into the server.” Knowing that ¬A is true leaves the arrow at T whether G is true or false. Concluding G would be using the converse, ¬A → G, which is a different rule. A device that doesn’t get in doesn’t violate anything either: the only failure would be a guest device that gets in.\n\nOur own case based on P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

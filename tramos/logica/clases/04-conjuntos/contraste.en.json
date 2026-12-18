@@ -1,0 +1,28 @@
+{
+  "original": "7360c55cbcd9",
+  "preguntas": {
+    "con-1": {
+      "enunciado": "Look back at your block on the ten-node network. What did (A ∩ B) \\ Z give?",
+      "opciones": [
+        "{2}",
+        "{2, 7}",
+        "{1, 9}"
+      ],
+      "explicacion": "A ∩ B = {2, 7}, and node 7 is on the guest network, so it goes. If you got {2, 7}, you worked out the intersection and forgot about Z. {1, 9} is A \\ (B ∪ Z), the other list in the block, which asks for no default password.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Chapter 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "con-2": {
+      "enunciado": "In your verdict, what did E \\ (S ∩ C) and (E \\ S) ∩ (E \\ C) give, in that order?",
+      "opciones": [
+        "{web, vpn, dev} and {dev}",
+        "{dev} in both cases",
+        "{web, vpn, dev} in both cases"
+      ],
+      "explicacion": "S ∩ C = {wiki, db, backup}, so only wiki leaves E, and web, vpn and dev stay. E \\ S = {web, dev} and E \\ C = {vpn, dev} share only dev. Since they differ, claim (iv) doesn’t always hold: to leave S ∩ C it’s enough to be missing from one of the two sets, by De Morgan. If you got them equal, check whether you worked out E \\ (S ∪ C) instead of E \\ (S ∩ C).\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Chapter 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "con-3": {
+      "enunciado": "In your proof of “if A ⊆ B, then A ∪ B = B,” at which step did you use the hypothesis A ⊆ B?",
+      "respuesta_modelo": "When proving A ∪ B ⊆ B, in the case of an x in A ∪ B that is in A: by the hypothesis, it’s also in B.",
+      "explicacion": "The other inclusion, B ⊆ A ∪ B, holds without the hypothesis, because every element of B is in the union. An x in A ∪ B can come from A or from B. If it comes from B, there’s nothing to prove. If it comes from A, the hypothesis takes it to B. If you didn’t separate those two cases, your proof skipped a step.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Chapter 1, Problem 1.4 and Proposition 1.8, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}
