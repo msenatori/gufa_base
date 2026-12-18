@@ -19,7 +19,7 @@ The rows follow the order TT, TF, FT, FF. Each numbered column represents one or
 3. $\neg(S \lor E)$ accepts only an empty plate.
 4. $\neg(S \land E)$ rules out only the meal with both items.
 
-You need TT to distinguish 1 from 2 and FF to distinguish 2 from 4. On those two rows, 3 and 4 still agree. Add TF or FT. Three meals suffice, and each serves an essential purpose. This separates the four orders under consideration. A different rule could disagree only on the meal you left out.
+You need TT to distinguish 1 from 2 and FF to distinguish 2 from 4. On those two rows, 3 and 4 still agree. Add TF or FT. Three meals suffice, and each serves an essential purpose. This separates the four orders under consideration. A different rule could disagree precisely on the meal you left out.
 
 ## A.6 and C.2
 

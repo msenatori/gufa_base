@@ -22,7 +22,7 @@
       "para_que": "In English. Revisit the menu in Chapter 5 and the tables in Chapters 9 and 11. Chapter 12 explains equivalence."
     },
     "circuitos": {
-      "para_que": "In English with Spanish subtitles. Replay the video and use the signals to reconstruct one row of the truth table for NOT or AND."
+      "para_que": "With English and Spanish subtitles. Replay the video and use the signals to reconstruct one row of the truth table for NOT or AND."
     },
     "matematica": {
       "para_que": "In English. In Section 3.3, Equivalence and Validity, compare the notation for two equivalent expressions."
@@ -35,7 +35,7 @@
     },
     "apertura": {
       "titulo": "From input to output · 1 min",
-      "para_que": "In English with Spanish subtitles. Turn them on under ⚙. Which gates would you use to model the order “I don’t want soup and salad together”? From 1:03 to 2:06, follow one signal through NOT and two through AND. Draw the inputs and output for each gate. If the first wire is on, which gate requires you to check a second wire to predict the output?"
+      "para_que": "With English and Spanish subtitles. Turn them on under ⚙. Which gates would you use to model the order “I don’t want soup and salad together”? From 1:03 to 2:06, follow one signal through NOT and two through AND. Draw the inputs and output for each gate. If the first wire is on, which gate requires you to check a second wire to predict the output?"
     },
     "lectura": { "titulo": "What can be true or false? · 6 min" },
     "chequeo-1": { "titulo": "Recall without looking · 4 min" },
