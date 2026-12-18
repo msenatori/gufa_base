@@ -1,0 +1,24 @@
+{
+  "original": "077ff01671f8",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "How many rows does a complete truth table for $P \\lor (P \\land Q)$ need?",
+      "explicacion": "Four. P occurs twice but keeps the same value throughout a row. Each of the two distinct letters has two possible values.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "opciones": [
+        "Eight",
+        "Four",
+        "Two"
+      ]
+    },
+    "c3-2": {
+      "enunciado": "Look back at your comparison of $P \\lor (P \\land Q)$ and $P$. What happens in all four cases, and why?",
+      "explicacion": "When P is true, the first part of the disjunction is enough. When P is false, the second part must also be false. The columns agree in all four rows. A single match would leave other cases open.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 12](https://forallx.openlogicproject.org/html/Ch12.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "respuesta_modelo": "In the order TT, TF, FT, FF, both columns read T, T, F, F. If P is false, the conjunction is false too."
+    },
+    "c3-3": {
+      "enunciado": "A table has rows TT, TF, FT and TF. What would you fix before comparing the final columns?",
+      "explicacion": "FF is missing and TF appears twice. Counting four rows can give you a false sense of certainty when a combination occurs twice.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "respuesta_modelo": "I’d replace one TF with FF and recalculate that row."
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "original": "b34ab18eff2c",
+  "titulo": "Propositions and connectives",
+  "objetivos": [
+    "Tell a proposition apart from a question or a command.",
+    "Use parentheses to express negation, conjunction and disjunction in symbols.",
+    "Compare formulas using complete truth tables and explain each difference."
+  ],
+  "saber_antes": [
+    "This is the first class in the stage. Try telling a question apart from its answer."
+  ],
+  "entender": [
+    "How the meaning of an order changes when you negate one part or the whole combination.",
+    "Why a single row can tell two rules apart and when you need to check every row."
+  ],
+  "construir": {
+    "que": "Truth tables drawn by hand to compare orders and rules with two or three inputs.",
+    "comprobar": "Check your columns against the automatic feedback and the worked solution. Try a row with just one true input to tell “neither” apart from “not both.”"
+  },
+  "bibliografia": {
+    "forallx": {
+      "para_que": "In English. Revisit the menu in Chapter 5 and the tables in Chapters 9 and 11. Chapter 12 explains equivalence."
+    },
+    "circuitos": {
+      "para_que": "In English with Spanish subtitles. Replay the video and use the signals to reconstruct one row of the truth table for NOT or AND."
+    },
+    "matematica": {
+      "para_que": "In English. In Section 3.3, Equivalence and Validity, compare the notation for two equivalent expressions."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "Your first interpretation, on your own · 10 min",
+      "texto": "Imagine a customer orders from a menu and says, “I don’t want soup and salad together.” The kitchen sends out just soup. Would you send it back because it violates the order? Write down how you interpreted “don’t” and what other dish you could use to test that interpretation."
+    },
+    "apertura": {
+      "titulo": "From input to output · 1 min",
+      "para_que": "In English with Spanish subtitles. Turn them on under ⚙. Which gates would you use to model the order “I don’t want soup and salad together”? From 1:03 to 2:06, follow one signal through NOT and two through AND. Draw the inputs and output for each gate. If the first wire is on, which gate requires you to check a second wire to predict the output?"
+    },
+    "lectura": { "titulo": "What can be true or false? · 6 min" },
+    "chequeo-1": { "titulo": "Recall without looking · 4 min" },
+    "lectura-2": { "titulo": "How far does “not” reach? · 6 min" },
+    "chequeo-2": { "titulo": "Recall without looking · 4 min" },
+    "lectura-3": { "titulo": "When one row is enough · 6 min" },
+    "chequeo-3": { "titulo": "Recall without looking · 4 min" },
+    "practica": { "titulo": "From the menu to three inputs · 170 min" },
+    "contraste": { "titulo": "Check your original columns · 10 min" },
+    "error": { "titulo": "Review the report · 20 min" },
+    "final": { "titulo": "New cases to solve on your own · 25 min" },
+    "entrega": { "titulo": "The row that settled the question · 30 min" }
+  }
+}

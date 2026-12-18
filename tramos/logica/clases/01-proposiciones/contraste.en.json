@@ -1,0 +1,35 @@
+{
+  "original": "527d2a4454c1",
+  "preguntas": {
+    "tabla-1": {
+      "enunciado": "Find your original column for $\\neg(A \\lor B)$ in A.6. In the order TT, TF, FT, FF, which sequence matches it? If none match, note the difference and recalculate before choosing.",
+      "explicacion": "F F F T. The disjunction is true in the first three rows. Invert its value as the last step. F T T T is what you get when you negate a conjunction. Check row TF first.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "opciones": [
+        "F T T T",
+        "T F F F",
+        "F F F T",
+        "F T T F"
+      ]
+    },
+    "tabla-2": {
+      "enunciado": "In C.2, what should the full column look like after you negate the expression in brackets? Use TT, TF, FT, FF.",
+      "explicacion": "F F F T. In TF and FT the conjunction is false, but the inner “or” is still true, making the entire expression in brackets true. Only then do you invert the result.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "opciones": [
+        "F F F T",
+        "F T T T",
+        "T T T F",
+        "T F F T"
+      ]
+    },
+    "tabla-3": {
+      "enunciado": "In B.3, with rows TTT, TTF, TFT, TFF, FTT, FTF, FFT, FFF, where do the two final columns differ?",
+      "explicacion": "TTF and TFF. In both rows A is true and C is false. The first formula requires C at the last step. In the second, A alone is enough. If B changed your answer, underline the last connective you evaluate in each formula.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "opciones": [
+        "TTF and FTF",
+        "TTF and TFF",
+        "TFT and TFF",
+        "FTT and FFT"
+      ]
+    }
+  }
+}

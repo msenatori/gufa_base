@@ -1,0 +1,28 @@
+{
+  "original": "3e49a9eb1c4a",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Imagine a game with a red token and a blue token. One rule lets you play at least one token, including both. Another allows exactly one. Which move gets different verdicts?",
+      "explicacion": "Playing both tokens satisfies the first rule and breaks the second. Both rules reject a move with no tokens and accept the blue token alone. The difference lies in what each reading of “or” allows.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "opciones": [
+        "Play only the blue token",
+        "Play neither token",
+        "Play both tokens"
+      ]
+    },
+    "c2-2": {
+      "enunciado": "Go back to the salad-only order. What does the branch that passes through NOT output? What does the final gate output?",
+      "explicacion": "The NOT branch accepts the dish because the two items aren’t served together. The other branch accepts it because it includes salad. If your final answer was F, check whether you combined the inputs before inverting the result.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "respuesta_modelo": "Both outputs are T. The conjunction gives F before you invert it, and the disjunction gives T."
+    },
+    "c2-3": {
+      "enunciado": "What does $\\neg S \\land E$ mean on our imaginary menu?",
+      "explicacion": "Salad only. E is required and S is ruled out. Negating the entire combination would also allow an empty plate or just soup.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "opciones": [
+        "Neither item",
+        "Salad only",
+        "Anything except both together"
+      ]
+    }
+  }
+}
