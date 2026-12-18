@@ -2,12 +2,12 @@
   "original": "466c09838e15",
   "preguntas": {
     "final-1": {
-      "enunciado": "Imagine a system that accepts files containing text or audio or both, but rejects any file containing an image. Let T, A and I stand for the presence of text, audio and images respectively. Which rule fits?",
+      "enunciado": "Imagine a system that accepts files containing text or audio or both, but rejects any file containing an image. Let X, A and I stand for the presence of text, audio and images respectively. Which rule fits?",
       "explicacion": "The restriction on images applies to the whole combination. The first rule lets a file with text and an image through. The second rejects a text-only file that should pass.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
       "opciones": [
-        "T ∨ (A ∧ ¬I)",
-        "(T ∧ A) ∧ ¬I",
-        "(T ∨ A) ∧ ¬I"
+        "X ∨ (A ∧ ¬I)",
+        "(X ∧ A) ∧ ¬I",
+        "(X ∨ A) ∧ ¬I"
       ]
     },
     "final-2": {
