@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "con-1",
+      "tipo": "opcion",
+      "enunciado": "Revisá tu registro de Jean. ¿Qué oración del libro podría fallar si está en Lyon, Francia, fuera de París?",
+      "opciones": [
+        "Solo la 26",
+        "Solo la 25",
+        "La 25 y la 26"
+      ],
+      "correcta": 0,
+      "explicacion": "En la 26 estar en Francia exige estar en París. El caso de Lyon la refuta. En la 25 se parte de estar en París, así que el antecedente es falso.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "con-2",
+      "tipo": "opcion",
+      "enunciado": "Para $[(A \\land B) \\land C] \\to B$, ¿qué daba tu columna final en VVV, VVF, VFV, VFF, FVV, FVF, FFV, FFF?",
+      "opciones": [
+        "V F F F F F F F",
+        "V V F F V V F F",
+        "V V V V V V V V"
+      ],
+      "correcta": 2,
+      "explicacion": "Solo en VVV se activa la exigencia y ahí B ya vale V. Las otras columnas propuestas copian el antecedente o el consecuente.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "con-3",
+      "tipo": "abierta",
+      "enunciado": "En tu última tabla, ¿qué filas separaron las dos agrupaciones y por qué?",
+      "respuesta_modelo": "Las diferencias están en FVF y FFF.",
+      "explicacion": "Con A falsa la flecha exterior de la segunda da V. En la primera, la interior da V y la exterior falla si C es falsa. Con A verdadera las dos expresiones se reducen a la misma flecha de B a C.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    }
+  ]
+}

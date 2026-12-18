@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "En la compuerta AND de dos cables del video, ves la salida encendida. ¿Qué entradas son compatibles?",
+      "opciones": [
+        "Solo las dos encendidas",
+        "Solo una encendida",
+        "Una o dos encendidas"
+      ],
+      "correcta": 0,
+      "explicacion": "AND exige dos señales encendidas. Con una sola, la salida queda apagada. Aceptar una o dos sería usar OR.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Café ficticio. «Si pedís el menú, te damos fruta». ¿Qué bandeja desmiente el anuncio?",
+      "opciones": [
+        "Sin menú y con fruta",
+        "Sin menú y sin fruta",
+        "Con menú y sin fruta"
+      ],
+      "correcta": 2,
+      "explicacion": "El menú activa la promesa y falta la fruta. Dar fruta a alguien más sería incompatible con reservarla exclusivamente para el menú, algo que el anuncio no exige.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "En el mismo café ficticio, una bandeja sin menú ni fruta da V para la promesa. ¿Qué podés concluir sobre las bandejas con menú?",
+      "respuesta_modelo": "Todavía nada. La bandeja observada tiene antecedente falso.",
+      "explicacion": "FF da V para esa bandeja. Para saber si hubo incumplimiento entre quienes pidieron menú hay que revisar si alguno quedó sin fruta.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    }
+  ]
+}

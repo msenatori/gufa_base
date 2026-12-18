@@ -1,0 +1,54 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Feria ficticia. Un puesto acepta $\\neg(P \\land Q)$ y otro $\\neg P \\land \\neg Q$. P y Q indican dos cupones. ¿Qué presentación separa los puestos?",
+      "opciones": [
+        "Los dos cupones",
+        "Solo el cupón Q",
+        "Ningún cupón"
+      ],
+      "correcta": 1,
+      "explicacion": "Con Q solo, el primer puesto acepta porque falta P. El segundo rechaza porque exige que falten ambos. Con dos rechazan y con ninguno aceptan.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Cine ficticio. «Se habilita la sala solo si terminó la limpieza o llegó el relevo». ¿Qué registro desmiente la regla?",
+      "opciones": [
+        "Sala cerrada, limpieza terminada y relevo ausente",
+        "Sala habilitada, limpieza pendiente y relevo presente",
+        "Sala habilitada, limpieza pendiente y relevo ausente"
+      ],
+      "correcta": 2,
+      "explicacion": "Habilitar exige al menos una de las dos condiciones. El relevo solo ya sirve. La sala cerrada no activa la exigencia.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "final-3",
+      "tipo": "abierta",
+      "enunciado": "¿Qué filas ABC hacen falsa $A \\to \\neg(B \\land C)$? Justificá que no falta ninguna.",
+      "respuesta_modelo": "Solo VVV. A debe valer V y la conjunción también para que su negación dé F.",
+      "explicacion": "Si apagás A, deja de cumplirse el antecedente. Si apagás B o C, el consecuente se vuelve verdadero. Cada letra queda determinada.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "Archivo ficticio. «Si el sobre está sellado, lleva fecha». Suponé que se cumple. Encontrás un sobre sin fecha. ¿Qué podés deducir?",
+      "opciones": [
+        "Está sin sellar",
+        "Está sellado",
+        "Puede estar de las dos formas"
+      ],
+      "correcta": 0,
+      "explicacion": "Si estuviera sellado y sin fecha sería un contraejemplo. Como la regla se cumple, esa posibilidad queda descartada. Ver una fecha, en cambio, dejaría abiertas las dos posibilidades.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "final-5",
+      "tipo": "abierta",
+      "enunciado": "Una persona asegura que $(M \\lor N) \\to M$ y $M \\to (M \\lor N)$ siempre coinciden. ¿Qué le mostrarías? ¿Puede fallar la segunda?",
+      "respuesta_modelo": "En FV la primera da F y la segunda V. La segunda nunca falla.",
+      "explicacion": "Con N sola la disyunción es verdadera y falta M. En la otra dirección, cuando M vale V ya alcanza para que la disyunción sea verdadera. La única forma de refutarla queda descartada.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    }
+  ]
+}

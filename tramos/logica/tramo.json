@@ -35,6 +35,7 @@
     {
       "numero": 2,
       "titulo": "Implicaciones y contraejemplos",
+      "carpeta": "02-implicaciones",
       "practica": "Identificar el antecedente y el consecuente de un condicional en la parte II de forall x: Calgary en inglés y buscar una asignación que haga falsa la implicación."
     },
     {
