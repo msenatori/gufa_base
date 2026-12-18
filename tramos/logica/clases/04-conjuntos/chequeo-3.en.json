@@ -1,0 +1,28 @@
+{
+  "original": "5a2730288cdb",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "For the fictional servers north and south, what are G \\ H and H \\ G, in that order?",
+      "opciones": [
+        "{22, 3306} and {8080}",
+        "{8080} and {22, 3306}",
+        "{22, 3306, 8080} in both cases"
+      ],
+      "explicacion": "G \\ H keeps the ports on north that south doesn’t have open: 22 and 3306. H \\ G, the ones on south that north doesn’t have: 8080. 80 and 443 aren’t in either difference, because they’re in both. If you marked the second option, you reversed the order. If you marked the third, you merged the two differences into one.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Chapter 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c3-2": {
+      "enunciado": "Does H ⊆ G hold? Which port decides it? And if south closes 8080?",
+      "respuesta_modelo": "It doesn’t hold: 8080 is in H and not in G. If south closes it, H = {80, 443} and H ⊆ G holds, because I checked both ports and both are in G.",
+      "explicacion": "A single element of H outside G refutes the inclusion, and 8080 is one. Without it, to claim the inclusion you have to check every element of H, and there are two. G ⊆ H is still false in both cases, because of 22 or 3306. Inclusion doesn’t depend on the sets having the same size.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Chapter 1, §1.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c3-3": {
+      "enunciado": "How many elements does G ∪ H have?",
+      "opciones": [
+        "7",
+        "5",
+        "2"
+      ],
+      "explicacion": "G ∪ H = {22, 80, 443, 3306, 8080}. G has 4 ports and H has 3, but 80 and 443 are in both and count once: 4 + 3 − 2 = 5. 7 is the sum without subtracting the repeated ones. 2 is the number of elements in the intersection.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Chapter 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}
