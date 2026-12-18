@@ -53,10 +53,10 @@
     {
       "id": "apertura",
       "tipo": "recurso",
-      "titulo": "De la entrada a la salida · 5 min",
+      "titulo": "De la entrada a la salida · 1 min",
       "ref": "circuitos",
-      "desde": "0:00",
-      "hasta": "4:44",
+      "desde": "1:03",
+      "hasta": "2:06",
       "para_que": "En inglés, con subtítulos en español. Activalos en ⚙. ¿Con qué compuertas armarías el pedido «No quiero sopa y ensalada juntas»? Del 1:03 al 2:06, seguí una señal en NOT y dos en AND. Dibujá las entradas y la salida en cada caso. ¿En cuál necesitás saber qué pasa en un segundo cable para predecir el resultado cuando el primero está encendido?"
     },
     {
