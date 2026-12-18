@@ -33,10 +33,15 @@
     },
     {
       "id": "final-4",
-      "tipo": "abierta",
-      "enunciado": "Oficina ficticia. Todavía no se contrató a nadie para el turno noche. Una persona afirma «Todas las personas del turno noche tienen llave». Otra afirma «Alguna persona del turno noche tiene llave». ¿Qué valor tiene cada afirmación y por qué?",
-      "respuesta_modelo": "La primera es verdadera porque nadie activa la exigencia. La segunda es falsa porque no hay testigo.",
-      "explicacion": "La primera es ∀x (N(x) → L(x)) con el predicado N vacío: cada flecha tiene antecedente falso. La segunda es ∃x (N(x) ∧ L(x)) y necesita a alguien del turno noche. Que la primera sea verdadera no asegura que la segunda lo sea.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §24.2](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+      "tipo": "opcion",
+      "enunciado": "Taller ficticio con dos máquinas, a y b. D(x) significa que x está dañada y R(x), que x está en reparación. Solo b está dañada y ninguna está en reparación. Alguien dice que ∃x D(x) → R(a) y ∃x (D(x) → R(a)) dicen lo mismo. ¿Qué afirmación es correcta en este taller?",
+      "opciones": [
+        "Solo la segunda es verdadera, y a es su testigo",
+        "Las dos son falsas, porque b está dañada y a no está en reparación",
+        "Las dos son verdaderas, porque a no está dañada"
+      ],
+      "correcta": 0,
+      "explicacion": "En ∃x D(x) → R(a) manda la flecha y el existencial es solo su antecedente. b lo hace verdadero y R(a) es falsa, así que la flecha da F. En ∃x (D(x) → R(a)) manda el existencial, y alcanza con un objeto para el que la flecha dé V: a no está dañada, así que es testigo. Si marcaste que las dos son falsas, calculaste la segunda como si fuera la primera. Si marcaste que las dos son verdaderas, calculaste la primera objeto por objeto. Los paréntesis deciden qué abarca el cuantificador.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §24.5](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
     },
     {
       "id": "final-5",

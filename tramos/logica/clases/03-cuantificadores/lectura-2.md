@@ -6,15 +6,11 @@ Volvé al laboratorio ficticio del bloque anterior. El informe afirmaba ∀x (C(
 
 Usá la conjunción larga. La original pide que se cumplan las cinco flechas. Para que no se cumpla alcanza con que falle una, cualquiera. «Falla al menos una» es un existencial. El signo ≡ indica que dos expresiones dan lo mismo en cualquier cuadro.
 
-$$
-\neg\forall x\,(C(x) \to K(x)) \;\equiv\; \exists x\,\neg(C(x) \to K(x))
-$$
+¬∀x (C(x) → K(x)) ≡ ∃x ¬(C(x) → K(x))
 
 En la clase 02 viste cuándo falla una flecha: antecedente verdadero y consecuente falso. Entonces la negación queda así.
 
-$$
-\exists x\,(C(x) \land \neg K(x))
-$$
+∃x (C(x) ∧ ¬K(x))
 
 En palabras, «alguna notebook cifrada no pide contraseña». En el cuadro, la notebook e es testigo: la negación da V justo donde la original daba F.
 
@@ -24,11 +20,8 @@ En palabras, «alguna notebook cifrada no pide contraseña». En el cuadro, la n
 
 Con cualquier predicado P valen estas dos reglas. La negación pasa adentro y el cuantificador cambia de tipo.
 
-$$
-\neg\forall x\,P(x) \equiv \exists x\,\neg P(x)
-\qquad
-\neg\exists x\,P(x) \equiv \forall x\,\neg P(x)
-$$
+- ¬∀x P(x) ≡ ∃x ¬P(x)
+- ¬∃x P(x) ≡ ∀x ¬P(x)
 
 Seguí el diagrama con la negación del informe antes de completar el caso de abajo.
 

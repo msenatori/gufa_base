@@ -21,9 +21,9 @@ Simbolizá cada oración. Conservamos la numeración del libro.
 5. Cualquier animal que vive en el zoológico es un mono o un caimán.
 6. Hay reptiles que no son caimanes.
 7. Si algún animal es un reptil, Amos es un reptil.
-8. Si algún animal es un caimán, ese animal es un reptil.
+8. Si un animal cualquiera es un caimán, ese animal es un reptil.
 
-Escribí la negación de 4, 5 y 6 en palabras y en símbolos, con la negación pegada a los predicados. Las oraciones 7 y 8 empiezan casi igual. Explicá por qué en una el cuantificador queda dentro del antecedente de la flecha y en la otra abarca la flecha entera.
+Escribí la negación de 4, 5 y 6 en palabras y en símbolos, con la negación pegada a los predicados. Las oraciones 7 y 8 tienen la misma forma, «si…, …». Explicá por qué en una el cuantificador queda dentro del antecedente de la flecha y en la otra abarca la flecha entera.
 
 Contrastá tus fórmulas con la [solución del ejercicio C del capítulo 24](https://forallx.openlogicproject.org/html/A24.html). El libro escribe R donde acá va E.
 
@@ -58,7 +58,7 @@ Para cada par, construí una interpretación en la que una oración sea verdader
 
 Por último, mostrá con una interpretación que de ∀x (A(x) → B(x)) no se sigue ∃x B(x). Tiene que hacer verdadera la primera y falsa la segunda. ¿Qué tienen en común tus cuatro interpretaciones?
 
-Contrastá con la [solución del capítulo 33](https://forallx.openlogicproject.org/html/A33.html), ejercicios B.5 a B.7 y D.1. El libro nombra los objetos 0, 1… y deja en blanco el predicado que no es verdadero de nada.
+Contrastá los tres pares con la [solución del capítulo 33](https://forallx.openlogicproject.org/html/A33.html), ejercicios B.5 a B.7. El libro nombra los objetos 0, 1… y deja en blanco el predicado que no es verdadero de nada. El libro no resuelve el ejercicio D.1, del que sale la última interpretación: comprobala calculando las dos oraciones en tu dominio.
 
 **Para retomar**, guardá las cuatro interpretaciones. Al volver, cambiá un dato de la primera para que las dos oraciones den el mismo valor.
 
@@ -86,4 +86,4 @@ Redactá un dictamen para la responsable de sistemas. Tiene que decir qué borra
 
 **Para retomar**, guardá el dictamen y las predicciones de los cuatro bloques. Transcribí tus resultados en la entrega de práctica. Después de comparar, marcá la primera diferencia y rehacé ese valor. Si todo coincide, cambiá una sola celda del cuadro para que la política deje de cumplirse y justificá cuál elegiste.
 
-> **Fuentes de los cuatro bloques.** Adaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 24, ejercicio C.3–8](https://forallx.openlogicproject.org/html/Ch24.html), [cap. 31, ejercicio B](https://forallx.openlogicproject.org/html/Ch31.html) y [cap. 33, ejercicios B.5–7 y D.1](https://forallx.openlogicproject.org/html/Ch33.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Traducción, cambio de R por E, selección de oraciones, negaciones, cuarta persona y caso ficticio de las cuentas.
+> **Fuentes de los cuatro bloques.** Adaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 24, ejercicio C.3–8](https://forallx.openlogicproject.org/html/Ch24.html), [cap. 31, ejercicio B](https://forallx.openlogicproject.org/html/Ch31.html) y [cap. 33, ejercicios B.5–7 y D.1](https://forallx.openlogicproject.org/html/Ch33.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Traducción, cambio de R por E, oración 8 reformulada para que se lea como universal en castellano, selección de oraciones, negaciones, cuarta persona y caso ficticio de las cuentas.

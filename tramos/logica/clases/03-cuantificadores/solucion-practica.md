@@ -17,7 +17,7 @@ Las negaciones:
 - De 5: ∃x (Z(x) ∧ ¬M(x) ∧ ¬A(x)), «algún animal del zoológico no es mono ni caimán». Lo que se niega es una disyunción, así que fallan las dos partes.
 - De 6: ∀x (E(x) → A(x)), «todo reptil es un caimán». La negación de E(x) ∧ ¬A(x) es la flecha cuya única falla describe.
 
-En la 7, «algún» significa «al menos uno», y la conclusión habla de Amos, que tiene nombre. Por eso el existencial es solo el antecedente. En la 8, «ese animal» vuelve sobre el animal del antecedente. La variable tiene que alcanzar al consecuente, y el cuantificador abarca la flecha. Leída así, la 8 dice lo mismo que la 4.
+En la 7, «algún» significa «al menos uno», y la conclusión habla de Amos, que tiene nombre. Por eso el existencial es solo el antecedente. En la 8, «un animal cualquiera» habla de cada animal, y «ese animal» vuelve sobre él. La variable tiene que alcanzar al consecuente, y el cuantificador abarca la flecha. Leída así, la 8 dice lo mismo que la 4.
 
 ## Tres personas, seis oraciones
 
@@ -53,7 +53,7 @@ La cuarta persona tiene que carecer de H y de M. Es el contraejemplo de la 11 y 
 | 3 | {0} | P y Q no son verdaderos de nada | La primera V, la segunda F |
 | D.1 | {0} | A y B no son verdaderos de nada | La premisa V, la conclusión F |
 
-En el par 2 da igual lo que hagas con Q. El libro usa Q verdadero de 0 en los pares 2 y 3, y también funciona. En las cuatro interpretaciones el predicado del antecedente queda vacío. Así el universal con flecha se cumple sin que nadie cumpla nada, y el existencial con flecha se cumple con un objeto que queda afuera del antecedente. Un solo objeto alcanza siempre.
+En el par 2 da igual lo que hagas con Q. El libro usa Q verdadero de 0 en los pares 2 y 3, y también funciona. En las cuatro interpretaciones el predicado del antecedente queda vacío. Así el universal con flecha se cumple sin que nadie cumpla nada, y el existencial con flecha se cumple con un objeto que queda afuera del antecedente. En estos cuatro casos alcanza un solo objeto.
 
 ## Un dictamen sobre la política de cuentas
 
@@ -78,4 +78,4 @@ Si se dan de baja todas las administradoras, el antecedente queda vacío y la po
 
 Para que deje de cumplirse alcanza con cambiar una celda. Podés reactivar a bruno, dejar a ana o a eli sin segundo factor, o hacer administradora a ceci.
 
-> **Fuente de la resolución.** Resolución propia de las adaptaciones de [forall x: Calgary, cap. 24](https://forallx.openlogicproject.org/html/Ch24.html), [cap. 31](https://forallx.openlogicproject.org/html/Ch31.html) y [cap. 33](https://forallx.openlogicproject.org/html/Ch33.html), de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cotejada con las soluciones del libro. Se agregaron cuadros por objeto, negaciones y el dictamen del caso ficticio.
+> **Fuente de la resolución.** Resolución propia de las adaptaciones de [forall x: Calgary, cap. 24](https://forallx.openlogicproject.org/html/Ch24.html), [cap. 31](https://forallx.openlogicproject.org/html/Ch31.html) y [cap. 33](https://forallx.openlogicproject.org/html/Ch33.html), de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se cotejó con las soluciones del libro, salvo la interpretación de D.1, que el libro no resuelve. Se agregaron cuadros por objeto, negaciones y el dictamen del caso ficticio.

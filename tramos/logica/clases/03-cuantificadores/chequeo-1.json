@@ -29,7 +29,7 @@
       "tipo": "abierta",
       "enunciado": "Depósito ficticio con cinco cajas. ¿Cuántas cajas tenés que mostrar como mínimo para probar que «alguna caja está abierta» es verdadera? ¿Y para probar que es falsa?",
       "respuesta_modelo": "Para la verdadera, una caja abierta. Para la falsa, las cinco cerradas.",
-      "explicacion": "El existencial se prueba con un testigo. Para refutarlo no hay atajo: tenés que descartar todos los objetos, porque cualquier caja sin revisar podría ser el testigo. Con el universal pasa al revés. Un contraejemplo lo refuta, y para probarlo hay que revisar todo el dominio.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 23](https://forallx.openlogicproject.org/html/Ch23.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+      "explicacion": "El existencial se prueba con un testigo. Para refutarlo no hay atajo: tenés que descartar todos los objetos, porque cualquier caja sin revisar podría ser el testigo. Con el universal pasa al revés. Un contraejemplo lo refuta, y para probarlo hay que revisar todo el dominio.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §31.3](https://forallx.openlogicproject.org/html/Ch31.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
     }
   ]
 }
