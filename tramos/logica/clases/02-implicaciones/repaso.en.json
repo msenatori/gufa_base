@@ -1,0 +1,24 @@
+{
+  "original": "425d7664df8d",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Imagine a control panel where S means the siren sounds and L means the light comes on. In which states do $\\neg S \\land L$ and $\\neg(S \\land L)$ give different results? Explain why there are no others.",
+      "respuesta_modelo": "In the order S, L, they are TF and FF. With L true, both expressions reduce to $\\neg S$.",
+      "explicacion": "With the light off, the first expression requires something that’s missing and gives F. The second gives T because the two signals aren’t on together. If you only found FF, change the siren without touching the light.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "rep-2": {
+      "enunciado": "Imagine a test of two rules with three inputs. Their outputs agreed for TTT, TTF, TFT, TFF, FTT, FTF, FTF and FFF. Is that enough to say they’re equivalent? What would you test next?",
+      "respuesta_modelo": "FFT is missing and FTF was repeated. I’d test FFT.",
+      "explicacion": "There are eight trials but only seven distinct combinations. If the outputs also agree in FFT, you’ve covered all eight. If they differ, that row tells the rules apart.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "rep-3": {
+      "enunciado": "What column does $\\neg A \\lor B$ give in the order TT, TF, FT, FF?",
+      "opciones": [
+        "F T F F",
+        "T T F T",
+        "T F T T"
+      ],
+      "explicacion": "Negating A gives T in the rows that start with F, and the disjunction adds TT because B is T. The only row with F is TF: A true and B false. F T F F is $A \\land \\neg B$, the exact opposite. Keep this column in mind: you’ll meet it again in the reading.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "original": "769f608a4b6a",
+  "titulo": "Implications and counterexamples",
+  "objetivos": [
+    "Identify the antecedent and the consequent in sentences with “if” and “only if.”",
+    "Build an assignment that makes a conditional false, or explain why none exists.",
+    "Tell a rule apart from its converse and from its negation."
+  ],
+  "saber_antes": [
+    "From Logic 01, recall how to negate an expression and how to build a complete table with two or three inputs."
+  ],
+  "entender": [
+    "Which observation disproves a promise and why swapping its two parts can change the verdict.",
+    "When a single row is enough to refute a rule and how to show that no row can refute it."
+  ],
+  "construir": {
+    "que": "A report with tables and counterexamples for two rules that differ only in their parentheses.",
+    "comprobar": "Compare your columns with the worked solution and the automatic feedback. Try a row with all three inputs false to catch whether you evaluated the wrong arrow first."
+  },
+  "bibliografia": {
+    "forallx": {
+      "para_que": "In English. Identify the parts of the conditional in §5.4 and check your tables against Chapters 9, 11 and 12."
+    },
+    "circuitos": {
+      "para_que": "With English and Spanish subtitles. Work out which inputs are compatible with an AND output that is on."
+    },
+    "matematica": {
+      "para_que": "In English. In §1.5, Proving an Implication, compare two ways of proving a conditional."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "A complaint at the box office · 10 min",
+      "texto": "Imagine a festival whose sign promises, “If you buy in advance, you get a poster.” Someone who bought a ticket at the door shows their poster and claims the festival broke its promise. Would you accept the complaint on those grounds? Write down which receipt and which handover you’d look for to change your decision. Save your answer."
+    },
+    "repaso": { "titulo": "Back to the panel, without looking · 5 min" },
+    "apertura": {
+      "titulo": "Follow the signal along the wires · 2 min",
+      "para_que": "With English and Spanish subtitles (⚙). Go back to the video from class 01 with a new question. From 0:06 to 2:06, follow how a signal travels. When you reach AND, cover the output and draw what you expect to see if only one input is on. Then cover the inputs. If you see the output on, what can you work out?"
+    },
+    "lectura": { "titulo": "What does the arrow promise? · 6 min" },
+    "chequeo-1": { "titulo": "Recall without looking · 5 min" },
+    "lectura-2": { "titulo": "What changes when you turn it around? · 6 min" },
+    "chequeo-2": { "titulo": "Recall without looking · 5 min" },
+    "lectura-3": { "titulo": "How to look for a failure · 6 min" },
+    "chequeo-3": { "titulo": "Recall without looking · 5 min" },
+    "practica": { "titulo": "Testing on paper · 165 min" },
+    "contraste": { "titulo": "Check your predictions · 10 min" },
+    "error": { "titulo": "Review the verdict · 20 min" },
+    "final": { "titulo": "New cases to solve on your own · 25 min" },
+    "entrega": { "titulo": "Your decision and the evidence for it · 30 min" }
+  }
+}

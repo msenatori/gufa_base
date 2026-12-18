@@ -1,0 +1,28 @@
+{
+  "original": "e5c0bc1fb8f6",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Imagine a library rule: “You can borrow the book only if you show your library card.” Which case breaks the rule?",
+      "opciones": [
+        "You show your card and don’t borrow",
+        "You borrow and don’t show your card",
+        "You neither borrow nor show your card"
+      ],
+      "explicacion": "Showing the card is a requirement for borrowing. You can show it and decide to leave the book. Borrowing without showing it violates the requirement.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "c2-2": {
+      "enunciado": "Finish the claim ticket case from the imaginary repair shop. Why does the row FT tell the two arrows apart?",
+      "respuesta_modelo": "With no ticket and the part handed over, the first gives T and the converse gives F.",
+      "explicacion": "The first requires handing over the part when there’s a ticket. The converse requires a ticket when the part is handed over, which is exactly what’s missing in FT.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    },
+    "c2-3": {
+      "enunciado": "What does the negation of $A \\to B$ express?",
+      "opciones": [
+        "B holds and A is missing",
+        "Both A and B are missing",
+        "A holds and B is missing"
+      ],
+      "explicacion": "The negation is T only where the arrow fails, in TF. In FT the converse fails, and in FF both arrows give T.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question."
+    }
+  }
+}
