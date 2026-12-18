@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "enunciado": "En un diálogo ficticio, ¿qué frase puede ser falsa aunque nadie vea el tablero?",
+      "tipo": "opcion",
+      "opciones": [
+        "¿Se apagó la luz?",
+        "La luz está apagada.",
+        "Apagá la luz ahora."
+      ],
+      "correcta": 1,
+      "explicacion": "La afirmación sería falsa con la luz encendida. Tapar el tablero cambia lo que sabés. La pregunta pide un dato y la orden pide una acción.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 1](https://forallx.openlogicproject.org/html/Ch1.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    },
+    {
+      "id": "c1-2",
+      "enunciado": "Recuperá tu dibujo del video. Con la primera entrada encendida, ¿en qué circuito necesitás consultar otra entrada para decidir la salida?",
+      "tipo": "opcion",
+      "opciones": [
+        "En AND solamente",
+        "En NOT solamente",
+        "En ambos circuitos"
+      ],
+      "correcta": 0,
+      "explicacion": "AND da V con dos V y F con V y F. NOT ya tiene todo lo necesario para invertir su única entrada. Si dudaste, seguí los cables desde la entrada hasta la salida.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    },
+    {
+      "id": "c1-3",
+      "enunciado": "En el tablero ficticio, A y B están apagadas. ¿Qué valor tienen $\\neg A$ y $A \\land B$? Explicá una de las salidas.",
+      "tipo": "abierta",
+      "respuesta_modelo": "La primera da V y la segunda F. AND exige dos entradas encendidas.",
+      "explicacion": "NOT invierte F y entrega V. AND entrega F porque faltan las dos V. Que las entradas coincidan no basta para AND.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "enunciado": "En un juego ficticio se admite al menos una ficha entre roja y azul, incluso las dos. Otra regla admite exactamente una. ¿Qué jugada recibe decisiones diferentes?",
+      "tipo": "opcion",
+      "opciones": [
+        "Presentar solo la azul",
+        "Presentar ninguna ficha",
+        "Presentar ambas fichas"
+      ],
+      "correcta": 2,
+      "explicacion": "Ambas fichas cumplen la primera regla y violan la segunda. Con ninguna, las dos rechazan. Con solo la azul, las dos aceptan. La diferencia está en qué permite cada «o».\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    },
+    {
+      "id": "c2-2",
+      "enunciado": "Retomá el plato ficticio con solo ensalada. ¿Qué sale de la rama que pasa por NO y qué entrega la combinación final?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Salen V y V. La conjunción da F antes de invertirla y la disyunción da V.",
+      "explicacion": "La rama con NO acepta porque no están las dos cosas juntas. La otra acepta porque hay ensalada. Si obtuviste F al final, fijate si combinaste antes de invertir.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    },
+    {
+      "id": "c2-3",
+      "enunciado": "¿Qué describe $\\neg S \\land E$ en el menú ficticio?",
+      "tipo": "opcion",
+      "opciones": [
+        "Ninguna de las dos",
+        "Solo la ensalada",
+        "Cualquiera salvo las dos"
+      ],
+      "correcta": 1,
+      "explicacion": "Solo ensalada. Se exige E y se descarta S. Negar la combinación completa permitiría también el plato vacío y el de solo sopa.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    }
+  ]
+}

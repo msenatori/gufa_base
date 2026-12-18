@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "enunciado": "¿Cuántas filas necesita una tabla completa para $P \\lor (P \\land Q)$?",
+      "tipo": "opcion",
+      "opciones": [
+        "Ocho",
+        "Cuatro",
+        "Dos"
+      ],
+      "correcta": 1,
+      "explicacion": "Cuatro. P aparece dos veces pero conserva su valor. Dos letras distintas dan dos elecciones cada una.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    },
+    {
+      "id": "c3-2",
+      "enunciado": "Retomá tu comparación de $P \\lor (P \\land Q)$ con $P$. ¿Qué pasa en los cuatro casos y por qué?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Ambas columnas dan V, V, F, F en orden VV, VF, FV, FF. Si P es falsa, la conjunción también lo es.",
+      "explicacion": "Con P verdadera alcanza la primera parte de la disyunción. Con P falsa la segunda parte tampoco puede salvarla. La coincidencia cubre las cuatro filas. Una sola coincidencia dejaría casos abiertos.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 12](https://forallx.openlogicproject.org/html/Ch12.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    },
+    {
+      "id": "c3-3",
+      "enunciado": "Una tabla tiene filas VV, VF, FV y VF. ¿Qué arreglarías antes de comparar las columnas finales?",
+      "tipo": "abierta",
+      "respuesta_modelo": "Cambiaría una VF por FF y recalcularía esa fila.",
+      "explicacion": "Falta FF y sobra una VF. Contar cuatro filas da una falsa seguridad si una combinación está repetida.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    }
+  ]
+}

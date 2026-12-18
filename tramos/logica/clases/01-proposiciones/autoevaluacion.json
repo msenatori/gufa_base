@@ -1,0 +1,49 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "enunciado": "Un archivo ficticio admite texto o audio, incluso ambos, pero se excluyen los archivos con imagen. Usá T, A e I para la presencia de cada formato. ¿Qué regla corresponde?",
+      "tipo": "opcion",
+      "opciones": [
+        "T ∨ (A ∧ ¬I)",
+        "(T ∧ A) ∧ ¬I",
+        "(T ∨ A) ∧ ¬I"
+      ],
+      "correcta": 2,
+      "explicacion": "La exclusión se aplica a la combinación entera. Con texto e imagen la primera regla deja pasar el archivo. La segunda rechaza un archivo de solo texto que debería admitir.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    },
+    {
+      "id": "final-2",
+      "enunciado": "En una prueba ficticia, las entradas A y B cambian de estado varias veces. La única nota dice «La entrada está encendida». ¿Qué le falta para saber qué comprobar? Reescribila y explicá si podrías asignarle una letra aunque se haya perdido la grabación.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Faltan la entrada y el instante. Llamaría P a «La entrada B estaba encendida al comenzar la prueba». P tiene un valor de verdad aunque yo lo desconozca.",
+      "explicacion": "La nota parece una afirmación completa, pero dos personas podrían mirar cables distintos o momentos distintos y obtener respuestas opuestas. Al fijar ambos datos queda claro qué hecho decidiría entre V y F. Perder la grabación no vuelve falsa la afirmación.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 1](https://forallx.openlogicproject.org/html/Ch1.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    },
+    {
+      "id": "final-3",
+      "enunciado": "Dos diseños ficticios dan estas salidas. El primero da V, F, V, F para VV, VF, FV, FF. El segundo da F, V, F, V para FF, FV, VF, VV. ¿Qué concluís?",
+      "tipo": "opcion",
+      "opciones": [
+        "Coinciden en los cuatro casos",
+        "Difieren en los cuatro casos",
+        "Difieren en dos de los casos"
+      ],
+      "correcta": 0,
+      "explicacion": "Coinciden. Ordená por entrada. Para VV y FV ambos dan V, para VF y FF ambos dan F. Comparar por posición enfrenta casos distintos.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    },
+    {
+      "id": "final-4",
+      "enunciado": "En un lector ficticio se requiere tarjeta y, además, código o huella. Un reemplazo admite tarjeta con código, o bien huella por sí sola. En ambos casos la «o» es inclusiva. Proponé una prueba que distinga los lectores y otra que no los distinga. Predecí las salidas.",
+      "tipo": "abierta",
+      "respuesta_modelo": "Con solo huella, el original rechaza y el reemplazo acepta. Con tarjeta y código sin huella, ambos aceptan.",
+      "explicacion": "La primera regla exige tarjeta en todos los casos. En la segunda, la huella alcanza por sí sola. Si probaste siempre con tarjeta, las dos reglas se redujeron a pedir código o huella y el cambio quedó oculto.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 12](https://forallx.openlogicproject.org/html/Ch12.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    },
+    {
+      "id": "final-5",
+      "enunciado": "Sin apuntes, compará $\\neg(P \\land \\neg Q)$ con $\\neg P \\lor Q$. Mostrá la columna intermedia y las dos finales. ¿Qué evidencia te haría cambiar de decisión?",
+      "tipo": "abierta",
+      "respuesta_modelo": "En VV, VF, FV, FF, la columna de P ∧ ¬Q es F, V, F, F. Ambas finales dan V, F, V, V. Una fila con salidas distintas refutaría la equivalencia.",
+      "explicacion": "La primera solo falla cuando P vale V y Q vale F. La segunda falla exactamente ahí porque ninguno de sus dos términos vale V. Negar solo P en la primera desplazaría el alcance. Con las cuatro filas distintas queda cubierta toda la tabla.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    }
+  ]
+}
