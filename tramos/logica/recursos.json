@@ -43,6 +43,18 @@
       "por_que": "En §4.2, seguí un camino en un grafo dirigido y justificá la alcanzabilidad. Aplicá esa distinción a los caminos de ataque del dominio de prueba. Para estimar la complejidad, consultá §1.4.",
       "tipo": "documento",
       "revisado": null
+    },
+    {
+      "id": "circuitos",
+      "titulo": "How Computers Work: Circuits & Logic",
+      "autor": "Code.org (CodeAI)",
+      "url": "https://www.youtube.com/watch?v=ZoqMiFKspAA",
+      "tipo": "video",
+      "licencia": "CC-BY-NC-ND-4.0",
+      "idioma": "en",
+      "subtitulos": [],
+      "revisado": null,
+      "por_que": "Seguí las señales que entran y salen de NOT y AND. Compará qué pasa al cambiar una entrada."
     }
   ]
 }

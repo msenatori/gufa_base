@@ -1,0 +1,138 @@
+{
+  "id": "logica/01",
+  "titulo": "Proposiciones y conectores",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "Es la primera clase del tramo. Probá distinguir una pregunta de su respuesta."
+  ],
+  "entender": [
+    "Cómo cambia un pedido cuando la negación abarca una parte o la combinación entera.",
+    "Por qué una sola fila puede separar dos reglas y cuándo hace falta revisar todas."
+  ],
+  "construir": {
+    "que": "Tablas de verdad a mano para comparar pedidos y reglas con dos o tres entradas.",
+    "comprobar": "Contrastá las columnas con la corrección automática y la resolución. Probá una fila con una sola entrada verdadera para distinguir «ninguna» de «no ambas»."
+  },
+  "objetivos": [
+    "Distinguir una proposición de una pregunta o una orden.",
+    "Traducir negaciones, conjunciones y disyunciones con paréntesis.",
+    "Comparar fórmulas mediante tablas completas y justificar cada diferencia."
+  ],
+  "requiere": [],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "forallx",
+      "grupo": "base",
+      "para_que": "En inglés. Revisá el menú del capítulo 5 y las tablas de los capítulos 9 y 11. El capítulo 12 explica la equivalencia."
+    },
+    {
+      "ref": "circuitos",
+      "grupo": "base",
+      "para_que": "En inglés. Volvé a las señales del video para reconstruir una fila de NOT o AND."
+    },
+    {
+      "ref": "matematica",
+      "grupo": "profundizar",
+      "para_que": "En inglés. En la sección 3.3, Equivalence and Validity, compará cómo se escriben dos expresiones equivalentes."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Tu primera interpretación, sin ayuda · 10 min",
+      "texto": "Menú ficticio. El pedido dice «No quiero sopa y ensalada juntas». La cocina manda solo sopa. ¿Rechazarías el plato por incumplir el pedido? Anotá cómo entendiste el «no» y qué otro plato pondría a prueba tu interpretación.",
+      "sin_ia": true
+    },
+    {
+      "id": "apertura",
+      "tipo": "recurso",
+      "titulo": "De la entrada a la salida · 5 min",
+      "ref": "circuitos",
+      "desde": "0:00",
+      "hasta": "4:44",
+      "para_que": "En inglés. Seguí una señal en NOT y dos en AND. Dibujá las entradas y la salida en cada caso. ¿En cuál necesitás saber qué pasa en un segundo cable para predecir el resultado cuando el primero está encendido?"
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Qué puede ser verdadero o falso · 6 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 4 min",
+      "archivo": "chequeo-1.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Hasta dónde llega el «no» · 6 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 4 min",
+      "archivo": "chequeo-2.json",
+      "sin_ia": true
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Cuándo alcanza una fila · 6 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 4 min",
+      "archivo": "chequeo-3.json",
+      "sin_ia": true
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Del menú a tres entradas · 170 min",
+      "archivo": "practica.md",
+      "entrega": true,
+      "solucion": "solucion-practica.md"
+    },
+    {
+      "id": "contraste",
+      "tipo": "autoevaluacion",
+      "titulo": "Contrastá tus columnas originales · 10 min",
+      "archivo": "contraste.json",
+      "sin_ia": true
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá el informe · 20 min",
+      "archivo": "error.md",
+      "solucion": "error-solucion.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "archivo": "autoevaluacion.json",
+      "sin_ia": true
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "La fila que decidió el caso · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

@@ -29,6 +29,7 @@
     {
       "numero": 1,
       "titulo": "Proposiciones y conectores",
+      "carpeta": "01-proposiciones",
       "practica": "Revisar los conectores en la parte II de forall x: Calgary en inglés. Completar a mano una tabla de verdad de la parte III y contrastarla con la corrección automática."
     },
     {

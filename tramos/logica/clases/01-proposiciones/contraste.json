@@ -1,0 +1,43 @@
+{
+  "preguntas": [
+    {
+      "id": "tabla-1",
+      "enunciado": "Buscá tu columna original de A.6 para $\\neg(A \\lor B)$. En orden VV, VF, FV, FF, ¿con qué secuencia coincide? Si difiere de todas, anotá la diferencia y recalculá antes de elegir.",
+      "tipo": "opcion",
+      "opciones": [
+        "F V V V",
+        "V F F F",
+        "F F F V",
+        "F V V F"
+      ],
+      "correcta": 2,
+      "explicacion": "F F F V. La disyunción es V en las tres primeras filas y se invierte al final. F V V V corresponde a negar una conjunción. Revisá primero la fila VF.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    },
+    {
+      "id": "tabla-2",
+      "enunciado": "En C.2, ¿qué columna completa debería quedar al negar el corchete? Usá VV, VF, FV, FF.",
+      "tipo": "opcion",
+      "opciones": [
+        "F F F V",
+        "F V V V",
+        "V V V F",
+        "V F F V"
+      ],
+      "correcta": 0,
+      "explicacion": "F F F V. En VF y FV la conjunción falla, pero el «o» interior sigue siendo verdadero y vuelve verdadero el corchete. Invertí recién entonces.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    },
+    {
+      "id": "tabla-3",
+      "enunciado": "En B.3, con filas VVV, VVF, VFV, VFF, FVV, FVF, FFV, FFF, ¿dónde difieren las dos columnas finales?",
+      "tipo": "opcion",
+      "opciones": [
+        "VVF y FVF",
+        "VVF y VFF",
+        "VFV y VFF",
+        "FVV y FFV"
+      ],
+      "correcta": 1,
+      "explicacion": "VVF y VFF. En ambas A es V y C es F. La primera fórmula exige C al final y la segunda ya acepta por A. Si B te cambió la respuesta, subrayá el último conector en cada fórmula.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el caso como pregunta de práctica."
+    }
+  ]
+}
