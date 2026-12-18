@@ -56,7 +56,7 @@ The fourth person has to lack both H and M. They’re the counterexample to 11 a
 | 3 | {0} | P and Q are true of nothing | The first T, the second F |
 | D.1 | {0} | A and B are true of nothing | The premise T, the conclusion F |
 
-In pair 2 it doesn’t matter what you do with Q. The book makes Q true of 0 in pairs 2 and 3, and that works too. In all four interpretations the antecedent’s predicate is empty. That way the universal with an arrow holds without anyone complying with anything, and the existential with an arrow holds thanks to an object left outside the antecedent. In these four cases a single object is enough.
+In pair 2 it doesn’t matter what you do with Q. The book makes Q true of 0 in pairs 2 and 3, and that works too. In all four interpretations the antecedent’s predicate is empty. That way the universal with an arrow holds vacuously, and the existential with an arrow holds thanks to an object left outside the antecedent. In these four cases a single object is enough.
 
 ## A verdict on the account policy
 
@@ -81,4 +81,4 @@ If every admin account is deactivated, the antecedent becomes empty and the poli
 
 For it to stop being met, changing one cell is enough. You can reactivate bruno, leave ana or eli without two-factor authentication, or make ceci an admin account.
 
-> **Source of the worked solution.** Our own solution to the adaptations of P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 24](https://forallx.openlogicproject.org/html/Ch24.html), [Chapter 31](https://forallx.openlogicproject.org/html/Ch31.html) and [Chapter 33](https://forallx.openlogicproject.org/html/Ch33.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It was checked against the book’s solutions, except for the D.1 interpretation, which the book doesn’t solve. Tables by object, negations and the verdict on the imaginary case were added.
+> **Source of the worked solution.** Our own solution to the adaptations of P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 24](https://forallx.openlogicproject.org/html/Ch24.html), [Chapter 31](https://forallx.openlogicproject.org/html/Ch31.html) and [Chapter 33](https://forallx.openlogicproject.org/html/Ch33.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It was checked against the book’s solutions, except for the D.1 interpretation, which the book doesn’t solve. Tables by object, negations and the verdict on the fictional case were added.

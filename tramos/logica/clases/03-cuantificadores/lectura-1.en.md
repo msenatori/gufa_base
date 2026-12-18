@@ -43,4 +43,4 @@ The **existential quantifier** ∃x is read “there is at least one x.” “So
 
 Go back to the red chair in the video. In which row of a table like this one would you put it against “all ravens are black”? Answer from memory in the check.
 
-> **Source.** Adapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 23](https://forallx.openlogicproject.org/html/Ch23.html) and [§24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). An imaginary domain and a table by object were added.
+> **Source.** Adapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 23](https://forallx.openlogicproject.org/html/Ch23.html) and [§24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A fictional domain and a table by object were added.
