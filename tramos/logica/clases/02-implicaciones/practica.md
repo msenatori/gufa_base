@@ -11,7 +11,7 @@ Caso ficticio. P significa que Jean está en París y Q que está en Francia. El
 25. Si Jean está en París, está en Francia.
 26. Jean está en Francia solo si está en París.
 
-Escribí cada frase con una flecha. Marcá el antecedente y el consecuente. Armá una tabla con las cuatro asignaciones y ambas reglas. Separá lo que permite la tabla de lo que permite el mapa del ejemplo, donde París y Lyon son ciudades distintas de Francia. Probá ubicar a Jean en Lyon. ¿Cuál de las dos frases podés refutar así? ¿Qué fila requeriría ubicar París fuera de Francia?
+Escribí cada frase con una flecha. Marcá el antecedente y el consecuente. Armá una tabla con las cuatro asignaciones y ambas reglas. Separá lo que permite la tabla de lo que permite el mapa del ejemplo, donde París y Lyon son ciudades de Francia distintas entre sí. Probá ubicar a Jean en Lyon. ¿Cuál de las dos frases podés refutar así? ¿Qué fila requeriría ubicar París fuera de Francia?
 
 Ahora buscá *Conditional* en la [parte II, §5.4](https://forallx.openlogicproject.org/html/Ch5.html), en inglés. Señalá *antecedent* y *consequent* en la explicación de 25. Compará las direcciones que elegiste con las del texto y traducí *only if* con tus palabras.
 

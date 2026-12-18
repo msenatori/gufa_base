@@ -8,7 +8,7 @@ Imagine a laundry with a sign that promises, “If you pay for express service, 
 1. Let $E$ stand for “I paid for express service” and $R$ for “my clothes are ready at six.” Both sentences are about the same order.
 2. Write $E \to R$. The part that triggers the requirement is the **antecedent**, here $E$. The part that is required is the **consequent**, here $R$.
 3. The receipt sets $E$ to T. The photo sets $R$ to F. Giving a value to each letter is a **valuation**.
-4. That row makes the conditional false. A single order like that is a **counterexample** to the claim that the laundry always keeps its promise.
+4. That row makes the implication false. A single order like that is a **counterexample** to the claim that the laundry always keeps its promise.
 
 What if you lost the receipt? The photo on its own is also consistent with a regular order, and for those the sign promises no time. Not knowing whether you paid doesn’t entitle you to write F for $E$ either. You have two possible rows with $R$ false and different verdicts.
 
