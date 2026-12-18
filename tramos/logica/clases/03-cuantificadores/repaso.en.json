@@ -3,7 +3,7 @@
   "preguntas": {
     "rep-1": {
       "enunciado": "Imagine a club whose sign says, “You get in only if you have a pass or an invitation.” Someone has a pass and stays outside. Does that refute the sign? What would have to happen to refute it?",
-      "explicacion": "With E for “gets in,” P for “has a pass” and I for “has an invitation,” the sign is E → (P ∨ I). “Only if” introduces the requirement. Having a pass doesn’t force you to go in: with E false, the arrow gives T. The only failure is someone getting in with both backings missing.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
+      "explicacion": "With E for “gets in,” P for “has a pass” and I for “has an invitation,” the sign is E → (P ∨ I). “Only if” introduces the requirement. Having a pass doesn’t force you to go in: with E false, the arrow gives T. The only failure is someone getting in with neither a pass nor an invitation.\n\nAdapted from P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, Chapter 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The example was reworked as a practice question.",
       "respuesta_modelo": "It doesn’t refute it. Only someone who gets in with neither a pass nor an invitation refutes it: TFF, in the order entry, pass, invitation."
     },
     "rep-2": {
