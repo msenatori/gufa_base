@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "En el cuadro de los lockers ficticios, ¿qué valores dan las afirmaciones 1, 2 y 3, en ese orden?",
+      "opciones": [
+        "V, V, F",
+        "V, F, F",
+        "F, V, F"
+      ],
+      "correcta": 0,
+      "explicacion": "La 1 es verdadera: el único locker ocupado es g y tiene la llave entregada. h y n no tienen llave, pero no están ocupados, así que no activan la flecha. La 2 es verdadera porque h es testigo: sin ocupar, la flecha da V. La 3 es falsa: habría que encontrar un locker ocupado sin llave, y el único ocupado la tiene. Si marcaste F para la 2, la leíste como si fuera la 3.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "abierta",
+      "enunciado": "¿Por qué la afirmación 2 no dice «algún locker ocupado no tiene la llave entregada»? Nombrá un locker que la haga verdadera.",
+      "respuesta_modelo": "La hace verdadera h, que no está ocupado: con antecedente falso la flecha da V. «Algún ocupado sin llave» es la 3, con conjunción.",
+      "explicacion": "Un existencial con flecha se cumple con cualquier objeto que no cumpla el antecedente. Por eso casi nunca dice lo que se quiere. Para «algún ocupado sin llave» el existencial va con ∧, que exige las dos cosas en el mismo objeto. El universal, en cambio, va con →, como en la 1. También sirven m y n como testigos de la 2.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "Si se libera el locker g y ningún locker queda ocupado, ¿qué pasa con la afirmación 1?",
+      "opciones": [
+        "Pasa a ser falsa",
+        "Sigue siendo verdadera",
+        "Deja de tener valor"
+      ],
+      "correcta": 1,
+      "explicacion": "Con ningún locker ocupado, ninguna flecha se activa: las cuatro dan V y el universal se cumple. El predicado O quedó vacío, y un universal de la forma ∀x (O(x) → …) es verdadero sin que nadie cumpla nada. La 3 sigue falsa, porque no hay ningún locker ocupado que pueda ser testigo. Una afirmación con «todo» no garantiza que exista algún caso.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §24.2](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    }
+  ]
+}

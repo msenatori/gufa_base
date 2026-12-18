@@ -1,0 +1,148 @@
+{
+  "id": "logica/03",
+  "titulo": "Predicados y cuantificadores",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 02, recuperá qué fila hace falsa una flecha y cómo se escribe la negación de un condicional.",
+    "De Lógica 01, recuperá la diferencia entre «ninguna» y «no ambas» en una tabla de dos entradas."
+  ],
+  "entender": [
+    "Qué objeto del dominio decide el valor de una afirmación con «todos» o con «alguno», y cuándo hay que revisarlos todos.",
+    "Por qué la negación de «todos cumplen» es «alguno no cumple» y no «ninguno cumple»."
+  ],
+  "construir": {
+    "que": "Un dictamen sobre una política escrita con «toda» para un cuadro de seis cuentas, con su negación y las interpretaciones que separan fórmulas parecidas.",
+    "comprobar": "Compará tus valores con la resolución y con las soluciones del libro. Probá vaciar el predicado del antecedente: si tu universal deja de ser verdadero, aplicaste mal la flecha."
+  },
+  "objetivos": [
+    "Simbolizar oraciones con «todo», «alguno» y «ninguno» usando un predicado, un dominio y el conector que corresponde a cada cuantificador.",
+    "Decidir el valor de una afirmación cuantificada en un dominio finito y señalar el contraejemplo o el testigo que lo decide.",
+    "Escribir la negación de una afirmación cuantificada con la negación pegada a los predicados y comprobar que da el valor opuesto."
+  ],
+  "requiere": [
+    "logica/02"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "forallx",
+      "grupo": "base",
+      "para_que": "En inglés. Simbolizá con los capítulos 23 y 24, evaluá en un dominio finito con el capítulo 31 y separá fórmulas con las interpretaciones del capítulo 33."
+    },
+    {
+      "ref": "cuervos",
+      "grupo": "base",
+      "para_que": "En inglés con subtítulos en inglés y en español. Revisá qué posibilidad descarta «todos los cuervos son negros» y por qué una silla roja no la desmiente."
+    },
+    {
+      "ref": "discreta",
+      "grupo": "profundizar",
+      "para_que": "En inglés. En §1.3, Equivalence for Quantified Statements, compará tu manera de negar un universal con la del libro."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-2",
+    "pregunta": "c2-1"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "El informe de la auditora · 10 min",
+      "texto": "Caso ficticio. Una oficina tiene seis cuentas y una política: «Toda cuenta administradora que no esté dada de baja usa segundo factor». La auditora encuentra una cuenta administradora sin segundo factor y quiere informar que la política no se cumple. ¿Firmarías su informe? Escribí qué dato de esa cuenta pedirías antes y cómo dirías en una sola frase que la política no se cumple. Guardá tu respuesta.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Volvé a las flechas sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "apertura",
+      "tipo": "recurso",
+      "titulo": "Una silla roja y los cuervos · 3 min",
+      "ref": "cuervos",
+      "desde": "3:22",
+      "hasta": "6:21",
+      "para_que": "En inglés con subtítulos en inglés y en español (⚙). De 3:22 a 6:21, anotá qué única posibilidad descarta «todos los cuervos son negros» según el video y qué objetos de su cuarto usa Marc Lange como evidencia. ¿Podría alguno de esos objetos desmentir la hipótesis? En los subtítulos en español, en 4:13 dice «que no es un cuervo». En el audio se oye «que es un cuervo»."
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Qué afirma «toda» · 6 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Cómo se niega «toda» · 6 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Decidí en un cuadro nuevo · 6 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 4 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Dominios en papel · 165 min",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "archivo": "practica.md"
+    },
+    {
+      "id": "contraste",
+      "tipo": "autoevaluacion",
+      "titulo": "Contrastá tus predicciones · 10 min",
+      "sin_ia": true,
+      "archivo": "contraste.json"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá el informe de las aulas · 20 min",
+      "solucion": "error-solucion.md",
+      "archivo": "error.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y su prueba · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

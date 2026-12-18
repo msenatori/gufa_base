@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Club ficticio. El cartel dice «Entrás solo si tenés pase o invitación». Una persona tiene pase y queda afuera. ¿Refuta el cartel? ¿Qué tendría que pasar para refutarlo?",
+      "respuesta_modelo": "No lo refuta. Solo lo refuta alguien que entra sin pase ni invitación: VFF en orden entrada, pase, invitación.",
+      "explicacion": "Con E para «entra», P para «tiene pase» e I para «tiene invitación», el cartel es E → (P ∨ I). «Solo si» introduce el requisito. Tener pase no obliga a entrar: con E falsa la flecha da V. La única falla es una entrada con los dos respaldos ausentes.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 5](https://forallx.openlogicproject.org/html/Ch5.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Para tres señales A, B y C, alguien afirma que (A → B) → C y A → (B ∧ C) coinciden siempre. ¿Qué filas las separan y cómo sabés que son todas?",
+      "respuesta_modelo": "VFV, VFF, FVF y FFF. Separé los casos por el valor de A y después por el de B.",
+      "explicacion": "Con A falsa, la primera copia C y la segunda da V, así que difieren en FVF y FFF. Con A verdadera quedan B → C y B ∧ C. Si B es verdadera, las dos copian C. Si B es falsa, la primera da V y la segunda F: se suman VFV y VFF. Los cuatro casos por A y B cubren las ocho filas.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 11](https://forallx.openlogicproject.org/html/Ch11.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "¿Qué expresión da lo mismo que ¬(P ∧ Q) en las cuatro filas PQ?",
+      "opciones": [
+        "¬P ∧ ¬Q",
+        "¬P ∨ ¬Q",
+        "P ∨ Q"
+      ],
+      "correcta": 1,
+      "explicacion": "¬(P ∧ Q) da F solo en VV, cuando están las dos. ¬P ∨ ¬Q también da F solo en VV: alcanza con que falte una. ¬P ∧ ¬Q da V solo en FF: es «ninguna», no «no ambas». P ∨ Q da F en FF, justo donde la original da V.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "En el video, Marc Lange observa su silla roja. ¿Qué hace esa observación con «todos los cuervos son negros»?",
+      "opciones": [
+        "La desmiente, porque la silla no es negra",
+        "La demuestra, porque es un caso de la forma general",
+        "No la desmiente, porque la silla no es un cuervo"
+      ],
+      "correcta": 2,
+      "explicacion": "La hipótesis descarta una sola posibilidad: un cuervo que no sea negro. La silla no es cuervo, así que queda como una fila con antecedente falso, igual que c y d en el cuadro de las notebooks. Que no la desmienta no la demuestra: para eso habría que revisar todos los cuervos. Si la silla además la apoya un poco es la pregunta que el video deja abierta, y la lógica sola no la responde.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Guardia ficticia de lunes a jueves. El lunes y el miércoles son turnos nocturnos con dos personas. El martes es diurno con una persona. El jueves es nocturno con una persona. ¿Qué valor tiene «Todo turno nocturno tiene dos personas» y qué turno lo decide?",
+      "opciones": [
+        "Falsa, por el jueves",
+        "Verdadera, por el lunes y el miércoles",
+        "Falsa, por el martes"
+      ],
+      "correcta": 0,
+      "explicacion": "Es ∀x (N(x) → P(x)), con N para «nocturno» y P para «tiene dos personas». El jueves es nocturno y tiene una sola persona: es el contraejemplo. El martes no activa la exigencia porque es diurno. Dos turnos que cumplen no alcanzan para afirmar que cumplen todos.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §24.1](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Depósito ficticio con cinco cajas. ¿Cuántas cajas tenés que mostrar como mínimo para probar que «alguna caja está abierta» es verdadera? ¿Y para probar que es falsa?",
+      "respuesta_modelo": "Para la verdadera, una caja abierta. Para la falsa, las cinco cerradas.",
+      "explicacion": "El existencial se prueba con un testigo. Para refutarlo no hay atajo: tenés que descartar todos los objetos, porque cualquier caja sin revisar podría ser el testigo. Con el universal pasa al revés. Un contraejemplo lo refuta, y para probarlo hay que revisar todo el dominio.\n\nAdaptación de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 23](https://forallx.openlogicproject.org/html/Ch23.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se reformuló el contenido como ejercicio en castellano."
+    }
+  ]
+}
