@@ -47,6 +47,7 @@
     {
       "numero": 4,
       "titulo": "Conjuntos de elementos",
+      "carpeta": "04-conjuntos",
       "practica": "Reconocer la notación de conjuntos en Discrete Mathematics de Levin en inglés, §5.1. Calcular unión, intersección y diferencia de dos conjuntos de nodos."
     },
     {

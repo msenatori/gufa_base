@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Sea A = {1, {2}, 3}. ¿Cuál de estas afirmaciones es verdadera?",
+      "opciones": [
+        "2 ∈ A",
+        "{2} ⊆ A",
+        "{2} ∈ A"
+      ],
+      "correcta": 2,
+      "explicacion": "A tiene tres elementos: el número 1, el conjunto {2} y el número 3. {2} es uno de ellos, así que {2} ∈ A. El número 2 no es elemento de A: está adentro de un elemento, que no es lo mismo. Por eso {2} ⊆ A es falsa: pediría que 2 ∈ A. Sí vale {{2}} ⊆ A, porque el único elemento de {{2}} es {2}.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.2, ejemplo 1.7, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Una cooperativa ficticia tiene dos listas de correo. Una tiene 12 personas, la otra 9, y entre las dos hay 15 personas distintas. ¿Cuántas están en las dos listas?",
+      "opciones": [
+        "6",
+        "3",
+        "21"
+      ],
+      "correcta": 0,
+      "explicacion": "Con |A ∪ B| = |A| + |B| − |A ∩ B| queda 15 = 12 + 9 − |A ∩ B|, así que |A ∩ B| = 6. 21 es la suma sin restar, que contaría dos veces a quienes están en las dos. 3 sale de restar 12 − 9, que no tiene que ver con la superposición.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-3",
+      "tipo": "abierta",
+      "enunciado": "Laboratorio ficticio. La política dice «Todo servidor tiene respaldo». J es el conjunto de servidores y K, el de equipos con respaldo. Escribí la política como inclusión y con un cuantificador. ¿Qué conjunto calcularías para listar los servidores que la violan? ¿Qué tiene que dar para que la política se cumpla?",
+      "respuesta_modelo": "J ⊆ K, que es ∀x (x ∈ J → x ∈ K). Los que la violan forman J \\ K. La política se cumple si J \\ K = ∅.",
+      "explicacion": "La negación de la política es ∃x (x ∈ J ∧ x ∉ K): algún servidor sin respaldo. Esa condición es justo la de pertenencia a J \\ K, así que la política falla si y solo si J \\ K tiene algún elemento. K \\ J no sirve: lista los equipos con respaldo que no son servidores, que no violan nada.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.2 y §1.4, y de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), ambas [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "Club ficticio. Todas las personas de la comisión directiva son socias. Lucía es socia. ¿Qué podés afirmar sobre Lucía y la comisión?",
+      "opciones": [
+        "Que está en la comisión, porque la comisión está incluida en las socias",
+        "Nada: la inclusión no dice nada sobre las socias que no están en la comisión",
+        "Que no está en la comisión, porque si estuviera no haría falta decir que es socia"
+      ],
+      "correcta": 1,
+      "explicacion": "La regla es una inclusión, comisión ⊆ socias, es decir, «si x está en la comisión, x es socia». Saber que Lucía es socia es saber que el consecuente es verdadero, y con eso la flecha da V esté o no en la comisión. Concluir que está en la comisión sería usar la recíproca, socias ⊆ comisión, como en la clase 02. La tercera opción saca una conclusión que la regla tampoco permite.\n\nCaso propio a partir de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), y de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.2, ambas [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Con N = {2, 4, 6, 8} y Q = {4, 5, 6}, ¿qué da (N \\ Q) ∪ (Q \\ N)?",
+      "opciones": [
+        "{4, 6}",
+        "{2, 8}",
+        "{2, 5, 8}"
+      ],
+      "correcta": 2,
+      "explicacion": "N \\ Q = {2, 8} y Q \\ N = {5}, así que la unión es {2, 5, 8}: los elementos que están en uno solo de los dos conjuntos. {4, 6} es N ∩ Q, justo lo que queda afuera. {2, 8} es solo la primera diferencia: te faltó la segunda, que arranca en Q.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

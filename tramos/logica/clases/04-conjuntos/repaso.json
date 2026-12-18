@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Estante ficticio de cinco libros. Alguien afirma «Todo libro prestado tiene ficha». ¿Cómo dirías que la afirmación falla sin usar «no todos»? ¿Qué tendrías que mostrar?",
+      "respuesta_modelo": "«Algún libro prestado no tiene ficha», ∃x (P(x) ∧ ¬H(x)), con P para «está prestado» y H para «tiene ficha». Alcanza con mostrar un libro prestado sin ficha.",
+      "explicacion": "La afirmación es ∀x (P(x) → H(x)). Al negarla, el universal pasa a existencial y la flecha se niega con su única falla: antecedente verdadero y consecuente falso. «Ningún libro prestado tiene ficha» no es la negación: con un libro prestado con ficha y otro sin ficha, las dos frases fallan a la vez.\n\nCaso propio a partir de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Dominio ficticio de tres sensores, ninguno encendido. E significa «está encendido» y A, «manda alarma». ¿Qué valores tienen ∀x (E(x) → A(x)), ∃x (E(x) ∧ A(x)) y ∃x (E(x) → A(x)), en ese orden?",
+      "opciones": [
+        "V, F y V",
+        "F, F y F",
+        "V, F y F"
+      ],
+      "correcta": 0,
+      "explicacion": "El universal se cumple porque ningún sensor activa la flecha: el predicado E está vacío. El existencial con conjunción necesita un sensor encendido que mande alarma, y no lo hay. El existencial con flecha se cumple con cualquier sensor apagado, porque para él la flecha da V. Si marcaste F para el universal, buscaste un sensor que cumpla en lugar de uno que lo refute.\n\nCaso propio a partir de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §§24.1–24.2](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "opcion",
+      "enunciado": "Regla ficticia de una red: «Si un equipo está en la red de invitados, no entra al servidor de archivos». Un equipo no entra al servidor de archivos. ¿Qué podés concluir?",
+      "opciones": [
+        "Que está en la red de invitados, como dice la regla",
+        "Nada sobre la red de invitados: eso sería la recíproca",
+        "Que la regla no se cumple para ese equipo"
+      ],
+      "correcta": 1,
+      "explicacion": "La regla es I → ¬A, con I para «está en la red de invitados» y A para «entra al servidor». Saber que ¬A es verdadera deja la flecha en V tanto si I es verdadera como si es falsa. Concluir I sería usar la recíproca, ¬A → I, que es otra regla. Un equipo que no entra tampoco viola nada: la única falla sería un equipo de invitados que entra.\n\nCaso propio a partir de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

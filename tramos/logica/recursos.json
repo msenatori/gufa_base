@@ -67,6 +67,41 @@
       "subtitulos": ["en"],
       "revisado": null,
       "por_que": "Compará dos maneras de decir «todos los cuervos son negros» y decidí qué observación podría desmentirlas."
+    },
+    {
+      "id": "slc",
+      "titulo": "Sets, Logic, Computation (revisión 17052d6, 30 de noviembre de 2026)",
+      "autor": "Richard Zach",
+      "url": "https://slc.openlogicproject.org/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "por_que": "En el capítulo 1, definí conjunto, subconjunto, unión, intersección y diferencia, y demostrá inclusiones siguiendo un elemento cualquiera.",
+      "tipo": "documento",
+      "revisado": null
+    },
+    {
+      "id": "union-interseccion",
+      "titulo": "Intersection and union of sets",
+      "autor": "Sal Khan, para Khan Academy",
+      "url": "https://www.youtube.com/watch?v=jAfNg3ylZAI",
+      "tipo": "video",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "subtitulos": ["en"],
+      "embebible": true,
+      "revisado": null,
+      "por_que": "Seguí cómo se arman la intersección y la unión de dos conjuntos de números y decidí qué pasa con un elemento que está en los dos."
+    },
+    {
+      "id": "algebra-conjuntos",
+      "titulo": "Álgebra de conjuntos",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/%C3%81lgebra_de_conjuntos",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Contrastá tus cuadros de pertenencia con las leyes distributivas y de De Morgan para conjuntos. Edición en inglés: https://en.wikipedia.org/wiki/Algebra_of_sets",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }

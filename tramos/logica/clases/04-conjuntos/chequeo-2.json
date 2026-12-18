@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Una auditora ficticia quiere mostrar que A ⊆ B es falsa. ¿Qué le alcanza con encontrar?",
+      "opciones": [
+        "Un elemento de B que no esté en A",
+        "Un elemento de A que no esté en B",
+        "Que A y B no tengan ningún elemento en común"
+      ],
+      "correcta": 1,
+      "explicacion": "A ⊆ B es ∀x (x ∈ A → x ∈ B), y su única falla es un elemento de A fuera de B. Un elemento de B fuera de A refuta la recíproca, B ⊆ A, no la inclusión pedida. Que no compartan elementos tampoco alcanza: si A es vacío, A ⊆ B es verdadera aunque A ∩ B = ∅.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "abierta",
+      "enunciado": "Completá el caso de la red ficticia, con M = {web, vpn, wiki, db}. ¿Vale M ⊆ E ∪ S? ¿Vale E ⊆ M? Nombrá el equipo que decide cada respuesta.",
+      "respuesta_modelo": "M ⊆ E ∪ S vale: el que faltaba, db, está en S. E ⊆ M no vale: dev está en E y no tiene monitoreo.",
+      "explicacion": "Para la primera revisaste los cuatro elementos de M y ninguno quedó fuera de E ∪ S. db no está en E, pero sí en S, y con eso alcanza para la unión. Para la segunda alcanza con un contraejemplo: dev responde desde internet y no está en M. Si contestaste que E ⊆ M vale porque web, vpn y wiki están en M, revisaste solo los elementos que cumplen.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.2 y §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "En la red ficticia, P es el conjunto de equipos con parches pendientes. Hoy no hay ninguno, así que P = ∅. ¿Cuál de estas afirmaciones es verdadera?",
+      "opciones": [
+        "P ∈ M, porque el vacío es elemento de cualquier conjunto",
+        "M ⊆ P, porque ningún elemento de M tiene parches pendientes",
+        "P ⊆ M, porque P no tiene ningún elemento que pueda quedar fuera de M"
+      ],
+      "correcta": 2,
+      "explicacion": "Para refutar P ⊆ M haría falta un elemento de P fuera de M, y P no tiene elementos: la inclusión vale, como un universal con el antecedente vacío. P ∈ M es falso, porque los elementos de M son cuatro equipos y ∅ no es uno de ellos. M ⊆ P es falso por cualquier elemento de M, por ejemplo web, que no está en P.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), cap. 1, §1.2, ejemplo 1.6, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}
