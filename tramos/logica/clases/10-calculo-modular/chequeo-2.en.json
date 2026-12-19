@@ -1,0 +1,28 @@
+{
+  "original": "a127959dadc9",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "What remainder does 10⁵⁰ leave when divided by 11?",
+      "opciones": [
+        "0, because 10⁵⁰ ends in zeros",
+        "10, because 10 leaves remainder 10, and so do all its powers",
+        "1, because 10 ≡ −1 (mod 11) and (−1)⁵⁰ = 1"
+      ],
+      "explicacion": "10 = 11 − 1, so 10 ≡ −1 (mod 11), and by the rule for powers 10⁵⁰ ≡ (−1)⁵⁰ = 1, because 50 is even. With an odd exponent it would give −1, that is, 10. You can check with small powers: 10² = 100 = 11 · 9 + 1 and 10³ = 1000 = 11 · 90 + 10. The first option uses a rule for 10 with 11: ending in zeros says that 10 divides the number, not that 11 does. The second treats the power as if it were the number: 10² = 100 already leaves remainder 1. A negative congruent number, such as −1, often makes the calculation much shorter.\n\nOur own case based on Wikipedia contributors, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291) (in Spanish), section \"Proposiciones básicas,\" Proposition 3, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    },
+    "c2-2": {
+      "enunciado": "Complete the step: suppose aᵏ ≡ bᵏ (mod n) and a ≡ b (mod n). Why is aᵏ⁺¹ ≡ bᵏ⁺¹ (mod n)? Which rule do you use, and in which line do you use the hypothesis?",
+      "respuesta_modelo": "aᵏ⁺¹ = aᵏ · a and bᵏ⁺¹ = bᵏ · b. By the hypothesis, aᵏ ≡ bᵏ, and also a ≡ b. The product rule says that if two pairs are congruent, so are their products: aᵏ · a ≡ bᵏ · b. So aᵏ⁺¹ ≡ bᵏ⁺¹. The hypothesis is used as the first pair of congruent numbers in the product rule.",
+      "explicacion": "The product rule needs two congruences, one for each factor: the hypothesis gives the one for aᵏ and bᵏ, and the fact a ≡ b gives the other. The most common mistake is multiplying only one side, aᵏ · a ≡ bᵏ, or using a ≡ b without the hypothesis, as if it were enough for any exponent. Another is saying \"by induction\" without pointing out where P(k) comes in. With the base case and this step, aᵐ ≡ bᵐ holds for every m ≥ 0, and that's why in a power you can replace the base with its remainder.\n\nOur own case based on Wikipedia contributors, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291) (in Spanish), section \"Proposiciones básicas,\" Propositions 2 and 3, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    },
+    "c2-3": {
+      "enunciado": "A fictional case. Someone multiplies 2468 · 35 by hand and writes down 86 280. The digits of 2468 add up to 20, those of 35 to 8 and those of 86 280 to 24. What can you conclude?",
+      "opciones": [
+        "That the calculation is wrong: 2 · 8 = 16 ≡ 7 and 24 ≡ 6 (mod 9), and if it were right, the remainders would match",
+        "That the calculation is right, because 8 · 5 = 40 ends in 0, like the result, and the last digit is the remainder modulo 10",
+        "Nothing: casting out nines only guarantees something when it passes, and here the remainders didn't match"
+      ],
+      "explicacion": "20 ≡ 2 and 8 ≡ 8 (mod 9), so the product should leave remainder 2 · 8 = 16 ≡ 7; 86 280 leaves remainder 24 ≡ 6. By the contrapositive of \"if the calculation is right, the remainders match,\" the calculation is wrong. The correct result is 2468 · 35 = 86 380. The second option uses the last digit, which passes, but a check that passes guarantees nothing: 86 280 and 86 380 end the same way. The third turns the check around: what guarantees something is that it fails. The most common mistake is trusting the check that passed and ignoring the one that failed.\n\nOur own fictional case based on Wikipedia contributors, [Prueba del nueve](https://es.wikipedia.org/w/index.php?title=Prueba_del_nueve&oldid=176134120) (in Spanish), section \"Prueba del nueve en la multiplicación,\" [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    }
+  }
+}

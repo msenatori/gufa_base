@@ -1,5 +1,5 @@
 {
-  "original": "31791e7b3430",
+  "original": "7d2c876944b3",
   "recursos": {
     "forallx": {
       "titulo": "forall x: Calgary (fall 2025)",
@@ -83,11 +83,19 @@
     },
     "aritmetica-modular": {
       "titulo": "Aritmética modular",
-      "por_que": "Follow the example of the 12-hour clock and compare the two ways of defining congruence: by the remainder and by the difference."
+      "por_que": "Follow the example of the 12-hour clock and compare the two ways of defining congruence: by the remainder and by the difference. Use its basic propositions to add, multiply and raise to powers with remainders."
     },
     "modulo-wikipedia": {
       "titulo": "Modulo",
       "por_que": "Compare how each programming language’s operator computes the remainder with negative numbers and why that causes bugs."
+    },
+    "prueba-del-nueve": {
+      "titulo": "Prueba del nueve",
+      "por_que": "Check what casting out nines guarantees when it fails and why it guarantees nothing when it passes."
+    },
+    "criterio-divisibilidad": {
+      "titulo": "Criterio de divisibilidad",
+      "por_que": "Explain each divisibility rule in base 10 with the remainder that 10, 100 or 1000 leaves when divided by the number."
     }
   }
 }
