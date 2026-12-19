@@ -1,0 +1,20 @@
+{
+  "original": "8db6d81e3563",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Without using the % operator of any language, which class modulo 8 is −45 in? Is it congruent to 27 modulo 8?",
+      "respuesta_modelo": "−45 = 8 · (−6) + 3, so it's in the class of 3: −48 is the largest multiple of 8 that doesn't go past −45. 27 = 8 · 3 + 3 also leaves remainder 3, so they're congruent. You can check with the difference: −45 − 27 = −72 = 8 · (−9).",
+      "explicacion": "The remainder of division with remainder satisfies 0 ≤ r < 8, also with a negative number: that's why you go down to −48 and not up to −40, which would leave a \"remainder\" of −5. The most common mistake is treating −45 as 45 with a sign in front: 45 = 8 · 5 + 5 leaves remainder 5, and −45 and 45 aren't congruent, because the difference, 90, isn't a multiple of 8. The two ways of deciding congruence, comparing remainders and looking at the difference, have to agree. In this class you'll replace numbers with others from their class in the middle of a calculation.\n\nOur own case based on Wikipedia contributors, [División euclídea](https://es.wikipedia.org/w/index.php?title=Divisi%C3%B3n_eucl%C3%ADdea&oldid=166428543) (in Spanish), section \"División euclídea con números enteros,\" [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    },
+    "rep-2": {
+      "enunciado": "Prove by induction that, for every n ≥ 0, 10ⁿ − 1 is a multiple of 9. In which line do you use the hypothesis?",
+      "respuesta_modelo": "Base case: 10⁰ − 1 = 0 = 9 · 0. Step: if 10ᵏ − 1 = 9j for some k ≥ 0, then 10ᵏ⁺¹ − 1 = 10(10ᵏ − 1) + 9 = 10 · 9j + 9 = 9(10j + 1). The hypothesis is used when replacing 10ᵏ − 1 with 9j.",
+      "explicacion": "The hard part is finding 10ᵏ − 1 inside 10ᵏ⁺¹ − 1: 10ᵏ⁺¹ − 1 = 10 · 10ᵏ − 10 + 9 = 10(10ᵏ − 1) + 9. Once it shows up, the hypothesis replaces it with a multiple of 9, and the 9 left over is one too. The most common mistake is checking 9, 99, 999 and taking the rest as settled: examples don't prove a \"for every.\" Another is writing the step starting from the conclusion, 10ᵏ⁺¹ − 1 = 9m, as if it were already known. In this class you'll see another proof of the same fact, in one line.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Appendix B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "rep-3": {
+      "enunciado": "A fictional case. A test download site publishes a checksum next to each file and explains: \"if the file arrived intact, the checksum you compute matches the published one.\" You downloaded a file and the checksum matches: can you conclude that it arrived intact? And if it doesn't match?",
+      "respuesta_modelo": "If it matches, the rule doesn't let you conclude that it arrived intact: that would be using the converse, \"if it matches, it arrived intact,\" which the rule doesn't say. If it doesn't match, you can conclude that it didn't arrive intact: that's the contrapositive of the rule, which is equivalent to it.",
+      "explicacion": "The rule is a conditional: \"it arrived intact\" is the antecedent and \"it matches\" the consequent. From a true conditional its contrapositive follows, \"if it doesn't match, it didn't arrive intact,\" but not its converse. Concluding the antecedent because the consequent holds is the fallacy of affirming the consequent, the most common mistake with this kind of check. To claim that a match is enough, you'd need another rule, for example that two different files never give the same checksum, and the site's sentence doesn't say that. In this class you'll see a check for calculations that works the same way.\n\nOur own fictional case. The converse and the contrapositive are in Oscar Levin, [Discrete Mathematics: An Open Introduction, §1.2](https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html), *Related Statements*, which is only linked."
+    }
+  }
+}

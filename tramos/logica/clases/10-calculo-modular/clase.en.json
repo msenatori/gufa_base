@@ -1,0 +1,95 @@
+{
+  "original": "ecd4d2046491",
+  "titulo": "Modular arithmetic",
+  "objetivos": [
+    "Compute the remainder of large sums, products and powers modulo n by replacing each number with its remainder, or with another congruent number, at every step.",
+    "Justify with the definition by the difference that congruence is preserved by addition, subtraction and multiplication, and explain why an exponent can't be replaced with its remainder modulo n.",
+    "Solve small congruences az ≡ b (mod n) by trying the n candidates, decide when they have no solution and spot a cancellation that loses solutions.",
+    "Prove by induction a congruence that holds for every n, such as that 10ⁿ − 1 is a multiple of 9, and compare it with the proof by the rules of congruence.",
+    "Explain with 10 ≡ 1 (mod 9) why a number is congruent to the sum of its digits, and say what a check by casting out nines that passes doesn't prove."
+  ],
+  "saber_antes": [
+    "From Logic 09, recall how to write division with remainder a = q · n + r with 0 ≤ r < n, also with a negative a, and that a ≡ b (mod n) means that n divides a − b.",
+    "From Logic 07, recall how a proof by induction is put together: the base case, the hypothesis for an arbitrary k and the line of the step where it's used."
+  ],
+  "entender": [
+    "Why, in a calculation with additions, subtractions and products, each number can be replaced with another congruent one, such as its remainder, without changing the remainder of the result, and why the same can't be done with an exponent.",
+    "Why a congruence az ≡ b (mod n) is solved by trying only n candidates, and why a factor can't always be cancelled from both sides."
+  ],
+  "construir": {
+    "que": "A table of the powers of 2 modulo 11, computed only with remainders, and a rule for the remainder of 2 raised to a large exponent.",
+    "comprobar": "Check each row against the power computed in full, in Python with 2 ** k % 11, which doesn't use your table. Try your rule with 2¹⁰⁰: it must give 1, because 2¹⁰ leaves remainder 1 and 100 = 10 · 10. If your rule replaces the exponent with its remainder modulo 11 (100 ≡ 1) and gives 2, it doesn't work."
+  },
+  "bibliografia": {
+    "discreta": {
+      "para_que": "In English. §6.2, in *Properties of Congruence*, has *Congruence and Arithmetic*, Examples 6.2.3 and 6.2.4 and *Congruence and Division*; in *Solving Congruences*, Example 6.2.6 and *Congruences with No Solutions*. Practice with Exercises 6, 8, 11 and 14 of the section. Appendix B has the solutions to Exercises 6, 8 and 14; the one for Exercise 11 isn't published. For the review, §1.2, *Related Statements*."
+    },
+    "matematica": {
+      "para_que": "In English, from the same course as the video. §8.6 has Lemma 8.6.4 (*Congruence*), with its proof, and §8.7 has the *General Principle of Remainder Arithmetic*, the example of the powers of 3 modulo 36 and the warning not to replace an exponent with its remainder. After the class, read in §8.9 why a factor can't always be cancelled and what a modular inverse is."
+    },
+    "congruencia-mit": {
+      "para_que": "In English, with English subtitles. From 8:11 to the end, Albert Meyer shows that congruence is preserved by addition and multiplication and computes the remainder of 287⁹ divided by 4 without computing the power."
+    },
+    "aritmetica-modular": {
+      "para_que": "In Spanish; the English edition is “Modular arithmetic,” with similar content in its section “Basic properties.” In the section “Proposiciones básicas,” Proposition 2 gives the rules for sums and products, with the proof in reading 1; Proposition 3, the powers by induction in reading 2; and Proposition 7, the cancellation that divides the modulus. The rule of the sum of the digits comes from “Teorema (Criterios de divisibilidad).”"
+    },
+    "division-euclidea": {
+      "para_que": "In Spanish; the English edition is “Euclidean division,” with the same content in its section “Division theorem.” For the review: the condition 0 ≤ r < |b|, also with negative numbers, comes from the section “División euclídea con números enteros.”"
+    },
+    "prueba-del-nueve": {
+      "para_que": "Only in Spanish. That casting out nines guarantees an error when it fails, and doesn't guarantee that the calculation is right when it passes, comes from the introduction and from the section “Prueba del nueve en la multiplicación.”"
+    },
+    "slc": {
+      "para_que": "In English. For the review and the self-assessment: induction in Appendix B, §B.2, and Definitions 3.8 and 3.9 in §3.2, on injective and surjective functions. The book doesn't publish solutions to its problems."
+    },
+    "criterio-divisibilidad": {
+      "para_que": "In Spanish; the English edition is “Divisibility rule.” After the class, read the rules for 3, 4 and 9 in “Criterio de divisibilidad en base 10” and explain each one with the remainder that 10 or 100 leaves, as in reading 2."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "A multiplication that passes two checks · 10 min",
+      "texto": "A fictional case. In a test inventory spreadsheet someone multiplied 3721 · 418 by hand and wrote down 1 555 738. A colleague checks with the last digit: 1 · 8 = 8, and the result ends in 8. Another colleague checks with the sum of the digits, as in casting out nines, and it also passes. Without doing the full multiplication, can you tell whether the calculation is right? What does each check guarantee when it passes, and what when it fails? Can you think of a check that would catch an error like this one? Save your answer."
+    },
+    "repaso": {
+      "titulo": "Back to remainders, induction and conditionals, without looking · 5 min"
+    },
+    "apertura": {
+      "titulo": "Adding and multiplying with remainders · 5 min",
+      "para_que": "In English, with English subtitles (⚙). From 8:11 to the end, write down which two operations Albert Meyer says respect congruence and the phrase about equality he uses to sum it up. Then write down each step he uses to compute the remainder of 287⁹ divided by 4: which number he replaces with which, and why he's allowed to."
+    },
+    "lectura": {
+      "titulo": "Replacing a number with its remainder · 6 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "Powers, induction and the sum of the digits · 5 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-3": {
+      "titulo": "Can you solve for it? · 5 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 4 min"
+    },
+    "practica": {
+      "titulo": "Calculations with remainders on paper · 165 min"
+    },
+    "contraste": {
+      "titulo": "Compare your predictions · 10 min"
+    },
+    "error": {
+      "titulo": "Review the study notes · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Your decision and its evidence · 30 min"
+    }
+  }
+}

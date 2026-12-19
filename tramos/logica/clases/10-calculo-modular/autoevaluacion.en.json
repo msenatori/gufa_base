@@ -1,0 +1,46 @@
+{
+  "original": "3dde81803148",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Today is Thursday. What day of the week will it be 10⁶ days from now?",
+      "opciones": [
+        "Thursday: 10⁶ − 1 = 999 999 is a multiple of 7, so you come back to the same day",
+        "Friday: 10 ≡ 3 (mod 7), 3⁶ = 729 ≡ 1, and one day after Thursday is Friday",
+        "Monday: 10 ≡ 3 (mod 7), so 10⁶ ≡ 3 · 6 = 18 ≡ 4, and four days after Thursday is Monday"
+      ],
+      "explicacion": "What matters is the remainder of 10⁶ divided by 7. Since 10 ≡ 3, 10⁶ ≡ 3⁶, and 3⁶ = 729 = 7 · 104 + 1. Moving forward 10⁶ days is moving forward a multiple of 7 plus one day: Friday. The first option does the calculation right and reads it wrong: if 999 999 is a multiple of 7, then 10⁶ = 999 999 + 1 leaves remainder 1, not 0. The third confuses the power with a product: 3⁶ is 3 multiplied by itself six times, not 3 · 6. Always check what the remainder you computed stands for: here, how many extra days there are after the full weeks.\n\nOur own case based on Wikipedia contributors, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291) (in Spanish), section \"Proposiciones básicas,\" Proposition 3, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    },
+    "final-2": {
+      "enunciado": "Let g: {0, 1, …, 6} → {0, 1, …, 6} be the function that assigns to each z the remainder of 3z divided by 7, and h: {0, 1, …, 5} → {0, 1, …, 5} the one that assigns to it the remainder of 2z divided by 6. Which ones are bijective?",
+      "opciones": [
+        "Only g: it gives 0, 3, 6, 2, 5, 1, 4, all different; h gives 0, 2, 4, 0, 2, 4",
+        "Both: multiplying by a nonzero number never merges two different values into one",
+        "Neither: a remainder of a division can't be a bijective function"
+      ],
+      "explicacion": "g takes each value from 0 to 6 exactly once, so it's injective and surjective. h merges 0 and 3, because 2 · 3 = 6 ≡ 0, and doesn't reach 1, 3 or 5. The difference is in the factor: 3 shares no divisors with 7, and if 3z ≡ 3u (mod 7) then z ≡ u; 2 does share the 2 with 6, and 2 · 0 ≡ 2 · 3. It's the same reason a factor can't always be cancelled in a congruence. The second option carries a rule for integers over to remainders. The third confuses how a function is defined with what it does: a function defined with remainders can be bijective, like g. To decide with a small domain, write the table, as in class 06.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2, Definitions 3.8 and 3.9, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-3": {
+      "enunciado": "Prove by induction that, for every n ≥ 0, n³ − n is a multiple of 3. Point out the line where you use the hypothesis. Then prove it another way, with the classes modulo 3.",
+      "respuesta_modelo": "Base case: 0³ − 0 = 0 = 3 · 0. Step: if k³ − k = 3j for some k ≥ 0, then (k + 1)³ − (k + 1) = k³ + 3k² + 3k + 1 − k − 1 = (k³ − k) + 3k² + 3k = 3j + 3(k² + k) = 3(j + k² + k). The hypothesis is used when replacing k³ − k with 3j. With the classes: n³ − n depends only on the class of n modulo 3, and with n = 0, 1 and 2 it gives 0, 0 and 6, all three multiples of 3.",
+      "explicacion": "In the step, the hard part is expanding (k + 1)³ and recognizing k³ − k inside it: what's left over, 3k² + 3k, is already a multiple of 3 without the hypothesis. The second proof uses the fact that n³ − n is built from products and subtractions, so n can be replaced with its remainder, and three candidates are enough. It also works for negative numbers, which the induction from 0 doesn't cover. The most common mistake is writing (k + 1)³ = k³ + 1, which forgets the middle terms. Another is checking n = 1, 2, 3 and taking the rest as settled.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Appendix B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-4": {
+      "enunciado": "Which integers z satisfy 5z ≡ 3 (mod 7)?",
+      "opciones": [
+        "None: 3 / 5 isn't an integer, so no z works",
+        "Those in the class of 1: 3 · 5 = 15 ≡ 1 (mod 7)",
+        "Those in the class of 2: 5 · 2 = 10 ≡ 3 (mod 7)"
+      ],
+      "explicacion": "With z from 0 to 6, 5z is 0, 5, 10, 15, 20, 25 and 30, which leave remainders 0, 5, 3, 1, 6, 4 and 2: only z = 2 gives 3. The solutions are z = 2 + 7k for every integer k. The first option looks for a solution among the rational numbers, but in a congruence you're looking for integers, and the 7 lets you add multiples: 3 + 7 = 10 = 5 · 2. The second multiplies by 5 instead of solving for z: with z = 1, 5 · 1 = 5, not 3. Always check the solution in the original congruence.\n\nOur own case. That with a small modulus you can try every value is in Oscar Levin, [Discrete Mathematics: An Open Introduction, §6.2](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html), *Solving Congruences*, which is only linked."
+    },
+    "final-5": {
+      "enunciado": "Claim: for every integer n, n² leaves remainder 0, 1 or 4 when divided by 5. Which of these pieces of work proves it?",
+      "opciones": [
+        "Computing n² for every n from 1 to 30 and checking that no remainder is 2 or 3",
+        "Trying n from 0 to 4: every integer is congruent to one of them, and n² ≡ r² if n ≡ r",
+        "An induction from n = 0, because a \"for every\" claim can only be proved by induction"
+      ],
+      "explicacion": "If n ≡ r (mod 5), the product rule gives n² ≡ r², and r is 0, 1, 2, 3 or 4. Since 0² = 0, 1² = 1, 2² = 4, 3² = 9 ≡ 4 and 4² = 16 ≡ 1, the remainder of n² is 0, 1 or 4 for every integer, negative ones included. The first option piles up examples: thirty cases don't prove a \"for every\" about infinitely many integers, even if all of them satisfy it here. The third demands a method that isn't the only one, and besides, an induction from 0 leaves out the negative numbers. Choose the method by what the claim asks for: if it depends only on the class, the candidates are enough.\n\nOur own case based on Wikipedia contributors, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291) (in Spanish), section \"Proposiciones básicas,\" Proposition 2, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    }
+  }
+}

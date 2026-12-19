@@ -1,0 +1,28 @@
+{
+  "original": "c53dbfc427af",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "In case A, the classmate divides both sides of 4z ≡ 2 (mod 6) by 2, gets 2z ≡ 1 (mod 6) and concludes that there's no solution. What do the candidates say?",
+      "opciones": [
+        "That he's right: with z from 0 to 5, 4z leaves remainders 0, 4, 2, 0, 4 and 2, and none of them is 1",
+        "That he's wrong: z = 2 and z = 5 satisfy 4z ≡ 2 (mod 6); by dividing by 2 without touching the modulus, he lost them",
+        "That he's wrong: dividing both sides by 2 is allowed, but 2z ≡ 1 (mod 6) does have a solution, z = 3"
+      ],
+      "explicacion": "With z = 0, 1, 2, 3, 4 and 5, 4z is 0, 4, 8, 12, 16 and 20, which leave remainders 0, 4, 2, 0, 4 and 2: z = 2 (8 ≡ 2) and z = 5 (20 ≡ 2) satisfy it. The solutions are the classes of 2 and 5 modulo 6. The step of dividing by 2 changed the solutions: 2z ≡ 1 (mod 6) really has none, because 2z − 1 is odd and can't be a multiple of 6. If the modulus is divided too, 2z ≡ 1 (mod 3), the solution is z ≡ 2 (mod 3), which is exactly 2 and 5 modulo 6. The first option reads the table correctly but looks for 1 instead of 2, the number in the original congruence. The third doesn't try z = 3: 2 · 3 = 6 leaves remainder 0. Before cancelling, compare the solutions before and after.\n\nOur own case. That the modulus is divided too is in Oscar Levin, [Discrete Mathematics: An Open Introduction, §6.2](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html), *Congruence and Division*, which is only linked."
+    },
+    "c3-2": {
+      "enunciado": "In case B, the classmate checked that 2ⁿ + 1 is a multiple of 3 with n = 1, 3, 5 and 7. Is that enough? Is the claim for every odd n true? Justify it, and say what happens with even n.",
+      "respuesta_modelo": "It isn't enough: four examples don't prove a \"for every.\" The claim is true: 2 ≡ −1 (mod 3), so, if n is odd, 2ⁿ ≡ (−1)ⁿ = −1 and 2ⁿ + 1 ≡ 0 (mod 3). If n is even, 2ⁿ ≡ 1 and 2ⁿ + 1 ≡ 2: it's never a multiple of 3. For example, 2² + 1 = 5.",
+      "explicacion": "The rule for powers does the work of an induction that's already done: replacing the base 2 with −1 leaves a power of −1, which is −1 or 1 depending on parity. It can also be proved by induction, moving forward two at a time: 2ⁿ⁺² + 1 = 4(2ⁿ + 1) − 3. The most common mistake is taking the claim as proved by the examples; another is believing that, if it holds for odd numbers, it holds for all of them. The claim is true, but what proves it is the argument, not the cases.\n\nOur own case based on Wikipedia contributors, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291) (in Spanish), section \"Proposiciones básicas,\" Proposition 3, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    },
+    "c3-3": {
+      "enunciado": "How many solutions does 6z ≡ 4 (mod 8) have between 0 and 7?",
+      "opciones": [
+        "Two, z = 2 and z = 6: with z from 0 to 7, 6z leaves remainders 0, 6, 4, 2, 0, 6, 4 and 2",
+        "None: 4 / 6 isn't an integer, so there's no way to solve for z",
+        "Only one, z = 6: dividing by 2 gives 3z ≡ 2 (mod 8), and 3 · 6 = 18 ≡ 2"
+      ],
+      "explicacion": "6 · 2 = 12 = 8 + 4 and 6 · 6 = 36 = 32 + 4: both leave remainder 4, and no other candidate does. The solutions are the classes of 2 and 6 modulo 8, that is, z ≡ 2 (mod 4). The third option divides both sides by 2 without dividing the modulus, and loses the solution 2: 3 · 2 = 6 isn't congruent to 2 modulo 8. The second thinks of division of rational numbers, but in a congruence you're looking for integers. The most common mistake is accepting the first solution that shows up: the table of the eight candidates tells you how many there are.\n\nOur own case. Division with the greatest common divisor is in Oscar Levin, [Discrete Mathematics: An Open Introduction, §6.2](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html), *Congruence and Division*, which is only linked."
+    }
+  }
+}
