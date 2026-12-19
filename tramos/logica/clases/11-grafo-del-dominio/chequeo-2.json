@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "En el video, hay una arista que va del vértice negro al rojo. ¿Dónde se pone el 1 en la matriz de adyacencia?",
+      "opciones": [
+        "En la fila del rojo y la columna del negro, porque la columna es el vértice del que sale la arista",
+        "En las dos casillas, la de la fila del negro y la de la fila del rojo, porque la arista une a los dos",
+        "En la fila del negro y la columna del rojo, porque la fila es el vértice del que sale la arista"
+      ],
+      "correcta": 2,
+      "explicacion": "El video dice que por la arista del negro al rojo se pone un 1 «en la fila del negro, en la columna del rojo», y lo mismo con la del negro al verde. Es la convención de la lectura: la fila es el origen y la columna, el destino. La primera opción es la otra convención, que existe y usan algunos textos, pero no es la del video. La segunda describe la matriz de un grafo no dirigido, que es simétrica; la de un grafo dirigido no tiene por qué serlo, porque una arista de ida no trae la de vuelta. Antes de leer o de escribir una matriz, anotá arriba qué es la fila y qué la columna.\n\nLo que muestra el video de MIT OpenCourseWare, que solo se enlaza. Las dos convenciones están en colaboradores de Wikipedia, [Adjacency matrix](https://en.wikipedia.org/w/index.php?title=Adjacency_matrix&oldid=1384538875), sección *Directed graphs*, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "abierta",
+      "enunciado": "Completá el razonamiento de la lectura: ¿por qué, en todo grafo dirigido finito, la suma de los grados de entrada es igual al número de aristas? ¿Y la de los grados de salida? ¿Qué pasa con una arista de un nodo a sí mismo?",
+      "respuesta_modelo": "Cada arista (u, z) tiene exactamente un destino, z, así que suma 1 al grado de entrada de z y a ningún otro. Al sumar los grados de entrada de todos los nodos, cada arista se cuenta una sola vez: la suma es |E|. Con los grados de salida pasa lo mismo, porque cada arista tiene exactamente un origen, u. Un bucle (u, u) suma 1 al grado de entrada de u y 1 a su grado de salida, y la cuenta sigue cerrando.",
+      "explicacion": "La idea es contar las aristas de dos maneras: agrupadas por destino o agrupadas por origen. Cada arista cae en un solo grupo de cada agrupación, así que los dos totales dan |E|. El error más común es pensar que un nodo con muchas aristas que salen las cuenta dos veces, o que un bucle cuenta doble: en un grafo dirigido, un bucle es una sola arista, con un origen y un destino que coinciden. Mathematics for Computer Science pide demostrar lo mismo por inducción en el número de aristas, en el problema 9.1: eso queda para la práctica.\n\nCaso propio a partir de colaboradores de Wikipedia, [Directed graph](https://en.wikipedia.org/w/index.php?title=Directed_graph&oldid=1351816889), sección *Indegree and outdegree*, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "Esta es la matriz de adyacencia del grafo que queda al tomar del dominio solo los nodos carla, soporte, srv-archivos y pc-02, con las aristas que van entre ellos. La fila es el origen y la columna, el destino.\n\n$$\n\\begin{array}{c|cccc}\n & \\text{carla} & \\text{soporte} & \\text{srv-archivos} & \\text{pc-02} \\\\ \\hline\n\\text{carla} & 0 & 1 & 0 & 0 \\\\\n\\text{soporte} & 0 & 0 & 1 & 1 \\\\\n\\text{srv-archivos} & 1 & 0 & 0 & 0 \\\\\n\\text{pc-02} & 0 & 0 & 0 & 0\n\\end{array}\n$$\n\nEn este grafo de cuatro nodos, ¿qué grados tiene soporte?",
+      "opciones": [
+        "Grado de salida 1 y de entrada 2: la fila cuenta lo que entra y la columna lo que sale",
+        "Grado de salida 2 y de entrada 1: la fila de soporte tiene dos unos y su columna, uno",
+        "Grado de salida 2 y de entrada 2: a soporte también llega una arista desde bruno"
+      ],
+      "correcta": 1,
+      "explicacion": "Con la fila como origen, la suma de la fila de soporte es su grado de salida: los unos de srv-archivos y pc-02 son las aristas (soporte, srv-archivos) y (soporte, pc-02). La suma de su columna es su grado de entrada: el único 1 está en la fila de carla, la arista (carla, soporte). La primera opción lee la matriz con la convención contraria a la que dice el enunciado. La tercera mira el dominio completo, donde bruno también es miembro de soporte, pero bruno no está en este grafo de cuatro nodos: el grado depende del grafo que se está mirando. Fijate también en la fila de pc-02, toda de ceros: en este grafo es un sumidero.\n\nCaso propio y ficticio, con la convención de colaboradores de Wikipedia, [Adjacency matrix](https://en.wikipedia.org/w/index.php?title=Adjacency_matrix&oldid=1384538875), sección *Directed graphs*, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    }
+  ]
+}

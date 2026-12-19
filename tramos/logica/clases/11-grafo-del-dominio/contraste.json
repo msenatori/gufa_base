@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "con-1",
+      "tipo": "opcion",
+      "enunciado": "Revisá tu bloque de Mathematics for Computer Science. En el grafo de la divisibilidad en {1, 2, …, 12}, con una arista de a a b cuando a divide a b, ¿cuál es el grado de entrada de 12?",
+      "opciones": [
+        "1: de 12 solo sale el bucle que va de 12 a sí mismo",
+        "5: los números menores que 12 que lo dividen, 1, 2, 3, 4 y 6",
+        "6: los divisores de 12 entre 1 y 12, contando el bucle de 12"
+      ],
+      "correcta": 2,
+      "explicacion": "Las aristas que llegan a 12 salen de sus divisores: 1, 2, 3, 4, 6 y el mismo 12, por el bucle. Son 6. La primera opción cuenta lo que sale de 12, su grado de salida: el único múltiplo de 12 entre 1 y 12 es 12. La segunda olvida el bucle, que también es una arista con destino 12. Para no confundirte, escribí la arista con su origen y su destino antes de contarla: «de 4 a 12, porque 4 divide a 12».\n\nA partir de la figura 9.5 de Eric Lehman, F. Thomson Leighton y Albert R. Meyer, [Mathematics for Computer Science](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/resources/mit6_042js15_textbook_pdf/), que solo se enlaza."
+    },
+    {
+      "id": "con-2",
+      "tipo": "opcion",
+      "enunciado": "En tu matriz del grafo de seis nodos (bruno, carla, eli, ventas, soporte y pc-01, con las aristas que van entre ellos), ¿qué grado de entrada tiene carla?",
+      "opciones": [
+        "0: la única arista que llega a carla sale de srv-archivos, que quedó afuera",
+        "1: en el dominio llega a carla la arista de la sesión que guarda srv-archivos",
+        "2: la fila de carla tiene dos unos, en las columnas de soporte y de pc-01"
+      ],
+      "correcta": 0,
+      "explicacion": "En el dominio completo llega a carla una sola arista, (srv-archivos, carla). srv-archivos no está entre los seis nodos, así que esa arista no entra en este grafo y la columna de carla queda en cero. La segunda opción da el grado en el dominio completo, no en el grafo de seis nodos. La tercera suma la fila, que da el grado de salida: carla es miembro de soporte y administra pc-01. Los grados dependen del grafo que se mira; al recortar nodos, se pierden las aristas que iban o venían de ellos.\n\nCaso propio y ficticio."
+    },
+    {
+      "id": "con-3",
+      "tipo": "opcion",
+      "enunciado": "En tu dictamen, sobre la afirmación (ii): ¿qué renglón agregado a aristas.csv haría que la suma de los grados de entrada deje de coincidir con la cantidad de renglones?",
+      "opciones": [
+        "Un renglón repetido, como un segundo ana,ventas,miembro_de, porque esa arista se contaría dos veces",
+        "Ninguno: cada renglón suma 1 a un grado de entrada y 1 a uno de salida, esté bien, repetido o invertido",
+        "Un renglón invertido, como bruno,pc-01,sesion_de, porque bruno ganaría una arista de salida que no tenía"
+      ],
+      "correcta": 1,
+      "explicacion": "La suma de los grados de entrada cuenta renglones, uno por uno, por su destino. Un renglón repetido suma 1 más a ventas y también 1 más a la cantidad de renglones; un renglón invertido suma 1 a la entrada de pc-01 y 1 a los renglones. Las dos sumas siguen iguales a los renglones. Por eso la cuenta controla una tabla hecha a mano, y no el contenido del archivo. Para encontrar un repetido hay que buscar renglones iguales, y para un invertido, revisar los tipos de nodo de cada renglón.\n\nCaso propio y ficticio, comprobado con el programa grados.py sobre copias del archivo con un renglón repetido y con uno invertido."
+    }
+  ]
+}

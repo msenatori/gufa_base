@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un equipo arma un grafo de dependencias de un sistema de prueba, en el que cada flecha u → z quiere decir «una falla en u alcanza a z». Su inventario dice: «la aplicación web usa la biblioteca de registros». Si la biblioteca tiene una falla, la aplicación que la usa queda expuesta. ¿Qué arista va en el grafo?",
+      "opciones": [
+        "biblioteca → aplicación, porque una falla en la biblioteca alcanza a la aplicación que la usa",
+        "aplicación → biblioteca, porque la frase nombra primero a la aplicación, que es la que usa",
+        "Las dos, aplicación → biblioteca y biblioteca → aplicación, porque usar algo las une a las dos"
+      ],
+      "correcta": 0,
+      "explicacion": "La regla del grafo dice qué significa la flecha: una falla en el origen alcanza al destino. Una falla en la biblioteca alcanza a la aplicación, así que la arista es biblioteca → aplicación. La segunda opción sigue el orden de la frase, el mismo error que escribir una sesión del usuario al equipo. La tercera agrega una arista que el dato no sostiene: una falla de la aplicación no tiene por qué alcanzar a la biblioteca. Con cualquier grafo nuevo, primero escribí qué dice una flecha y después preguntá, para cada dato, qué consigue o qué alcanza el origen.\n\nCaso propio y ficticio, con la misma pregunta que decide el sentido en los grafos de ataque."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "¿Puede existir un grafo dirigido de cuatro nodos cuyos grados de salida sean 2, 2, 1 y 0 y cuyos grados de entrada sean 1, 1, 1 y 1?",
+      "opciones": [
+        "Sí: a cada nodo le llega una arista, así que ninguno queda aislado y el grafo se puede dibujar sin problema",
+        "No: los grados de salida suman 5 y los de entrada 4, y las dos sumas tienen que dar la cantidad de aristas",
+        "Sí, si se admiten bucles: un bucle suma 1 al grado de salida de un nodo sin sumar a su grado de entrada"
+      ],
+      "correcta": 1,
+      "explicacion": "Cada arista suma 1 a un grado de salida y 1 a un grado de entrada, así que en todo grafo dirigido las dos sumas son iguales a la cantidad de aristas. Acá darían 5 aristas por un lado y 4 por el otro: no hay grafo posible. La primera opción mira cada nodo por separado y no la cuenta total. La tercera se equivoca con los bucles: un bucle (u, u) suma 1 a la salida y 1 a la entrada del mismo nodo. Antes de dibujar un grafo a partir de sus grados, sumá las dos listas: si no coinciden, no hace falta probar.\n\nCaso propio a partir de colaboradores de Wikipedia, [Directed graph](https://en.wikipedia.org/w/index.php?title=Directed_graph&oldid=1351816889), sección *Indegree and outdegree*, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "En un grafo dirigido con nodos 0 a 5, de cada nodo k sale una arista al nodo 2k mod 6. ¿Qué dicen sus grados sobre la regla k ↦ 2k mod 6, como función de {0, …, 5} en sí mismo?",
+      "opciones": [
+        "Que es una función que no es inyectiva ni sobreyectiva: a 0, 2 y 4 llegan dos aristas, y a 1, 3 y 5 ninguna",
+        "Que es biyectiva: de cada nodo sale una sola arista, así que a cada nodo le llega una sola, como con 3k mod 7",
+        "Que no es una función: a 0 llegan dos aristas, la de 0 y la de 3, y una función no puede juntar dos flechas"
+      ],
+      "correcta": 0,
+      "explicacion": "Las aristas son 0 → 0, 1 → 2, 2 → 4, 3 → 0, 4 → 2 y 5 → 4. De cada nodo sale exactamente una: eso dice que la regla es una función. A 0 llegan las de 0 y 3, a 2 las de 1 y 4, y a 4 las de 2 y 5: dos nodos van al mismo, así que no es inyectiva. A 1, 3 y 5 no llega ninguna: no es sobreyectiva. La segunda opción traslada lo que pasó con 3k mod 7: ahí 3 no comparte divisores con 7, y acá 2 sí comparte el 2 con 6. La tercera confunde lo que pide una función, una sola flecha que sale de cada nodo, con lo que pide una inyectiva. En el grafo de una función, el grado de salida dice si es función, y el de entrada, si es inyectiva o sobreyectiva.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2, definiciones 3.8 y 3.9, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Negá la afirmación «todo usuario del dominio de prueba tiene al menos una arista que sale». Después, con los archivos de la práctica, decidí cuál de las dos es verdadera y mostrá la evidencia.",
+      "respuesta_modelo": "La negación es «hay al menos un usuario del dominio de prueba del que no sale ninguna arista». Es verdadera: de eli no sale ninguna arista, porque eli no aparece como origen en ningún renglón de aristas.csv; solo aparece como destino, en pc-01,eli,sesion_de. Por eso la afirmación original es falsa, y eli es el contraejemplo.",
+      "explicacion": "Negar un «para todo» da un «existe» con la propiedad negada, y negar «al menos una arista» da «ninguna arista». El error más común es negar solo la segunda parte y escribir «todo usuario no tiene aristas que salen», que es mucho más fuerte y también falso: de ana sale una. Otro error es mirar los usuarios que tienen aristas y olvidar los que no aparecen como origen. Para decidir, alcanza con encontrar un usuario sin aristas que salgan; para la afirmación original habría que revisar los cinco.\n\nCaso propio y ficticio. Que negar un «para todo» da un «existe» con la negación adentro está en P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "En un grafo dirigido con nodos 0 a 9, de cada nodo k sale una arista al nodo k² mod 10. ¿Qué nodos tienen grado de entrada 0?",
+      "opciones": [
+        "2, 3, 7 y 8: ningún cuadrado deja esos restos al dividir por 10",
+        "Ninguno: de cada nodo sale una arista, así que a cada nodo le llega una",
+        "0, 1, 5 y 6, además de 2, 3, 7 y 8: sus aristas van a ellos mismos"
+      ],
+      "correcta": 0,
+      "explicacion": "Los restos de k² al dividir por 10, con k de 0 a 9, son 0, 1, 4, 9, 6, 5, 6, 9, 4 y 1. Llegan aristas a 0, 1, 4, 5, 6 y 9, y a 2, 3, 7 y 8 no llega ninguna. La segunda opción supone que la regla es biyectiva; acá 2 y 8 van los dos a 4, y lo que sobra en un nodo falta en otro, porque las dos sumas de grados dan 10. La tercera no cuenta los bucles como aristas que llegan: 0 → 0, 1 → 1, 5 → 5 y 6 → 6 tienen destino en su propio nodo, así que esos nodos tienen grado de entrada al menos 1. Para encontrar las fuentes de un grafo dado por una regla, calculá todas las imágenes y fijate cuáles no aparecen.\n\nCaso propio a partir de colaboradores de Wikipedia, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291), sección «Proposiciones básicas», proposición 2, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "En el video de MIT OpenCourseWare, ¿qué se dice de una arista que va de un vértice a otro y de la que va al revés, y con qué se identifica un grafo dirigido?",
+      "opciones": [
+        "Que son la misma arista escrita de dos maneras, y que un grafo dirigido es lo mismo que un conjunto de vértices sin orden",
+        "Que no son la misma arista, y que un grafo dirigido es lo mismo que una relación binaria en sus vértices",
+        "Que no son la misma arista, y que un grafo dirigido es lo mismo que una función de los vértices en los vértices"
+      ],
+      "correcta": 1,
+      "explicacion": "El video escribe una arista como un par ordenado de vértices, que va del primero al segundo, y aclara que en un grafo dirigido la arista de un vértice a otro no es la misma que la que vuelve. Después dice que un grafo dirigido es lo mismo que una relación binaria en los vértices: cada arista relaciona un vértice con otro, y toda relación binaria se puede dibujar como grafo. La primera opción describe un grafo no dirigido, donde la arista es el conjunto de sus dos vértices y el orden no importa. La tercera confunde relación con función: una función pide que de cada vértice salga exactamente una arista, y un grafo dirigido puede tener nodos de los que salen varias o ninguna. Para no confundirte, preguntate si importa el orden del par y cuántas aristas pueden salir de un nodo.\n\nLo que muestra el video de MIT OpenCourseWare, que solo se enlaza, con la comparación con las funciones agregada."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "En un grafo de ataque, cada flecha u → z quiere decir: «quien controla u consigue, con eso, el control o los privilegios de z». Un inventario dice: «diego tiene una sesión abierta en pc-02». Cuando alguien inicia sesión en un equipo, sus credenciales pueden quedar en la memoria de ese equipo. ¿Qué arista representa este dato?",
+      "opciones": [
+        "diego → pc-02, porque la frase empieza por diego y después nombra el equipo donde abrió la sesión",
+        "Una en cada sentido, diego → pc-02 y pc-02 → diego, porque una sesión une a los dos nodos",
+        "pc-02 → diego, porque quien controla pc-02 puede sacar las credenciales de diego"
+      ],
+      "correcta": 2,
+      "explicacion": "La pregunta que decide el sentido es qué se consigue al controlar el origen. Quien controla pc-02 puede sacar de la memoria las credenciales que dejó diego: pc-02 → diego. La primera opción sigue el orden de las palabras, que no dice nada sobre quién consigue qué: con la cuenta de diego no se gana nada sobre pc-02 por esta sesión. La segunda trata la sesión como un vínculo sin sentido, como en un grafo no dirigido, y agrega una arista que el dato no sostiene. El error más común es copiar los nombres en el orden de la frase; antes de escribir una arista, decí en voz alta «si controlo el primero, consigo el segundo» y fijate si es verdad.\n\nCaso propio y ficticio. El sentido de las aristas de sesión, del equipo al usuario, es el de SpecterOps, [HasSession](https://bloodhound.specterops.io/resources/edges/has-session), sección *Edge Schema*, documentación con licencia Apache 2.0 que se enlaza."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Escribí como pares ordenados estos tres datos del mismo inventario: «el grupo soporte es administrador de srv-archivos», «carla tiene una sesión abierta en srv-archivos» y «carla es miembro del grupo soporte». Después, seguí las flechas desde soporte. ¿Qué notás?",
+      "respuesta_modelo": "(soporte, srv-archivos), (srv-archivos, carla) y (carla, soporte). Siguiendo las flechas desde soporte se pasa a srv-archivos, de ahí a carla y de carla se vuelve a soporte: las tres aristas forman una vuelta.",
+      "explicacion": "La administración va del que administra al equipo; la sesión, del equipo al usuario, porque quien controla el equipo puede sacar sus credenciales; la membresía, del miembro al grupo. El error más común es escribir (carla, srv-archivos) por el orden de la frase de la sesión; con esa arista la vuelta no aparece. La vuelta dice algo del dominio: quien tenga los privilegios de soporte puede llegar a las credenciales de carla, y quien tenga las de carla tiene los privilegios de soporte. Las vueltas de un grafo vuelven en las clases siguientes, porque una búsqueda tiene que darse cuenta de que ya pasó por un nodo.\n\nCaso propio y ficticio, con el sentido de las aristas de SpecterOps, [About BloodHound Edges](https://bloodhound.specterops.io/resources/edges/overview), documentación con licencia Apache 2.0 que se enlaza."
+    }
+  ]
+}
