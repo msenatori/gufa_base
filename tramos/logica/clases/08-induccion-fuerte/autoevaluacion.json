@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Sea y(1) = 1, y(2) = 5 e y(n) = y(n − 1) + 2y(n − 2) para n ≥ 3. Querés demostrar por inducción fuerte que y(n) = 2ⁿ + (−1)ⁿ para todo n ≥ 1. ¿Qué casos base hacen falta, y desde qué k + 1 tiene que valer el paso?",
+      "opciones": [
+        "Solo y(1), con el paso desde k + 1 = 2: la fórmula da bien en n = 1 y la hipótesis fuerte cubre lo demás",
+        "y(1) e y(2), con el paso desde k + 1 = 3, porque usa y(k) e y(k − 1) y la regla vale desde n = 3",
+        "y(1), y(2) e y(3), porque el paso trabaja con tres valores: y(k + 1), y(k) e y(k − 1)"
+      ],
+      "correcta": 1,
+      "explicacion": "El paso usa y(k) e y(k − 1): retrocede dos lugares, así que hacen falta dos casos base. y(1) = 2 − 1 = 1 e y(2) = 4 + 1 = 5. Desde k + 1 = 3, por la hipótesis, y(k + 1) = 2ᵏ + (−1)ᵏ + 2(2ᵏ⁻¹ + (−1)ᵏ⁻¹) = 2ᵏ⁺¹ + (−1)ᵏ⁻¹(2 − 1) = 2ᵏ⁺¹ + (−1)ᵏ⁺¹. Con números, y(3) = 5 + 2 = 7 = 8 − 1. La primera opción olvida que la regla no da y(2): para k + 1 = 2 usaría y(0), que no existe. La tercera cuenta y(k + 1) entre los casos usados, pero ese es el que se quiere demostrar.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Una función g: ℕ → ℕ cumple g(0) = 0, g(1) = 1 y g(n) = g(n − 2) + 2 para todo n ≥ 2. ¿Qué podés demostrar?",
+      "opciones": [
+        "Por inducción fuerte, con casos base g(0) y g(1), que g(n) = n para todo n; entonces g es biyectiva de ℕ en ℕ",
+        "Por inducción simple, con caso base g(0), que g(n) = n para todo n, porque de g(k) = k sale g(k + 1) = k + 1",
+        "Por inducción, con caso base g(0), que g(n) = n solo para los pares; en los impares g no queda definida"
+      ],
+      "correcta": 0,
+      "explicacion": "P(n) es «g(n) = n». El paso, para k + 1 ≥ 2, usa P(k − 1): g(k + 1) = g(k − 1) + 2 = (k − 1) + 2 = k + 1. Retrocede dos lugares, así que hacen falta g(0) = 0 y g(1) = 1. Con g(n) = n, cada valor tiene exactamente una preimagen: g es inyectiva y sobreyectiva, como en la clase 06. La segunda opción usa una regla que no está: nada relaciona g(k + 1) con g(k). La tercera olvida que g(1) está dado: desde g(1), la regla da todos los impares.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2, definiciones 3.8 y 3.9, y apéndice B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Sea Q una relación en ℕ que es transitiva y que tiene el par (k, k + 2) para todo k ∈ ℕ. ¿Para qué n ≥ 1 podés asegurar que (0, n) ∈ Q?",
+      "opciones": [
+        "Para todo n ≥ 1: la transitividad encadena los pares (k, k + 2) y así se llega a cualquier número",
+        "Para ninguno: sin el par (0, 1) la cadena no tiene de dónde arrancar, y la transitividad no lo agrega",
+        "Solo para los pares: la cadena 0, 2, 4, … avanza de a 2, y para los impares no se puede asegurar"
+      ],
+      "correcta": 2,
+      "explicacion": "Por inducción, con P(m) = «(0, 2m) ∈ Q»: (0, 2) está dado, y si (0, 2m) ∈ Q, con (2m, 2m + 2) y la transitividad queda (0, 2m + 2) ∈ Q. Es un paso que retrocede dos lugares con un solo caso base: cubre una sola cadena, como el ejemplo de las fichas con un solo caso base. Para los impares no se puede asegurar: la relación «i < j y j − i es par» es transitiva, tiene todos los pares (k, k + 2) y no tiene (0, 1) ni (0, 3). Un contraejemplo así muestra que de las hipótesis no sale. La segunda opción olvida que (0, 2) es uno de los pares dados.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, definición 2.4, y apéndice B, §§B.2–B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Demostrá por inducción fuerte que todo entero n ≥ 1 se escribe como 2ⁱ · m, con i ≥ 0 y m impar. ¿Qué caso anterior usás en el paso cuando k + 1 es par? ¿Alcanzaba la inducción simple, con hipótesis P(k)?",
+      "respuesta_modelo": "Caso base: 1 = 2⁰ · 1. Paso: sea k ≥ 1 y supongamos P(j) para todo j con 1 ≤ j ≤ k. Si k + 1 es impar, k + 1 = 2⁰ · (k + 1). Si es par, k + 1 = 2 · j con j = (k + 1)/2, que está entre 1 y k. Por la hipótesis, j = 2ⁱ · m con m impar, así que k + 1 = 2ⁱ⁺¹ · m. Se usa P((k + 1)/2), no P(k): la inducción simple no alcanzaba así.",
+      "explicacion": "Para 40, el paso usa 20, que a su vez usa 10 y después 5: 40 = 2³ · 5. Saber cómo se escribe 39 no ayuda con 40. Con k ≥ 1, j = (k + 1)/2 cumple 1 ≤ j ≤ k, así que siempre está cubierto, y alcanza con un caso base. El error más común es usar P(k) en el caso par. Otro es olvidar el caso impar, que no usa la hipótesis.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Una demostración por inducción fuerte de P(n) para todo n ≥ 0 tiene un paso que, para cada k + 1 ≥ 1, usa solo P(⌊(k + 1)/2⌋), la mitad de k + 1 redondeada hacia abajo. ¿Qué casos base hacen falta?",
+      "opciones": [
+        "Alcanza con P(0): para todo k + 1 ≥ 1, la mitad redondeada está entre 0 y k, así que está cubierta",
+        "P(0) y P(1): el paso salta a la mitad, y con k + 1 = 1 la mitad redondeada es 0, que no se puede usar",
+        "Casos base hasta la mitad del n más grande que se quiera, porque el salto del paso crece con n"
+      ],
+      "correcta": 0,
+      "explicacion": "Lo que decide no es cuánto retrocede el paso, sino si el caso que usa está cubierto. Para k + 1 = 1 usa P(0), que es el caso base. Para k + 1 = 2 usa P(1), que salió del paso. Para k + 1 = 7 usa P(3). En general, 0 ≤ ⌊(k + 1)/2⌋ ≤ k para todo k ≥ 0. La segunda opción se equivoca en eso: P(0) se puede usar, porque es el caso base. La tercera confunde cuánto retrocede el paso con cuántos casos base hacen falta: en los primos también retrocedía cada vez más, y alcanzó uno.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "logica/08",
+  "titulo": "Inducción fuerte",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 07, recuperá cómo es una demostración por inducción: el enunciado P(n), el caso base, la hipótesis inductiva para un k cualquiera y el paso de P(k) a P(k + 1).",
+    "De Lógica 03, recuperá que un «para todo» sobre un conjunto vacío es verdadero, y de Lógica 02, cómo se demuestra un condicional suponiendo el antecedente."
+  ],
+  "entender": [
+    "Por qué el paso puede suponer todos los casos anteriores, desde el caso base hasta k, y por qué eso no demuestra más que la inducción simple.",
+    "Por qué cada caso que usa el paso tiene que estar cubierto, y cómo eso decide cuántos casos base hacen falta y desde qué k + 1 vale el paso."
+  ],
+  "construir": {
+    "que": "Una demostración por inducción fuerte en la que se marcan los casos anteriores que usa el paso, los casos base que hacen falta y el renglón donde se usa la hipótesis.",
+    "comprobar": "Antes de demostrar, hacé una tabla con los primeros valores. Escribí el paso con el primer k + 1 donde lo usás, con números, y verificá que cada caso que usa sea uno de tus casos base o ya haya salido del paso. Si algún caso que usa el paso queda antes del primer n de la afirmación, falta un caso base."
+  },
+  "objetivos": [
+    "Identificar qué casos anteriores usa el paso de una demostración y decidir si alcanza la inducción simple o hace falta la fuerte.",
+    "Determinar cuántos casos base hacen falta y desde qué k + 1 vale el paso, según qué casos usa.",
+    "Demostrar por inducción fuerte afirmaciones sobre montos, sucesiones con dos términos anteriores y descomposiciones en partes más chicas.",
+    "Detectar en una demostración incompleta el caso que usa el paso y nadie demostró, y decir qué queda demostrado después del arreglo."
+  ],
+  "requiere": [
+    "logica/07"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "slc",
+      "grupo": "base",
+      "para_que": "En inglés. La inducción fuerte de las lecturas, por qué alcanza y por qué con k = 0 el paso ya incluye el caso base salen del apéndice B, §B.3. Para el repaso y la autoevaluación, además, §2.2, definición 2.4, y §3.2, definiciones 3.8 y 3.9. El libro no publica soluciones de sus problemas."
+    },
+    {
+      "ref": "discreta",
+      "grupo": "base",
+      "para_que": "En inglés. En §4.6 están la estructura de una demostración por inducción fuerte, la proposición 4.6.3 y los ejemplos 4.6.2 y 4.6.4. Practicá con la pregunta de lectura 1 y los problemas de práctica 1 y 2, que el libro corrige en el momento, y con los ejercicios adicionales 1, 3 y 8. El apéndice B del libro trae la solución del ejercicio 3, y de los ejercicios 1 y 8 solo una pista."
+    },
+    {
+      "ref": "induccion-fuerte-mit",
+      "grupo": "base",
+      "para_que": "En inglés, con subtítulos en inglés. Albert Meyer presenta el juego de desarmar una pila de bloques y afirma que todas las estrategias empatan. Después de la lectura 1, mirá desde 7:03 la demostración por inducción fuerte y comparala con la que escribiste en el chequeo. Al principio del video está la inducción fuerte con estampillas de 3 y de 5 centavos, otro caso de montos."
+    },
+    {
+      "ref": "induccion-wikipedia",
+      "grupo": "base",
+      "para_que": "En castellano; en inglés está como «Mathematical induction». La equivalencia de la inducción fuerte y la simple, los nombres «fuerte» y «débil» y los casos base adicionales de las lecturas 1 y 2 salen de la sección «Inducción fuerte». Después de la clase, escribí con la estructura de la lectura 1 cómo pasa ahí una demostración fuerte a una simple."
+    },
+    {
+      "ref": "matematica",
+      "grupo": "profundizar",
+      "para_que": "En inglés, del mismo curso que el video. Después de la clase, leé §5.2: la regla de la inducción fuerte, los productos de primos, el cambio con monedas y, en §5.2.4, el juego de la pila de bloques con su teorema 5.2.1. En §5.3 se explica por qué la inducción fuerte no demuestra más que la simple y por qué igual conviene decir cuál se usa. Compará su manera de escribir la hipótesis con la de la lectura 1."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-2"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Fichas de 4 y de 5 · 10 min",
+      "texto": "Caso ficticio. Un servicio de prueba cobra en créditos y solo acepta fichas de 4 y de 5 créditos, sin vuelto. Una colega comprobó dos cosas: que se pueden pagar exactamente 12, 13, 14 y 15 créditos, y que, si se puede pagar un monto, se puede pagar ese monto más 4, agregando una ficha de 4. Otro colega comprobó solo que se pueden pagar 12, y usó la misma regla. ¿El trabajo de cuál de los dos te permite asegurar que se pueden pagar 1000 créditos? ¿Y 1001? ¿Qué montos asegura cada uno? Guardá tu respuesta.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Volvé a la inducción, los cuantificadores y las funciones sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "apertura",
+      "tipo": "recurso",
+      "titulo": "Desarmar una pila de bloques · 3 min",
+      "ref": "induccion-fuerte-mit",
+      "desde": "4:32",
+      "hasta": "7:03",
+      "para_que": "En inglés, con subtítulos en inglés (⚙). De 4:32 a 7:03, anotá cómo es un movimiento del juego y cuántos puntos da. Anotá también qué dos estrategias se comparan, qué pasó cuando los estudiantes las probaron y qué puntaje afirma el video para una pila de n bloques. La demostración viene después: dejala para después de la lectura 1."
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Cuando el caso anterior no alcanza · 7 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "¿Cuántos casos base? · 6 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "¿Simple o fuerte, y con qué casos? · 5 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 4 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Inducción fuerte en papel · 165 min",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "archivo": "practica.md"
+    },
+    {
+      "id": "contraste",
+      "tipo": "autoevaluacion",
+      "titulo": "Contrastá tus predicciones · 10 min",
+      "sin_ia": true,
+      "archivo": "contraste.json"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá el informe de la demostración · 20 min",
+      "solucion": "error-solucion.md",
+      "archivo": "error.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y su prueba · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

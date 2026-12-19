@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Alguien demostró que P(k) implica P(k + 1) para todo k ≥ 1 y comprobó P(3). ¿Para qué n queda demostrada P(n)? ¿Qué falta para n = 1 y n = 2?",
+      "respuesta_modelo": "Queda demostrada para todo n ≥ 3: la cadena arranca en 3 y el paso solo avanza, de k a k + 1. P(1) y P(2) hay que comprobarlas aparte. Si alguna es falsa, la afirmación vale solo desde donde se pudo arrancar.",
+      "explicacion": "El paso vale para todo k ≥ 1, pero solo empuja hacia adelante: de P(3) a P(4), de P(4) a P(5), y así. Ningún paso va de P(3) a P(2). Que el paso valga también con k = 1 y k = 2 no sirve si nadie comprobó P(1). Si contestaste «para todo n ≥ 1», diste por hecho que la cadena va para atrás. En esta clase vas a ver que, si el paso usa casos más lejanos, la pregunta de desde dónde vale tiene otra parte: cuántos casos hacen falta para arrancar.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. En un sistema de prueba no hay ninguna cuenta con más de 90 días sin uso. ¿Es verdadera la afirmación «toda cuenta con más de 90 días sin uso está bloqueada»? ¿Y «alguna cuenta con más de 90 días sin uso está bloqueada»?",
+      "respuesta_modelo": "La primera es verdadera: ∀x (S(x) → B(x)) solo puede fallar con una cuenta que tenga más de 90 días sin uso y no esté bloqueada, y no hay ninguna. La segunda es falsa: pide que exista al menos una cuenta con más de 90 días sin uso, y no hay.",
+      "explicacion": "Un «para todo» sobre un conjunto vacío es verdadero: no hay ningún caso que lo refute. Cada condicional S(x) → B(x) tiene antecedente falso, y un condicional con antecedente falso es verdadero, como en la clase 02. El «alguna» pide un ejemplo, y no lo hay. Si dijiste que la primera es falsa porque no hay cuentas para comprobar, buscaste ejemplos en lugar de contraejemplos. Lo vas a usar en esta clase: con el primer k, la hipótesis «para todo j menor que k» puede no hablar de ningún caso.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.3, donde se explica que «todos los A son B» es verdadero si no hay ningún A, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Sea h: {1, 2, 3, 4} → {1, 2, 3, 4}, donde h(n) es el resto de dividir 3n por 5. ¿Es inyectiva? ¿Es sobreyectiva? Si tiene inversa, escribila como conjunto de pares.",
+      "respuesta_modelo": "h(1) = 3, h(2) = 1, h(3) = 4 y h(4) = 2. Es inyectiva, porque cada preimagen tiene un solo elemento, y sobreyectiva, porque ninguna está vacía. La inversa es h⁻¹ = {(3, 1), (1, 2), (4, 3), (2, 4)}.",
+      "explicacion": "Primero se calcula: 3, 6, 9 y 12 dejan restos 3, 1, 4 y 2 al dividir por 5. Leída por columnas, cada valor del codominio recibe exactamente una flecha: h⁻¹(1) = {2}, h⁻¹(2) = {4}, h⁻¹(3) = {1} y h⁻¹(4) = {3}. Por eso es biyectiva y la inversa es función, como en la clase 06. La inversa se arma dando vuelta cada par. Un error común es escribir la inversa como «dividir por 3», que no tiene sentido con restos: se arma con los pares.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2, definiciones 3.8 y 3.9, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

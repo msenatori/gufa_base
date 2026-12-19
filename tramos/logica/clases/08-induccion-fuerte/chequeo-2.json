@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso propio. En la clase 07, c(n) era la cantidad de cadenas de n bits sin dos 1 seguidos: c(1) = 2, c(2) = 3 y c(n) = c(n − 1) + c(n − 2) para n ≥ 3. Alguien «demuestra» que c(n) es par para todo n ≥ 1. Caso base: c(1) = 2. Paso: sea k ≥ 1 y supongamos que c(j) es par para todo j con 1 ≤ j ≤ k; entonces c(k + 1) = c(k) + c(k − 1) es suma de dos pares. ¿Dónde falla?",
+      "opciones": [
+        "En el paso con k + 1 = 2: la regla vale desde n = 3, así que c(2) era un caso base, y c(2) = 3 es impar",
+        "En la hipótesis: suponer que c(j) es par para todos los j hasta k ya es suponer lo que se quiere demostrar",
+        "En el paso con k + 1 = 3: c(3) = 5 es impar, y ahí es donde la suma de dos pares deja de dar un par"
+      ],
+      "correcta": 0,
+      "explicacion": "Probá el paso con el primer k. Con k = 1, el paso escribe c(2) = c(1) + c(0), pero la regla vale recién desde n = 3 y c(0) no es ningún caso cubierto: la hipótesis solo habla de j desde 1. Como el paso retrocede dos lugares, hacen falta dos casos base, c(1) y c(2), y c(2) = 3 es impar. La afirmación es falsa desde n = 2. En n = 3 se nota el error, pero no es donde falla el argumento: c(3) = 3 + 2 suma un impar y un par, porque la cadena ya estaba rota. La hipótesis está bien escrita: supone los casos hasta k, no todos. Es la misma trampa que la de los equipos con la misma versión de la clase 07: el paso tiene que funcionar también en el primer k.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "abierta",
+      "enunciado": "Completá la demostración de las fichas de 4 y de 5. ¿Cómo se pagan 14 y 15 créditos? Escribí el paso para k + 1 ≥ 16 y decí por qué el caso que usa está cubierto. ¿De qué caso base salen 16 y 17?",
+      "respuesta_modelo": "14 = 4 + 5 + 5 y 15 = 5 + 5 + 5. Paso: sea k ≥ 15 y supongamos P(j) para todo j con 12 ≤ j ≤ k. Como k + 1 ≥ 16, el monto k + 1 − 4 está entre 12 y k, así que por la hipótesis se puede pagar. Agregando una ficha de 4 se paga k + 1. 16 = 12 + 4 sale de P(12), y 17 = 13 + 4 sale de P(13).",
+      "explicacion": "El paso usa P(k + 1 − 4), no P(k). Por eso hacen falta los cuatro casos base, de 12 a 15: cada uno arranca una cadena que avanza de a 4. 12, 16, 20, … salen de 12. 13, 17, 21, … salen de 13, y lo mismo con 14 y 15. Un error común es escribir el paso desde k + 1 ≥ 13: para 13, el paso usaría 9, que está antes de 12 y no lo cubre la hipótesis, aunque se pueda pagar con 4 + 5. Y para 15 usaría 11, que no se puede pagar. Otro es pagar 14 o 15 con el paso, cuando todavía no hay de dónde sacar k + 1 − 4.\n\nCaso propio y ficticio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "Con las fichas de 4 y de 5, si la demostración tuviera un solo caso base, P(12), y el mismo paso, que agrega una ficha de 4, ¿qué montos quedarían demostrados?",
+      "opciones": [
+        "Todos desde 12: el paso vale para todo k + 1 ≥ 16, y la hipótesis fuerte cubre los montos que quedan en el medio",
+        "Ninguno: con un solo caso base, la inducción fuerte no tiene de dónde partir y la demostración no prueba nada",
+        "Solo 12, 16, 20, 24 y así: el paso salta de a 4 desde 12, y nunca pasa por 13, 14 ni 15"
+      ],
+      "correcta": 2,
+      "explicacion": "Desde 12, el paso lleva a 16, de 16 a 20, y así: los múltiplos de 4 desde 12. Para 13, el paso usaría 9, y para 17, usaría 13, que nadie demostró. La hipótesis fuerte no demuestra nada sola: solo deja usar los casos que ya están cubiertos. Por ejemplo, 1000 = 12 + 4 · 247 queda demostrado, pero 1001 no, aunque se pueda pagar. Con un solo caso base algo se demuestra, así que la segunda opción también es incorrecta.\n\nCaso propio y ficticio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}
