@@ -1,5 +1,5 @@
 {
-  "original": "7e6bd499a36d",
+  "original": "2ba79c562145",
   "recursos": {
     "forallx": {
       "titulo": "forall x: Calgary (fall 2025)",
@@ -27,7 +27,7 @@
     },
     "slc": {
       "titulo": "Sets, Logic, Computation (revision 17052d6, November 30, 2026)",
-      "por_que": "In Chapter 1, define set, subset, union, intersection and difference, and prove inclusions by following an arbitrary element."
+      "por_que": "In Chapter 1, define set, subset, union, intersection and difference, and prove inclusions by following an arbitrary element. In Chapter 2, decide whether a relation is reflexive, symmetric or transitive."
     },
     "union-interseccion": {
       "titulo": "Intersection and union of sets",
@@ -36,6 +36,18 @@
     "algebra-conjuntos": {
       "titulo": "Álgebra de conjuntos",
       "por_que": "Compare your membership tables with the distributive and De Morgan laws for sets."
+    },
+    "dados-efron": {
+      "titulo": "You'll Never Win This Game",
+      "por_que": "Follow how four dice form a chain in which each one beats the next, and decide whether you can conclude from that who beats whom."
+    },
+    "dados-no-transitivos": {
+      "titulo": "Dados no transitivos",
+      "por_que": "Compare the faces of Efron’s dice and check why the relation “beats” isn’t transitive."
+    },
+    "relacion-equivalencia": {
+      "titulo": "Relación de equivalencia",
+      "por_que": "See how a reflexive, symmetric and transitive relation splits a set into classes that don’t overlap."
     }
   }
 }

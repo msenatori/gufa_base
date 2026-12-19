@@ -1,0 +1,28 @@
+{
+  "original": "1d7e4fc9697f",
+  "preguntas": {
+    "con-1": {
+      "enunciado": "Go back to your workshop plan block. Which pairs did you add to P to make it transitive?",
+      "opciones": [
+        "(web, terminal) and (crypto, terminal)",
+        "(terminal, web) and (terminal, crypto)",
+        "Only (terminal, web), because web requires two workshops"
+      ],
+      "explicacion": "The paths terminal → networks → web, terminal → scripts → web and terminal → networks → crypto require (terminal, web) and (terminal, crypto). With those two, the new paths already have their shortcut. (web, terminal) and (crypto, terminal) are pairs of P⁻¹, turned around: if you add them to P you build a cycle, as in step 6. If you added only (terminal, web), you missed the path that ends in crypto.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.7, Definition 2.40, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "con-2": {
+      "enunciado": "In your verdict on the keys, which servers, besides web, does whoever controls web reach?",
+      "opciones": [
+        "vpn, wiki, dev, db and backup",
+        "Only vpn, the only one web has a key for",
+        "vpn, wiki and dev, because db is three keys away"
+      ],
+      "explicacion": "From web you log in to vpn. With vpn’s keys you log in to wiki and to dev, and from either of them, to db. With db’s key you log in to backup. Each key you take gives you the keys of the next server, and there’s no limit on the number of steps. “Only vpn” looks at web’s direct keys. The third cuts the path at an arbitrary length: db is three keys away, but you still get there.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.7, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "con-3": {
+      "enunciado": "In Levin’s Additional Exercise 7, which step of the argument fails? Which relation did you use to show it?",
+      "respuesta_modelo": "It fails when it moves to every element: the argument uses an arrow a → b, and an element with no arrows going out has none. The empty relation on {1} is symmetric and transitive, and isn’t reflexive.",
+      "explicacion": "Symmetry and transitivity are universals with an arrow. For an element without pairs, neither requires anything, so there’s nowhere to get its loop from. Any symmetric and transitive relation with a loose element works, for example {(1, 1)} on {1, 2}. If you answered that symmetry or transitivity fails, check again: the problem isn’t what the argument uses, but whom it applies it to.\n\nOur own case based on Additional Exercise 7 of Oscar Levin, [Discrete Mathematics: An Open Introduction, §2.6](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html), which is only linked."
+    }
+  }
+}

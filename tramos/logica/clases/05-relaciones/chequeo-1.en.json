@@ -1,0 +1,28 @@
+{
+  "original": "cb3f78a24622",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "In the video, the first criterion Kevin tries to pick the best die is adding up its faces. Which die does that criterion pick, and what happens when it plays against B?",
+      "opciones": [
+        "A, which heads the chain, and it beats B in 24 of the 36 outcomes",
+        "C, whose faces add up to 20, and it beats B in 24 of the 36 outcomes",
+        "C, whose faces add up to 20, and B beats it in 24 of the 36 outcomes"
+      ],
+      "explicacion": "C adds up to 6 + 6 + 2 + 2 + 2 + 2 = 20, more than B and D (18) and A (16). But against B, which has every face at 3, C wins only when it rolls a 6: 12 of the 36 outcomes. B wins the other 24. The sum doesn’t say who wins more often, because a 6 is worth the same as a 4 when the opponent rolled a 3. A does beat B 24 to 12, but A isn’t the die the sum picks: it’s the one heading the chain A, B, C, D that Kevin shows later.\n\nThe faces are those of Efron’s dice, from Wikipedia contributors, [Intransitive dice](https://en.wikipedia.org/w/index.php?title=Intransitive_dice&oldid=1391517849), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The sum criterion is the one in the Vsauce2 video, which is only linked."
+    },
+    "c1-2": {
+      "enunciado": "Imagine a chess tournament. Ana beat Beto and Beto beat Caro. Ana and Caro haven’t played yet. What can you be sure of about that game?",
+      "opciones": [
+        "That Ana wins, because if she’s better than Beto and Beto is better than Caro, she’s better than Caro",
+        "Nothing yet: “beat” may not chain, and the result will be known when they play",
+        "That Caro can’t beat Ana, although they might draw when they play"
+      ],
+      "explicacion": "Being sure that Ana wins would mean assuming that “beat” is transitive, and nothing guarantees it. A relation is transitive if every path of two arrows has its shortcut, and that is checked, not assumed. Efron’s dice show it: A beats B, B beats C, and C beats A. “Caro can’t beat her” is the same assumption in other words. Height is transitive: if Ana is taller than Beto and Beto is taller than Caro, Ana is taller than Caro. The mistake is treating “beat” as if it were a height.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, Definition 2.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c1-3": {
+      "enunciado": "In rock, paper, scissors, paper beats rock, rock beats scissors and scissors beats paper. Write “beats” as a set of pairs. Is it transitive? Name the path that decides it.",
+      "respuesta_modelo": "{(paper, rock), (rock, scissors), (scissors, paper)}. It isn’t transitive: paper → rock → scissors, and paper doesn’t beat scissors.",
+      "explicacion": "There are three paths of two arrows and none has a shortcut. For example, paper → rock → scissors would need (paper, scissors), but the pair that’s there is (scissors, paper), the other way around. One path is enough to refute it. If you answered that it’s transitive because “each one beats some other,” you checked something else: that every element has an arrow going out says nothing about the shortcuts.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.1 and §2.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

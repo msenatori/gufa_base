@@ -1,0 +1,88 @@
+{
+  "original": "958bca9a8f70",
+  "titulo": "Relations between pairs",
+  "saber_antes": [
+    "From Logic 04, recall how a single element refutes an inclusion and why A ⊆ B says nothing about B ⊆ A.",
+    "From Logic 03, recall how to negate a universal with an arrow and why a universal with an empty antecedent is true."
+  ],
+  "entender": [
+    "Why being reflexive, symmetric or transitive is a universal with an arrow: one element, one pair or one path of two arrows is enough to refute it, and a relation with no paths is transitive.",
+    "Why a relation that isn’t transitive can still lead from one element to another in several steps, and how to add those steps until no new one appears."
+  ],
+  "construir": {
+    "que": "A verdict on the keys between the servers of a fictional test network: which properties the relation has, which servers someone who controls one of them can reach and which keys are worth deleting.",
+    "comprobar": "Check each pair against the key table and each path against its arrows, and then against the worked solution. Try web: if the list of servers it reaches has a single element, you followed only the direct keys."
+  },
+  "objetivos": [
+    "Write a relation as a set of ordered pairs and represent it with a table and a directed graph.",
+    "Decide whether a finite relation is reflexive, symmetric or transitive, and name the element, the pair or the path that refutes it or explain how every one was checked.",
+    "Work out the inverse and the two-step pairs of a relation and use them to check symmetry and transitivity.",
+    "Add to a relation the pairs it’s missing to be transitive and explain what the result says about where you can get to."
+  ],
+  "bibliografia": {
+    "slc": {
+      "para_que": "In English. The definitions of ordered pair, Cartesian product, relation, its properties, inverse and relative product in the readings come from §1.5, §§2.1–2.3, §2.5 and §2.7. Problem 2.2 in the practice comes from there too. The book doesn’t publish its solutions."
+    },
+    "discreta": {
+      "para_que": "In English. In §2.6, practice with Reading Question 1 and Practice Problems 2 to 4, which the book checks on the spot, and with Additional Exercises 4 to 7, which come without solutions."
+    },
+    "dados-efron": {
+      "para_que": "In English, with English subtitles. Kevin, from Vsauce2, shows four dice in which A beats B, B beats C and C beats D, and yet D beats A."
+    },
+    "dados-no-transitivos": {
+      "para_que": "In Spanish; the English edition is “Intransitive dice.” The faces of Efron’s dice come from the section “Dados de Efron,” which lists the same faces as “Efron’s dice” in the English edition, the one reading 1 cites."
+    },
+    "forallx": {
+      "para_que": "In English. For the review and the final self-assessment, §23.4 shows how to negate a quantifier, §24.2 explains why a universal with an empty predicate is true and Chapter 9 tells a conditional apart from its converse."
+    },
+    "relacion-equivalencia": {
+      "para_que": "In Spanish; the English edition is “Equivalence relation.” After the class, see how a reflexive, symmetric and transitive relation splits a set into classes that don’t overlap."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "North’s keys · 10 min",
+      "texto": "Imagine a test network. The north server holds a key to log in to the center server without a password, and center holds one to log in to south. North has no key for south. An auditor concludes: “Whoever takes control of north can’t reach south.” Would you sign his conclusion? Write down how you’d decide which servers can be reached from a given one and what you’d check so as not to leave any out. Save your answer."
+    },
+    "repaso": {
+      "titulo": "Back to sets and quantifiers, without looking · 5 min"
+    },
+    "apertura": {
+      "titulo": "Four dice that don’t chain · 3 min",
+      "para_que": "In English, with English subtitles (⚙). From 0:30 to 3:13, write down which criterion Kevin tries first to pick the best die and which die that criterion picks. Also write down which everyday example he uses to explain the transitive property and which die he picks against A. If you can’t follow the narration, watch the faces and the tables he shows on screen. Or read “Efron’s dice” in Intransitive dice, on Wikipedia, and add up the faces of each die."
+    },
+    "lectura": {
+      "titulo": "Who beats whom · 6 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "The way back and the shortcut · 6 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-3": {
+      "titulo": "Decide with the VLANs · 6 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 4 min"
+    },
+    "practica": {
+      "titulo": "Relations on paper · 165 min"
+    },
+    "contraste": {
+      "titulo": "Compare your predictions · 10 min"
+    },
+    "error": {
+      "titulo": "Review the report on the relation · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Your decision and its evidence · 30 min"
+    }
+  }
+}
