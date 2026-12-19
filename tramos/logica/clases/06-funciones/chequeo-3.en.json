@@ -1,0 +1,28 @@
+{
+  "original": "049a235e251c",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "In the fictional on-call shifts, before the changes, what is the roster shift, from {Inés, Joel, Lía, Mora} to {Mon, Tue, Wed, Thu, Fri}?",
+      "opciones": [
+        "A function that is neither injective nor surjective",
+        "A relation that isn’t a function, because Tuesday has two people",
+        "An injective function that isn’t surjective"
+      ],
+      "explicacion": "Each person has a single day, so shift is a function. It isn’t injective: shift⁻¹(Tue) = {Inés, Mora}, a collision. It isn’t surjective: shift⁻¹(Wed) = ∅ and shift⁻¹(Fri) = ∅. If you marked that it isn’t a function because of Tuesday, you looked at a column: a day with two people doesn’t take anyone’s only day away. If you marked it injective, you checked the days that have someone without counting how many each one has.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c3-2": {
+      "enunciado": "After the two changes, Mora to Wednesday and the week from Monday to Thursday, is shift bijective? If it has an inverse, write it as a set of pairs. And what if Mora moved to Wednesday but Friday stayed in the week?",
+      "respuesta_modelo": "Yes: shift = {(Inés, Tue), (Joel, Mon), (Lía, Thu), (Mora, Wed)} and each day of {Mon, Tue, Wed, Thu} has exactly one person. Its inverse is {(Tue, Inés), (Mon, Joel), (Thu, Lía), (Wed, Mora)}. With Friday in the week, shift would be injective but not surjective, because shift⁻¹(Fri) = ∅, and it wouldn’t have an inverse.",
+      "explicacion": "Mora’s change fixes the Tuesday collision and removing Friday fixes the empty column. Both were needed. With only the first, the inverse would fail existence: Friday would have nobody to be assigned to. Notice that four people over five days can never be a bijection, even if nobody collides.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2 and §3.4, Definition 3.15, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c3-3": {
+      "enunciado": "Go back to the roster after the changes, but with Friday in the week again. If Joel also takes Friday, besides Monday, what happens to shift?",
+      "opciones": [
+        "It becomes surjective, and with that, bijective",
+        "It stops being a function: Joel has two images",
+        "It’s still a function, but it stops being injective"
+      ],
+      "explicacion": "Now Joel’s row has two ✓, Monday and Friday, and uniqueness fails. It’s no longer a function, so it makes no sense to ask whether it’s injective or surjective. It’s true that every day is covered, but that only counts if you first checked that it’s a function. To cover Friday without breaking the function, you’d have to add a new person, not give someone a second day.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.3, Proposition 3.13, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

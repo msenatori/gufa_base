@@ -1,0 +1,88 @@
+{
+  "original": "73f521bfafde",
+  "titulo": "When a relation is a function",
+  "objetivos": [
+    "Decide whether a finite relation is a function from one set to another and name the element with no image or with two images that prevents it.",
+    "Decide whether a function is injective, surjective or bijective, with the preimage that refutes it or with a pass through the whole codomain.",
+    "Explain when the inverse of a function is another function and why a function from a larger set to a smaller one can’t be injective.",
+    "Work out the composition of two finite functions and decide which properties it keeps."
+  ],
+  "saber_antes": [
+    "From Logic 05, recall how to write a relation as a set of pairs and how to build its inverse by turning each pair around.",
+    "From Logic 04 and 03, recall which elements are left out of an intersection and how to negate a universal that has an existential inside it."
+  ],
+  "entender": [
+    "Why a relation is a function only if every element of the domain has exactly one image: one element with no arrow or with two arrows is enough to refute it, and two elements sharing an image doesn’t refute it.",
+    "Why the inverse of a function is another function only when the function is injective and surjective, and why with more inputs than outputs there are always two inputs with the same image."
+  ],
+  "construir": {
+    "que": "A verdict on the table of checksums of a fictional download server: whether the table is a function, which files share a code and what you can be sure of when a code matches.",
+    "comprobar": "Check each row and each column of the table against what you claim, and then against the worked solution. Try code 17: if you find a single file with that code, you looked at only one row and not the whole column."
+  },
+  "bibliografia": {
+    "slc": {
+      "para_que": "In English. The definitions of function, range, injective, surjective and bijective function, inverse and composition in the readings and the practice come from §§3.1–3.5. The condition for a relation to be a function, Proposition 3.13, comes from there too. The book doesn’t publish solutions to its problems."
+    },
+    "discreta": {
+      "para_que": "In English. §5.2 has the same definition with arrow diagrams. Practice with Exercises 1 to 3, which the book checks on the spot, and with Reading Question 2 and Exercise 20, which come without solutions."
+    },
+    "hash-computerphile": {
+      "para_que": "In English, with English subtitles. Tom Scott explains what a hash algorithm does and why, by the pigeonhole principle, there are always different files with the same code."
+    },
+    "colision-hash": {
+      "para_que": "In Spanish; the English edition is “Hash collision.” Its introduction says the same as the Spanish one: collisions can’t be avoided, and cryptographic hash functions are designed so that finding one is infeasible."
+    },
+    "forallx": {
+      "para_que": "In English. For the review and the final self-assessment, §23.4 shows how to negate a quantifier."
+    },
+    "palomar": {
+      "para_que": "In Spanish; the English edition is “Pigeonhole principle.” After the class, look at the article’s examples and write each one as a function that can’t be injective."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The code that matches · 10 min",
+      "texto": "Imagine a site that publishes a program to download and, next to it, a short code worked out from the file: the same file always gives the same code. You download the program, work out its code and it matches the published one. Can you be sure you have exactly the file the site published? Write down what the calculation would have to satisfy for you to be sure, and whether you think that’s possible with a short code. Save your answer."
+    },
+    "repaso": {
+      "titulo": "Back to relations, sets and quantifiers, without looking · 5 min"
+    },
+    "apertura": {
+      "titulo": "A summary you can’t undo · 3 min",
+      "para_que": "In English, with English subtitles (⚙). From 0:18 to 3:35, write down the three requirements Tom Scott sets for a hash algorithm. Also write down which example Tom gives with pigeons and pigeonholes, which of the three requirements it refers to and what Tom says happens when there are many more possible documents than codes. Finally, write down when Tom says collisions become a security problem. If you can’t follow the narration, read the introduction of “Hash collision,” on Wikipedia."
+    },
+    "lectura": {
+      "titulo": "A single image · 6 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "The table read by columns · 6 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-3": {
+      "titulo": "Decide with the on-call shifts · 6 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 4 min"
+    },
+    "practica": {
+      "titulo": "Functions on paper · 165 min"
+    },
+    "contraste": {
+      "titulo": "Compare your predictions · 10 min"
+    },
+    "error": {
+      "titulo": "Review the report on the function · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Your decision and its evidence · 30 min"
+    }
+  }
+}
