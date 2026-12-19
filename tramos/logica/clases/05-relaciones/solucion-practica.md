@@ -40,6 +40,8 @@ En el ejemplo 2.6.13, los pares (5, −5) y (−5, 5) cumplen «suma cero», y f
 
 **Sobre la propuesta.** Borrar (web, vpn) corta todo, porque es la única clave de web, pero web pierde sus copias. Si (web, vpn) se queda, ninguna clave sola alcanza: hay dos caminos a db que comparten solo el tramo web → vpn. Borrar (vpn, wiki) deja vpn → dev → db, y borrar (dev, db) deja wiki → db. Hacen falta dos claves, una de cada camino. Por ejemplo, (wiki, db) y (dev, db), que deja a web llegando a wiki y dev, o (vpn, wiki) y (vpn, dev), que además le corta wiki y dev. Un buen dictamen elige una y dice qué otra entrada se pierde.
 
+**Lo que la tabla no demuestra.** La tabla lista las claves que alguien relevó, no todos los accesos. No muestra contraseñas compartidas, otras cuentas, servicios expuestos ni claves que se agreguen después, y tampoco que cada clave funcione. Un buen dictamen dice que las conclusiones valen para las claves de la tabla y que, para afirmar que web no llega a db, hay que revisar esos otros caminos.
+
 Para que (iv) pase a ser verdadera alcanza con borrar (vpn, dev) o (dev, db). Si borrás (vpn, dev), web deja de llegar a dev. Si borrás (dev, db), web sigue llegando a los mismos servidores, pero todos los caminos a db pasan por (wiki, db).
 
 > **Fuente de la resolución.** Resolución propia. El problema 2.2 de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), y los ejercicios adicionales de Oscar Levin no publican soluciones: no hubo con qué cotejar. Cada relación se comprobó recorriendo todos sus caminos de dos flechas. Las respuestas de la pregunta de lectura y de los problemas de práctica de Levin quedan en el libro y no se copian.

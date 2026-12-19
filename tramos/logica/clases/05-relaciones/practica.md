@@ -10,7 +10,7 @@ Abrí [Discrete Mathematics: An Open Introduction, §2.6](https://discrete.openm
 
 1. En el ejemplo 2.6.13, el libro muestra que «suma cero» no es transitiva con a = 5, b = −5 y c = 5. ¿Qué caso de la lectura 2 es? Escribilo con un camino de dos flechas.
 2. Resolvé la pregunta de lectura 1 de §2.6 (*Reading Questions*). Para cada propiedad, anotá en papel si se cumple y con qué par o qué argumento. Recién después marcala en el libro y leé la devolución.
-3. Resolvé los problemas de práctica 2 y 3 (*Practice Problems*). Para cada relación, anotá en papel un par que refute la propiedad o una razón de por qué vale para todos. Después tocá *Activate* y usá la corrección automática. Si el libro cambia los datos, trabajá con los que muestra.
+3. Resolvé los problemas de práctica 2 y 3 (*Practice Problems*). Para cada relación, anotá en papel un par que refute la propiedad o una razón de por qué vale para todos. Después tocá *Activate* y usá la corrección automática. Si tocás *Randomize*, el libro cambia los datos; trabajá con los que muestra.
 4. En el problema de práctica 4, dibujá el grafo de cada relación antes de activarlo y marcá en papel las afirmaciones que creés correctas.
 
 **Para retomar**, guardá tus decisiones con su par o su argumento. Al volver, explicá sin mirar por qué «no simétrica» y «antisimétrica» no son lo mismo.
@@ -69,7 +69,7 @@ Un compañero preparó estas afirmaciones para la responsable de seguridad.
 
 La responsable propone borrar la clave (web, vpn). Pero web necesita seguir entrando a vpn para sus copias.
 
-Redactá un dictamen. Para cada afirmación, decidí si la conclusión es verdadera y si la razón que da la sostiene. Justificalo con pares y caminos de la tabla. Listá todos los servidores a los que llega quien controla web. Incluí tu opinión sobre la propuesta y la menor cantidad de claves que borrarías para que web no llegue a db sin perder su entrada a vpn. Otra persona tiene que poder reproducir cada camino que des con la tabla.
+Redactá un dictamen. Para cada afirmación, decidí si la conclusión es verdadera y si la razón que da la sostiene. Justificalo con pares y caminos de la tabla. Listá todos los servidores a los que llega quien controla web. Incluí tu opinión sobre la propuesta y la menor cantidad de claves que borrarías para que web no llegue a db sin perder su entrada a vpn. Otra persona tiene que poder reproducir cada camino que des con la tabla. Cerrá con lo que la tabla de claves no demuestra: qué haría falta revisar fuera de ella para afirmar que web no llega a db.
 
 **Para retomar**, guardá el dictamen y las predicciones de los cuatro bloques. Transcribí tus resultados en la entrega de práctica. Después de comparar con la resolución, marcá la primera diferencia y rehacé ese cálculo. Si todo coincide, borrá un solo par de la tabla para que (iv) pase a ser verdadera y explicá qué cambia en la lista de servidores a los que llega web.
 
