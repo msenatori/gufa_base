@@ -1,0 +1,28 @@
+{
+  "original": "4fbb6ec4dc2e",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "A relation on {a, b, c} has the pairs (a, b) and (b, a), and no loop. Can it be transitive?",
+      "opciones": [
+        "No: the path a → b → a requires the loop (a, a)",
+        "Yes, if it has no other pairs: with two elements no path can be formed",
+        "Yes, because with those two pairs it’s already symmetric"
+      ],
+      "explicacion": "In the definition of transitive, x and z can be the same element. With x = a, y = b and z = a, the pairs (a, b) and (b, a) require (a, a). Also b → a → b requires (b, b). Without loops there’s already a counterexample, whatever other pairs it has. Being symmetric doesn’t help: symmetry asks for ways back, not shortcuts. The most common mistake is looking only for paths among three different elements.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, Definition 2.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c2-2": {
+      "enunciado": "Complete the case of the fictional network, with H = {(web, vpn), (vpn, web), (vpn, db), (web, db), (wiki, db)}. Write H ∘ H and (H ∘ H) \\ H. Is it transitive? If not, which pairs is it missing?",
+      "respuesta_modelo": "H ∘ H = {(web, web), (web, db), (vpn, vpn), (vpn, db)}, from the paths web → vpn → web, web → vpn → db, vpn → web → vpn and vpn → web → db. (H ∘ H) \\ H = {(web, web), (vpn, vpn)}. It isn’t transitive: it’s missing the loops of web and vpn.",
+      "explicacion": "The missing paths were the ones that come back to the start: web → vpn → web and vpn → web → vpn. They require loops that H doesn’t have. If you add (web, web) and (vpn, vpn), the relation becomes transitive: check that the new paths, like web → web → db, already have their shortcut. If you answered that H is transitive because (web, db) and (vpn, db) are there, you checked only the paths between different elements.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2 and §2.7, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c2-3": {
+      "enunciado": "On the set {p, q, r}, the relation has a single pair: (p, q). Which of these descriptions is correct?",
+      "opciones": [
+        "It has none of the three properties: a single pair isn’t enough for any of them",
+        "It’s transitive because it has no paths of two arrows, and it’s neither reflexive nor symmetric",
+        "It’s symmetric and transitive, because with a single pair neither can fail"
+      ],
+      "explicacion": "To refute transitivity you need a path of two arrows without a shortcut, and with a single pair there are no paths. That’s why it’s transitive, like a universal with an empty antecedent. Symmetry does have a case: (p, q) is there and (q, p) isn’t, so it fails. It isn’t reflexive either: (p, p), for example, is missing. A single pair is enough to refute a property, but not to make all of them fail.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

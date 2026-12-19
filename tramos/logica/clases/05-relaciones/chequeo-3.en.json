@@ -1,0 +1,28 @@
+{
+  "original": "ea513c69e721",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "In the fictional office with the VLANs, how many pairs does V have and which properties does it have?",
+      "opciones": [
+        "8 pairs; it’s reflexive and symmetric, but not transitive",
+        "4 pairs; it’s symmetric and transitive, but not reflexive",
+        "8 pairs; it’s reflexive, symmetric and transitive"
+      ],
+      "explicacion": "V has the four loops, because each device is on some VLAN with itself, and the pairs there and back (register, printer), (printer, register), (printer, nas) and (nas, printer): 8 pairs. It’s reflexive and symmetric, because “being on some VLAN with” doesn’t depend on the order. It isn’t transitive: the printer is on the first two VLANs and links register with nas, which share none. If you counted 4 pairs, you forgot the loops or the ways back. If you marked it transitive, you didn’t go through the paths that pass through the printer.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c3-2": {
+      "enunciado": "Which path shows that V isn’t transitive? And what if the printer leaves VLAN 20?",
+      "respuesta_modelo": "register → printer → nas: register is on some VLAN with the printer and the printer with nas, but register and nas share none. If the printer leaves VLAN 20, V = {the four loops, (register, printer), (printer, register)} and it’s transitive: the only paths are register → printer → register, printer → register → printer and the ones that go through loops, and all of them have their shortcut.",
+      "explicacion": "The path nas → printer → register works too. The problem is a device that’s on two VLANs: it links the devices of one with those of the other. Without it, each device stays on a single VLAN and being on the same VLAN works like an equality. The paths that come back, like register → printer → register, require the loop of register, and V has it. If you said it’s still not transitive, check whether you forgot to count those loops.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2 and §2.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c3-3": {
+      "enunciado": "After the change, V is an equivalence relation. Into which groups do the devices that are related to each other fall?",
+      "opciones": [
+        "{register, printer, nas} and {phone}",
+        "{register, printer} and {nas, phone}",
+        "{register, printer}, {nas} and {phone}"
+      ],
+      "explicacion": "Without the printer on VLAN 20, nas is left alone and isn’t related to anyone but itself. The same goes for the phone on VLAN 30. register and printer stay together on VLAN 10. The groups don’t overlap: each device is in just one. {register, printer, nas} would put together register and nas, which share no VLAN. Neither do nas and phone.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.3, Definitions 2.10 and 2.11, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "original": "dc43e2dba9a8",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Imagine a club. The members who have a key are K = {lu, mar, teo} and the ones who can open up at night are N = {lu, teo, vera}. Does K ⊆ N hold? And N ⊆ K? Which set lists the members who break each inclusion?",
+      "respuesta_modelo": "Neither holds. K ⊆ N fails because of mar, and K \\ N = {mar}. N ⊆ K fails because of vera, and N \\ K = {vera}.",
+      "explicacion": "K ⊆ N is ∀x (x ∈ K → x ∈ N), and its only failure is an element of K outside N: mar has a key and can’t open up at night. A single element outside is enough to refute an inclusion. The converse is checked separately: vera can open up at night and has no key, so N ⊆ K fails too. If you answered that K ⊆ N holds because lu and teo are in both, you checked only the elements that comply.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §1.2 and §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "rep-2": {
+      "enunciado": "Imagine a domain of four routers, none of them with a pending patch. P means “has a pending patch” and R, “reboots tonight.” What are the values of ∀x (P(x) → R(x)), ∃x (P(x) ∧ R(x)) and ∀x (P(x) → ¬R(x)), in that order?",
+      "opciones": [
+        "F, F, F",
+        "T, F, F",
+        "T, F, T"
+      ],
+      "explicacion": "No router has a pending patch, so P is empty. A universal with an arrow is refuted only by an element that meets the antecedent and not the consequent. Since nobody meets P(x), both universals are true, even though they say opposite things. The existential needs a router with a pending patch that reboots, and there isn’t one. If you marked F for the third, you looked for a router that complies instead of one that refutes it.\n\nOur own case based on P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §§24.1–24.2](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "rep-3": {
+      "enunciado": "Imagine an auditor who claims: “Every account with remote access has two-factor authentication.” How would you say that the claim fails without using “not every”? What would you have to show?",
+      "respuesta_modelo": "“Some account with remote access doesn’t have two-factor authentication.” It’s enough to show one account with remote access and without two-factor authentication.",
+      "explicacion": "The claim is a universal with an arrow. When you negate it, the universal becomes an existential and the arrow is negated with its only failure: true antecedent and false consequent. “No account with remote access has two-factor authentication” isn’t the negation: if there’s one remote account with two-factor authentication and another without it, both sentences fail at the same time. An account without remote access is no counterexample, whether or not it has two-factor authentication.\n\nOur own case based on P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}
