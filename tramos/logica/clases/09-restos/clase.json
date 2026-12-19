@@ -1,0 +1,170 @@
+{
+  "id": "logica/09",
+  "titulo": "Restos y congruencias",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 08, recuperá por qué, si el paso de una inducción retrocede d lugares, hacen falta d casos base.",
+    "De Lógica 05, recuperá qué es una relación reflexiva, simétrica y transitiva, y cómo una relación de equivalencia agrupa los elementos."
+  ],
+  "entender": [
+    "Por qué al dividir por n hay exactamente n restos posibles y por qué cada entero, también uno negativo, tiene uno solo.",
+    "Por qué «tener el mismo resto» y «que n divida la diferencia» dicen lo mismo, y por qué la congruencia agrupa los enteros en n clases que no se superponen."
+  ],
+  "construir": {
+    "que": "Una tabla de las clases de restos módulo un n chico, con números negativos, y una regla para calcular el resto que funcione con cualquier entero.",
+    "comprobar": "Para cada par de números de una misma fila, comprobá aparte que su diferencia es múltiplo de n, y escribí la división entera de cada número con 0 ≤ r < n. Probá con −7 y 5 módulo 4: van en la misma fila, porque −7 − 5 = −12. Si tu regla pone −7 en otra fila, o da −3 como el operador % de JavaScript, no sirve con negativos."
+  },
+  "objetivos": [
+    "Calcular el cociente y el resto de dividir un entero, también negativo, por n, con 0 ≤ r < n, y escribir la división completa.",
+    "Decidir si dos enteros son congruentes módulo n comparando sus restos y comprobando que n divide la diferencia.",
+    "Agrupar enteros en las clases de restos módulo n y justificar que la congruencia es una relación de equivalencia cuyas clases parten los enteros.",
+    "Usar las clases de restos para decidir cuántos casos base necesita una inducción cuyo paso avanza de a n.",
+    "Detectar el error de usar con números negativos un operador de resto que conserva el signo, y corregirlo."
+  ],
+  "requiere": [
+    "logica/08"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "discreta",
+      "grupo": "base",
+      "para_que": "En inglés. En §6.2, en *Divisibility* y *Remainder Classes*, están la división entera (*The Division Algorithm*), el ejemplo 6.2.2 con las clases módulo 5 y las dos definiciones de congruencia (*Congruence Modulo n* y *Congruence and Divisibility*). Practicá con los ejercicios 1, 2 y 4 de la sección. El apéndice B trae la solución del ejercicio 1; las de los ejercicios 2 y 4 no están publicadas. Para el repaso y la autoevaluación, §1.1, con la solución del problema de práctica 7 en el apéndice B, y §1.2, *Related Statements*."
+    },
+    {
+      "ref": "slc",
+      "grupo": "base",
+      "para_que": "En inglés. La relación de equivalencia, sus clases, la proposición 2.12 y las clases de restos del ejemplo 2.13 salen de §2.3. Para el repaso y la autoevaluación, además, §2.2, definiciones 2.3 a 2.5, y §3.2, definiciones 3.8 y 3.9. El libro no publica soluciones de sus problemas."
+    },
+    {
+      "ref": "congruencia-mit",
+      "grupo": "base",
+      "para_que": "En inglés, con subtítulos en inglés. Albert Meyer define la congruencia por la diferencia y muestra que es lo mismo que tener el mismo resto. Después de la clase, mirá desde 6:10 cómo usa eso para cambiar un número por su resto en una cuenta."
+    },
+    {
+      "ref": "division-euclidea",
+      "grupo": "base",
+      "para_que": "En castellano; en inglés está como «Euclidean division». La condición 0 ≤ r < |b| y por qué con ella el resto es único salen de la sección «División euclídea con números enteros»."
+    },
+    {
+      "ref": "aritmetica-modular",
+      "grupo": "base",
+      "para_que": "En castellano; en inglés está como «Modular arithmetic». El reloj de 12 horas y las dos formas de la definición de congruencia de la lectura 2 salen de la introducción y de la sección «Relación de congruencia»."
+    },
+    {
+      "ref": "modulo-wikipedia",
+      "grupo": "base",
+      "para_que": "Solo en inglés. Que Python da el resto de la división entera y que JavaScript y C conservan el signo del número que se divide sale de «Variants of the definition» y de la tabla de «In programming languages». El error de comprobar si un número es impar con n % 2 == 1 está en «Common pitfalls»."
+    },
+    {
+      "ref": "matematica",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Después de la clase, leé en §8.1.2 el teorema 8.1.4, con su advertencia sobre el operador de resto de los lenguajes, y §8.6 hasta el corolario 8.6.3: el lema del resto y la partición módulo 3. Compará su demostración del lema con la de la lectura 2."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-2"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Un archivo por día · 10 min",
+      "texto": "Caso ficticio. Un sistema de prueba guarda sus registros en siete archivos, uno por día de la semana: 0 para el lunes, 1 para el martes y así hasta 6 para el domingo. Cada registro tiene un número d, la cantidad de días desde un lunes de referencia, y va al archivo que indica el resto de dividir d por 7. Un registro tiene d = 40 y otro, de antes del lunes de referencia, d = −30. ¿A qué archivo va cada uno? ¿Van al mismo? ¿Hay una manera de saberlo sin calcular los dos restos? Guardá tu respuesta.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Volvé a los casos base, las relaciones y los contraejemplos sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "apertura",
+      "tipo": "recurso",
+      "titulo": "Dos maneras de decir «congruente» · 3 min",
+      "ref": "congruencia-mit",
+      "desde": "0:44",
+      "hasta": "3:16",
+      "para_que": "En inglés, con subtítulos en inglés (⚙). De 0:44 a 3:16, anotá la definición de congruencia que da Albert Meyer y cómo comprueba con ella que 30 es congruente con 12 módulo 9. Anotá también qué atajo da para saber si dos números son congruentes módulo 10 y qué formulación equivalente presenta después. La demostración de que las dos coinciden viene después del tramo: no hace falta para esta clase."
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Un número, n restos · 7 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Mismo resto, diferencia múltiplo · 6 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "¿En qué clase cae? · 5 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 4 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Restos en papel y en código · 165 min",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "archivo": "practica.md"
+    },
+    {
+      "id": "contraste",
+      "tipo": "autoevaluacion",
+      "titulo": "Contrastá tus predicciones · 10 min",
+      "sin_ia": true,
+      "archivo": "contraste.json"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá las notas de estudio · 20 min",
+      "solucion": "error-solucion.md",
+      "archivo": "error.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y su prueba · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
