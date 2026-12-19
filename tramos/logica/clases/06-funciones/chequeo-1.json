@@ -3,14 +3,14 @@
     {
       "id": "c1-1",
       "tipo": "opcion",
-      "enunciado": "En el video, Tom Scott habla de palomas y palomares. ¿Qué concluye sobre los archivos que tienen el mismo código?",
+      "enunciado": "En el video, Tom Scott le pide tres requisitos a un algoritmo de hash y para uno de ellos habla de palomas y palomares. ¿Qué requisito es y qué concluye?",
       "opciones": [
-        "Que un buen algoritmo de hash logra que dos archivos distintos nunca tengan el mismo código",
-        "Que si cambia un solo bit el código cambia entero, así que dos archivos distintos no coinciden",
-        "Que siempre hay archivos distintos con el mismo código, y que el problema es poder fabricarlos"
+        "El efecto avalancha: como un bit cambia el código entero, dos archivos distintos nunca coinciden",
+        "La velocidad: con un cálculo rápido se comparan todos los archivos y se descartan los choques",
+        "Evitar choques: siempre hay archivos distintos con igual código; el problema es poder fabricarlos"
       ],
       "correcta": 2,
-      "explicacion": "Con 50 palomas y 25 palomares, alguno tiene que alojar dos palomas. Con los archivos pasa lo mismo: hay muchísimos más documentos posibles que códigos, así que tiene que haber archivos distintos con el mismo código. Tom dice que eso no preocupa mientras sea muy improbable que pase por azar. El problema de seguridad aparece si alguien puede crear a propósito un archivo con el código que quiere. Que un bit cambie todo el código es el segundo requisito, el efecto avalancha: dice que un cambio chico se nota, no que dos archivos muy distintos no puedan coincidir.\n\nEl argumento de las palomas es el del video de Computerphile, que solo se enlaza."
+      "explicacion": "Los tres requisitos son la velocidad, el efecto avalancha y evitar los choques, dos documentos con el mismo código. Las palomas van con el tercero: con 50 palomas y 25 palomares, alguno tiene que alojar dos. Con los archivos pasa lo mismo: hay muchísimos más documentos posibles que códigos, así que tiene que haber archivos distintos con el mismo código. Tom dice que eso no preocupa mientras sea muy improbable que pase por azar. El problema de seguridad aparece si alguien puede crear a propósito un archivo con el código que quiere. El efecto avalancha dice que un cambio chico se nota, no que dos archivos muy distintos no puedan coincidir. La velocidad no evita ningún choque: Tom pide que el cálculo sea rápido para procesar un archivo grande, y avisa que si es demasiado rápido es fácil de romper.\n\nEl argumento de las palomas es el del video de Computerphile, que solo se enlaza. La imposibilidad de evitar los choques también está en Wikipedia, [«Colisión (hash)»](https://es.wikipedia.org/wiki/Colisi%C3%B3n_%28hash%29), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
     },
     {
       "id": "c1-2",

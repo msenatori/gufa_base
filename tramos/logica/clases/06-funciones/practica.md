@@ -41,6 +41,9 @@ Antes de calcular, predecí si la planilla va a poder leerse al revés, del núm
 
 Si f: A → B y g: B → C son funciones, su **composición** (*composition*) es la función g ∘ f: A → C con (g ∘ f)(x) = g(f(x)): primero se aplica f y después g. La que se aplica primero queda a la derecha. Como pares, (x, z) está en g ∘ f si hay un y con (x, y) en f e (y, z) en g. Son los pares a dos pasos de la clase 05, ahora con una flecha de cada relación.
 
+**Ejemplo resuelto.** Con f(1) = b y g(b) = 5, (g ∘ f)(1) = g(f(1)) = g(b) = 5: el par (1, b) de f y el par (b, 5) de g dan el par (1, 5) de g ∘ f.
+Se lee de derecha a izquierda: primero f, que está a la derecha, y después g, aunque g se escriba primero.
+
 Seguí con el sistema de prueba. Después del arreglo, los números son N' = {1000, 1001, 1002, 1003, 1004} y la función que da el nombre de cada número es
 
 nombre = {(1000, lucas), (1001, mía), (1002, nahuel), (1003, pablo), (1004, olivia)}.
