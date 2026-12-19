@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "con-1",
+      "tipo": "opcion",
+      "enunciado": "Revisá tu bloque del plan de talleres. ¿Qué pares le sumaste a J para que fuera transitiva?",
+      "opciones": [
+        "(web, terminal) y (cripto, terminal)",
+        "(terminal, web) y (terminal, cripto)",
+        "Solo (terminal, web), porque web pide dos talleres"
+      ],
+      "correcta": 1,
+      "explicacion": "Los caminos terminal → redes → web, terminal → scripts → web y terminal → redes → cripto piden (terminal, web) y (terminal, cripto). Con esos dos, los caminos nuevos ya tienen su atajo. (web, terminal) y (cripto, terminal) son pares de J⁻¹, dados vuelta: si los sumás a J armás un ciclo, como en el paso 6. Si sumaste solo (terminal, web), te faltó el camino que termina en cripto.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.7, definición 2.40, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "con-2",
+      "tipo": "opcion",
+      "enunciado": "En tu dictamen sobre las claves, ¿a qué servidores, además de web, llega quien controla web?",
+      "opciones": [
+        "A vpn, wiki, dev, db y backup",
+        "Solo a vpn, el único para el que web tiene clave",
+        "A vpn, wiki y dev, porque db queda a tres claves de distancia"
+      ],
+      "correcta": 0,
+      "explicacion": "Desde web se entra a vpn. Con las claves de vpn se entra a wiki y a dev, y desde cualquiera de los dos, a db. Con la clave de db se entra a backup. Cada clave que se toma da las claves del servidor siguiente, y no hay un límite de pasos. «Solo vpn» mira las claves directas de web. La tercera corta el camino en un largo arbitrario: db está a tres claves, pero se llega igual.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.7, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "con-3",
+      "tipo": "abierta",
+      "enunciado": "En el ejercicio adicional 7 de Levin, ¿qué paso del argumento falla? ¿Qué relación usaste para mostrarlo?",
+      "respuesta_modelo": "Falla al pasar a todos los elementos: el argumento usa una flecha a → b, y un elemento sin flechas que salen no tiene ninguno. La relación vacía en {1} es simétrica y transitiva, y no es reflexiva.",
+      "explicacion": "Simetría y transitividad son universales con flecha. Para un elemento sin pares, ninguna de las dos pide nada, así que no hay de dónde sacar su lazo. Cualquier relación simétrica y transitiva con un elemento suelto sirve, por ejemplo {(1, 1)} en {1, 2}. Si contestaste que falla la simetría o la transitividad, revisá: el problema no es lo que el argumento usa, sino a quiénes se lo aplica.\n\nCaso propio a partir del ejercicio adicional 7 de Oscar Levin, [Discrete Mathematics: An Open Introduction, §2.6](https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html), que solo se enlaza."
+    }
+  ]
+}

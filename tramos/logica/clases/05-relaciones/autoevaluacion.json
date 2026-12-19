@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "En un grupo de personas, la relación es «es hermana o hermano de». Nadie es hermana ni hermano de sí mismo. ¿Qué propiedades tiene?",
+      "opciones": [
+        "Es simétrica y transitiva, pero no reflexiva",
+        "Es simétrica, pero no es reflexiva ni transitiva",
+        "Es reflexiva, simétrica y transitiva"
+      ],
+      "correcta": 1,
+      "explicacion": "Es simétrica: si Inés es hermana de Joel, Joel es hermano de Inés. No es reflexiva, porque nadie es su propio hermano. Y por eso mismo no es transitiva: el camino Inés → Joel → Inés pediría que Inés sea hermana de sí misma. Es el camino que vuelve al principio. Si marcaste transitiva, probaste solo con tres personas distintas. Con medio hermanos también falla con tres: Inés y Joel comparten la madre, Joel y Lía el padre, e Inés y Lía no son hermanas.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Una relación en {1, 2, 3} contiene (1, 2) y (2, 3), y es simétrica y transitiva. ¿Cuántos pares tiene como mínimo?",
+      "opciones": [
+        "4",
+        "6",
+        "9"
+      ],
+      "correcta": 2,
+      "explicacion": "Por la simetría están (2, 1) y (3, 2). Por la transitividad, 1 → 2 → 3 pide (1, 3), y por la simetría, (3, 1). Los caminos que vuelven piden los lazos: 1 → 2 → 1 da (1, 1), 2 → 1 → 2 da (2, 2) y 3 → 2 → 3 da (3, 3). Son los 9 pares posibles. 4 cuenta solo los pares dados y sus vueltas. 6 se olvida de los lazos.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-3",
+      "tipo": "abierta",
+      "enunciado": "Escribí con cuantificadores qué significa que una relación Q no es simétrica. ¿Qué tendrías que mostrar para probarlo?",
+      "respuesta_modelo": "∃x ∃y (x Q y ∧ ¬ y Q x). Alcanza con mostrar un par (x, y) que esté en Q y cuya vuelta (y, x) no esté.",
+      "explicacion": "«Q es simétrica» es ∀x ∀y (x Q y → y Q x). Al negarla, los universales pasan a existenciales y la flecha se niega con su única falla: antecedente verdadero y consecuente falso. «Ningún par tiene su vuelta» no es la negación: es pedir mucho más, y se parece a la antisimetría. Escrito con conjuntos, es Q \\ Q⁻¹ ≠ ∅.\n\nCaso propio a partir de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), y de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, ambas [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "En {1, 2, 3}, tomá «es menor que» y «es distinto de» como conjuntos de pares. ¿Qué da «es distinto de» \\ «es menor que»?",
+      "opciones": [
+        "{(2, 1), (3, 1), (3, 2)}",
+        "∅, porque todo par de «es menor que» es de números distintos",
+        "{(1, 1), (2, 2), (3, 3)}"
+      ],
+      "correcta": 0,
+      "explicacion": "«Es distinto de» tiene los 6 pares fuera de la diagonal. «Es menor que» tiene (1, 2), (1, 3) y (2, 3). La diferencia se queda con los otros tres, que son los de «es mayor que»: la inversa de «es menor que». Que «es menor que» esté incluida en «es distinto de» no hace vacía la diferencia: eso pasaría con la inclusión al revés. Los lazos no están en ninguna de las dos.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §1.4 y §2.1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Regla de otra oficina ficticia: «Si dos equipos están en la misma VLAN, se pueden ver». Comprobás que la caja y el nas se pueden ver. ¿Qué podés concluir?",
+      "opciones": [
+        "Que están en la misma VLAN, porque así lo dice la regla",
+        "Que la regla no se cumple, porque se ven sin estar juntos",
+        "Nada sobre su VLAN: concluirlo sería usar la recíproca"
+      ],
+      "correcta": 2,
+      "explicacion": "La regla dice «misma VLAN → se pueden ver». Saber que el consecuente es verdadero deja la flecha en V tanto si están en la misma VLAN como si no. Concluir que comparten VLAN sería usar la recíproca, «se pueden ver → misma VLAN», que es otra regla. Por ejemplo, un router entre dos VLAN puede dejarlos verse. Tampoco rompen la regla: la única falla sería un par de equipos en la misma VLAN que no se ven.\n\nCaso propio a partir de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, cap. 9](https://forallx.openlogicproject.org/html/Ch9.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "En un club ficticio, quienes tienen llave son K = {lu, mar, teo} y quienes pueden abrir de noche son N = {lu, teo, vera}. ¿Vale K ⊆ N? ¿Y N ⊆ K? ¿Qué conjunto lista a quienes rompen cada inclusión?",
+      "respuesta_modelo": "Ninguna vale. K ⊆ N falla por mar, y K \\ N = {mar}. N ⊆ K falla por vera, y N \\ K = {vera}.",
+      "explicacion": "K ⊆ N es ∀x (x ∈ K → x ∈ N), y su única falla es un elemento de K fuera de N: mar tiene llave y no puede abrir de noche. Un solo elemento fuera alcanza para refutar una inclusión. La recíproca se revisa aparte: vera puede abrir de noche y no tiene llave, así que N ⊆ K también falla. Si contestaste que K ⊆ N vale porque lu y teo están en los dos, revisaste solo los elementos que cumplen.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §1.2 y §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "opcion",
+      "enunciado": "Dominio ficticio de cuatro routers, ninguno con un parche pendiente. P significa «tiene un parche pendiente» y S, «se reinicia esta noche». ¿Qué valores tienen ∀x (P(x) → S(x)), ∃x (P(x) ∧ S(x)) y ∀x (P(x) → ¬S(x)), en ese orden?",
+      "opciones": [
+        "F, F y F",
+        "V, F y F",
+        "V, F y V"
+      ],
+      "correcta": 2,
+      "explicacion": "Ningún router tiene un parche pendiente, así que P está vacío. Un universal con flecha solo se refuta con un elemento que cumpla el antecedente y no el consecuente. Como nadie cumple P(x), los dos universales son verdaderos, aunque digan cosas opuestas. El existencial pide un router con parche pendiente que se reinicie, y no hay. Si marcaste F en el tercero, buscaste un router que lo cumpla en lugar de uno que lo refute.\n\nCaso propio a partir de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §§24.1–24.2](https://forallx.openlogicproject.org/html/Ch24.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Una auditora ficticia afirma: «Toda cuenta con acceso remoto tiene doble factor». ¿Cómo dirías que la afirmación falla sin usar «no todas»? ¿Qué tendrías que mostrar?",
+      "respuesta_modelo": "«Alguna cuenta con acceso remoto no tiene doble factor». Alcanza con mostrar una cuenta con acceso remoto y sin doble factor.",
+      "explicacion": "La afirmación es un universal con flecha. Al negarla, el universal pasa a existencial y la flecha se niega con su única falla: antecedente verdadero y consecuente falso. «Ninguna cuenta con acceso remoto tiene doble factor» no es la negación: si hay una cuenta remota con doble factor y otra sin él, las dos frases fallan a la vez. Una cuenta sin acceso remoto no sirve como contraejemplo, tenga o no doble factor.\n\nCaso propio a partir de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

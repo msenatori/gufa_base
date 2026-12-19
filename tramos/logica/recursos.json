@@ -75,7 +75,7 @@
       "url": "https://slc.openlogicproject.org/",
       "licencia": "CC-BY-4.0",
       "idioma": "en",
-      "por_que": "En el capítulo 1, definí conjunto, subconjunto, unión, intersección y diferencia, y demostrá inclusiones siguiendo un elemento cualquiera.",
+      "por_que": "En el capítulo 1, definí conjunto, subconjunto, unión, intersección y diferencia, y demostrá inclusiones siguiendo un elemento cualquiera. En el capítulo 2, decidí si una relación es reflexiva, simétrica o transitiva.",
       "tipo": "documento",
       "revisado": null
     },
@@ -100,6 +100,41 @@
       "licencia": "CC-BY-SA-4.0",
       "idioma": "es",
       "por_que": "Contrastá tus cuadros de pertenencia con las leyes distributivas y de De Morgan para conjuntos.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "dados-efron",
+      "titulo": "You'll Never Win This Game",
+      "autor": "Kevin Lieber, para Vsauce2",
+      "url": "https://www.youtube.com/watch?v=cf_kzXn2v0g",
+      "tipo": "video",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "subtitulos": ["en"],
+      "embebible": true,
+      "revisado": null,
+      "por_que": "Seguí cómo cuatro dados forman una cadena en la que cada uno le gana al siguiente y decidí si de ahí se puede concluir quién le gana a quién."
+    },
+    {
+      "id": "dados-no-transitivos",
+      "titulo": "Dados no transitivos",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Dados_no_transitivos",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Compará las caras de los dados de Efron y comprobá por qué la relación «le gana a» no es transitiva.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "relacion-equivalencia",
+      "titulo": "Relación de equivalencia",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Relaci%C3%B3n_de_equivalencia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Revisá cómo una relación reflexiva, simétrica y transitiva reparte un conjunto en clases que no se superponen.",
       "tipo": "articulo",
       "revisado": null
     }

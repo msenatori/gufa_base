@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "En la oficina ficticia de las VLAN, ¿cuántos pares tiene M y qué propiedades cumple?",
+      "opciones": [
+        "8 pares; es reflexiva y simétrica, pero no transitiva",
+        "4 pares; es simétrica y transitiva, pero no reflexiva",
+        "8 pares; es reflexiva, simétrica y transitiva"
+      ],
+      "correcta": 0,
+      "explicacion": "M tiene los cuatro lazos, porque cada equipo está en alguna VLAN consigo mismo, y los pares de ida y vuelta (caja, impresora), (impresora, caja), (impresora, nas) y (nas, impresora): 8 pares. Es reflexiva y simétrica, porque «estar en alguna VLAN con» no depende del orden. No es transitiva: la impresora está en las dos primeras VLAN y une a caja con nas, que no comparten ninguna. Si contaste 4 pares, te olvidaste de los lazos o de las vueltas. Si la marcaste transitiva, no recorriste los caminos que pasan por la impresora.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "abierta",
+      "enunciado": "¿Qué camino muestra que M no es transitiva? ¿Y si la impresora sale de la VLAN 20?",
+      "respuesta_modelo": "caja → impresora → nas: caja está en alguna VLAN con la impresora y la impresora con nas, pero caja y nas no comparten ninguna. Si la impresora sale de la VLAN 20, M = {los cuatro lazos, (caja, impresora), (impresora, caja)} y es transitiva: los únicos caminos son caja → impresora → caja, impresora → caja → impresora y los que pasan por lazos, y todos tienen su atajo.",
+      "explicacion": "El camino nas → impresora → caja también sirve. El problema es un equipo que está en dos VLAN: une a los de una con los de la otra. Sin él, cada equipo queda en una sola VLAN y estar en la misma VLAN funciona como una igualdad. Los caminos que vuelven, como caja → impresora → caja, piden el lazo de caja, y M lo tiene. Si dijiste que sigue sin ser transitiva, revisá si te faltó contar esos lazos.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2 y §2.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "Después del cambio, M es una relación de equivalencia. ¿En qué grupos quedan los equipos que están relacionados entre sí?",
+      "opciones": [
+        "{caja, impresora, nas} y {teléfono}",
+        "{caja, impresora} y {nas, teléfono}",
+        "{caja, impresora}, {nas} y {teléfono}"
+      ],
+      "correcta": 2,
+      "explicacion": "Sin la impresora en la VLAN 20, nas queda solo y no se relaciona con nadie más que consigo mismo. Lo mismo pasa con el teléfono en la VLAN 30. caja e impresora siguen juntas en la VLAN 10. Los grupos no se superponen: cada equipo está en uno solo. {caja, impresora, nas} pondría juntos a caja y nas, que no comparten ninguna VLAN. nas y teléfono tampoco.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.3, definiciones 2.10 y 2.11, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}
