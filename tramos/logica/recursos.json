@@ -196,6 +196,19 @@
       "por_que": "Compará la estructura de una demostración por inducción con los ejemplos del artículo y nombrá en cada uno el caso base, la hipótesis y la tesis inductiva.",
       "tipo": "articulo",
       "revisado": null
+    },
+    {
+      "id": "induccion-fuerte-mit",
+      "titulo": "1.8.4 Strong Induction: Video",
+      "autor": "Albert R. Meyer, para MIT OpenCourseWare",
+      "url": "https://www.youtube.com/watch?v=TUueMeRooBk",
+      "tipo": "video",
+      "licencia": "CC-BY-NC-SA-4.0",
+      "idioma": "en",
+      "subtitulos": ["en"],
+      "embebible": true,
+      "revisado": null,
+      "por_que": "Seguí el juego de desarmar una pila de bloques y decidí por qué, para demostrar que todas las estrategias empatan, hace falta suponer la afirmación para pilas de cualquier tamaño menor."
     }
   ]
 }

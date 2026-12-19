@@ -71,6 +71,7 @@
     {
       "numero": 8,
       "titulo": "Inducción fuerte",
+      "carpeta": "08-induccion-fuerte",
       "practica": "Comparar las dos formas de inducción en Discrete Mathematics de Levin en inglés, §§4.5–4.6. Señalar qué casos anteriores necesita una demostración incompleta."
     },
     {

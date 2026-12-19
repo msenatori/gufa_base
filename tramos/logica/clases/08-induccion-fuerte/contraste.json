@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "con-1",
+      "tipo": "opcion",
+      "enunciado": "Revisá tu bloque de las dos formas en el libro. En el ejemplo 4.6.2 de Levin, con casos base P(0) y P(1) y un paso que empieza en «Let k ≥ 2», ¿qué n queda sin demostrar tal como está escrito?",
+      "opciones": [
+        "Ninguno: con dos casos base, el paso que usa P(k) y P(k − 1) ya cubre todo desde n = 2",
+        "n = 2: el paso con k = 2 da P(3), así que P(2) no es caso base ni sale del paso",
+        "n = 1: el paso usa P(k − 1), y con k = 2 eso pide P(1), que no está comprobado"
+      ],
+      "correcta": 1,
+      "explicacion": "Con k ≥ 2, el paso demuestra P(k + 1) para k + 1 ≥ 3. Los casos base son P(0) y P(1), así que P(2) queda en el medio. Se arregla empezando el paso en k ≥ 1, que usa P(1) y P(0), o comprobando a₂ = 5 · 2 − 6 · 1 = 4 = 2² aparte. P(1) sí está comprobado: es uno de los casos base. La primera opción es lo que pasaría con «Let k ≥ 1». Para encontrar estos huecos, mirá el primer k + 1 que da el paso y compará con el último caso base.\n\nA partir del ejemplo 4.6.2 de Oscar Levin, [Discrete Mathematics: An Open Introduction, §4.6](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html), que solo se enlaza."
+    },
+    {
+      "id": "con-2",
+      "tipo": "opcion",
+      "enunciado": "En tu bloque de casos base y montos, el ejercicio 1 de Levin pide demostrar que con jugadas de 3 y de 7 puntos se obtiene cualquier total desde 12. ¿Qué totales menores que 12 no se pueden obtener, y qué casos base usaste?",
+      "opciones": [
+        "No se pueden 1, 2, 4, 5, 8 y 11; alcanza con el caso base 12, porque desde ahí la hipótesis fuerte cubre los demás",
+        "No se pueden 1, 2, 4, 5 y 8; los casos base son 12, 13, 14 y 15, porque 3 + 7 da 10 y hay que cubrir cuatro",
+        "No se pueden 1, 2, 4, 5, 8 y 11; los casos base son 12, 13 y 14, porque el paso agrega 3 y retrocede tres lugares"
+      ],
+      "correcta": 2,
+      "explicacion": "Con 3 y 7 salen 3, 6, 7, 9 y 10 debajo de 12, y 11 no: no es múltiplo de 3 y 11 − 7 = 4 tampoco lo es. Por eso la afirmación arranca en 12. El paso agrega 3 y usa k + 1 − 3, que está cubierto desde k + 1 = 15. Hacen falta 12 = 3 + 3 + 3 + 3, 13 = 3 + 3 + 7 y 14 = 7 + 7. Con un solo caso base se demostrarían 12, 15, 18, … y nada más. El número de casos base lo da cuánto retrocede el paso, no la suma de las jugadas.\n\nA partir del ejercicio adicional 1 de Oscar Levin, [Discrete Mathematics: An Open Introduction, §4.6](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html), y de su pista, que solo se enlazan. El libro no publica la solución de este ejercicio."
+    },
+    {
+      "id": "con-3",
+      "tipo": "opcion",
+      "enunciado": "En tu dictamen sobre el campo de bits, ¿por qué es falsa la afirmación (iii), c(n) ≥ 1,7ⁿ, si los dos casos base se cumplen?",
+      "opciones": [
+        "Porque el paso necesita 1 + 1,7 ≥ 1,7², y 2,7 < 2,89; el primer n que falla es 4: c(4) = 8 y 1,7⁴ ≈ 8,35",
+        "Porque le falta un tercer caso base: el paso usa tres valores, c(k + 1), c(k) y c(k − 1), y solo se comprobaron dos",
+        "Porque 1,7 es mayor que 1,5, y una cota que vale con 1,5 no puede valer con un número más grande"
+      ],
+      "correcta": 0,
+      "explicacion": "Los casos base se cumplen: c(1) = 2 ≥ 1,7 y c(2) = 3 ≥ 2,89. También c(3) = 5 ≥ 4,913. Pero el paso pide c(k) + c(k − 1) ≥ 1,7ᵏ⁺¹, y lo único que da la hipótesis es 1,7ᵏ + 1,7ᵏ⁻¹ = 2,7 · 1,7ᵏ⁻¹, que es menor que 2,89 · 1,7ᵏ⁻¹. En n = 4 la afirmación es falsa. La tercera opción no es una razón: con 1,6, que es mayor que 1,5, el paso sí funciona, porque 2,6 ≥ 2,56. El paso usa dos casos anteriores, así que dos casos base alcanzan.\n\nCaso propio y ficticio, comprobado con los valores de c(n) y las potencias calculadas aparte."
+    }
+  ]
+}
