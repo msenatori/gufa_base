@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "¿Qué resto deja 10⁵⁰ al dividir por 11?",
+      "opciones": [
+        "0, porque 10⁵⁰ termina en ceros",
+        "10, porque 10 deja resto 10, y entonces todas sus potencias también",
+        "1, porque 10 ≡ −1 (mod 11) y (−1)⁵⁰ = 1"
+      ],
+      "correcta": 2,
+      "explicacion": "10 = 11 − 1, así que 10 ≡ −1 (mod 11), y por la regla de las potencias 10⁵⁰ ≡ (−1)⁵⁰ = 1, porque 50 es par. Con un exponente impar daría −1, es decir, 10. Se comprueba con potencias chicas: 10² = 100 = 11 · 9 + 1 y 10³ = 1000 = 11 · 90 + 10. La primera opción usa una regla del 10 para el 11: terminar en ceros dice que 10 divide al número, no que lo divida 11. La segunda trata la potencia como si fuera el número: 10² = 100 ya deja resto 1. Un congruente negativo, como −1, suele acortar mucho la cuenta.\n\nCaso propio a partir de colaboradores de Wikipedia, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291), sección «Proposiciones básicas», proposición 3, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "abierta",
+      "enunciado": "Completá el paso: suponé aᵏ ≡ bᵏ (mod n) y que a ≡ b (mod n). ¿Por qué aᵏ⁺¹ ≡ bᵏ⁺¹ (mod n)? ¿Qué regla usás, y en qué renglón usás la hipótesis?",
+      "respuesta_modelo": "aᵏ⁺¹ = aᵏ · a y bᵏ⁺¹ = bᵏ · b. Por la hipótesis, aᵏ ≡ bᵏ, y además a ≡ b. La regla del producto dice que si dos pares son congruentes, sus productos también: aᵏ · a ≡ bᵏ · b. Entonces aᵏ⁺¹ ≡ bᵏ⁺¹. La hipótesis se usa como el primer par de congruentes de la regla del producto.",
+      "explicacion": "La regla del producto necesita dos congruencias, una por cada factor: la hipótesis da la de aᵏ y bᵏ, y el dato a ≡ b da la otra. El error más común es multiplicar solo un lado, aᵏ · a ≡ bᵏ, o usar a ≡ b sin la hipótesis, como si alcanzara para cualquier exponente. Otro es decir «por inducción» sin señalar dónde entra P(k). Con el caso base y este paso, aᵐ ≡ bᵐ vale para todo m ≥ 0, y por eso en una potencia se puede cambiar la base por su resto.\n\nCaso propio a partir de colaboradores de Wikipedia, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291), sección «Proposiciones básicas», proposiciones 2 y 3, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Alguien multiplica 2468 · 35 a mano y anota 86 280. Las cifras de 2468 suman 20, las de 35 suman 8 y las de 86 280 suman 24. ¿Qué podés concluir?",
+      "opciones": [
+        "Que la cuenta está mal: 2 · 8 = 16 ≡ 7 y 24 ≡ 6 (mod 9), y si estuviera bien, los restos coincidirían",
+        "Que la cuenta está bien, porque 8 · 5 = 40 termina en 0, como el resultado, y la última cifra es el resto módulo 10",
+        "Nada: la prueba del nueve solo asegura algo cuando da bien, y acá los restos no coincidieron"
+      ],
+      "correcta": 0,
+      "explicacion": "20 ≡ 2 y 8 ≡ 8 (mod 9), así que el producto tendría que dejar resto 2 · 8 = 16 ≡ 7; 86 280 deja resto 24 ≡ 6. Por la contrarrecíproca de «si la cuenta está bien, los restos coinciden», la cuenta está mal. La cuenta correcta es 2468 · 35 = 86 380. La segunda opción usa la última cifra, que da bien, pero un control que da bien no asegura nada: 86 280 y 86 380 terminan igual. La tercera da vuelta el sentido del control: lo que asegura algo es que dé mal. El error más común es confiar en el control que dio bien e ignorar el que dio mal.\n\nCaso propio y ficticio a partir de colaboradores de Wikipedia, [Prueba del nueve](https://es.wikipedia.org/w/index.php?title=Prueba_del_nueve&oldid=176134120), sección «Prueba del nueve en la multiplicación», [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    }
+  ]
+}

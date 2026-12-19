@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "En el caso A, el compañero divide por 2 los dos lados de 4z ≡ 2 (mod 6), obtiene 2z ≡ 1 (mod 6) y concluye que no hay solución. ¿Qué dicen los candidatos?",
+      "opciones": [
+        "Que tiene razón: con z de 0 a 5, 4z deja restos 0, 4, 2, 0, 4 y 2, y ninguno es 1",
+        "Que se equivoca: z = 2 y z = 5 cumplen 4z ≡ 2 (mod 6); al dividir por 2 sin tocar el módulo, las perdió",
+        "Que se equivoca: dividir los dos lados por 2 está permitido, pero 2z ≡ 1 (mod 6) sí tiene una solución, z = 3"
+      ],
+      "correcta": 1,
+      "explicacion": "Con z = 0, 1, 2, 3, 4 y 5, 4z vale 0, 4, 8, 12, 16 y 20, que dejan restos 0, 4, 2, 0, 4 y 2: cumplen z = 2 (8 ≡ 2) y z = 5 (20 ≡ 2). Las soluciones son las clases del 2 y del 5 módulo 6. El paso de dividir por 2 cambió las soluciones: 2z ≡ 1 (mod 6) de verdad no tiene ninguna, porque 2z − 1 es impar y no puede ser múltiplo de 6. Si se divide también el módulo, 2z ≡ 1 (mod 3), la solución es z ≡ 2 (mod 3), que son justo 2 y 5 módulo 6. La primera opción mira bien la tabla pero busca el 1 en lugar del 2, el número de la congruencia original. La tercera no prueba z = 3: 2 · 3 = 6 deja resto 0. Antes de cancelar, compará las soluciones de antes y de después.\n\nCaso propio. Que el módulo también se divide está en Oscar Levin, [Discrete Mathematics: An Open Introduction, §6.2](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html), *Congruence and Division*, que solo se enlaza."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "abierta",
+      "enunciado": "En el caso B, la compañera comprobó que 2ⁿ + 1 es múltiplo de 3 con n = 1, 3, 5 y 7. ¿Alcanza? ¿La afirmación para todo n impar es verdadera? Justificá, y decí qué pasa con los n pares.",
+      "respuesta_modelo": "No alcanza: cuatro ejemplos no demuestran un «para todo». La afirmación es verdadera: 2 ≡ −1 (mod 3), así que, si n es impar, 2ⁿ ≡ (−1)ⁿ = −1 y 2ⁿ + 1 ≡ 0 (mod 3). Si n es par, 2ⁿ ≡ 1 y 2ⁿ + 1 ≡ 2: nunca es múltiplo de 3. Por ejemplo, 2² + 1 = 5.",
+      "explicacion": "La regla de las potencias hace el trabajo de una inducción ya hecha: cambiar la base 2 por −1 deja una potencia de −1, que vale −1 o 1 según la paridad. También se puede demostrar por inducción, avanzando de a 2: 2ⁿ⁺² + 1 = 4(2ⁿ + 1) − 3. El error más común es dar por demostrada la afirmación con los ejemplos; otro es creer que, si vale para los impares, vale para todos. La afirmación es verdadera, pero lo que la demuestra es el argumento, no los casos.\n\nCaso propio a partir de colaboradores de Wikipedia, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291), sección «Proposiciones básicas», proposición 3, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "¿Cuántas soluciones tiene 6z ≡ 4 (mod 8) entre 0 y 7?",
+      "opciones": [
+        "Dos, z = 2 y z = 6: con z de 0 a 7, 6z deja restos 0, 6, 4, 2, 0, 6, 4 y 2",
+        "Ninguna: 4 / 6 no es un número entero, así que no hay forma de despejar z",
+        "Una sola, z = 6: dividiendo por 2 queda 3z ≡ 2 (mod 8), y 3 · 6 = 18 ≡ 2"
+      ],
+      "correcta": 0,
+      "explicacion": "6 · 2 = 12 = 8 + 4 y 6 · 6 = 36 = 32 + 4: las dos dejan resto 4, y ningún otro candidato lo deja. Las soluciones son las clases del 2 y del 6 módulo 8, es decir, z ≡ 2 (mod 4). La tercera opción divide los dos lados por 2 sin dividir el módulo, y pierde la solución 2: 3 · 2 = 6 no es congruente con 2 módulo 8. La segunda piensa en la división de los racionales, pero en una congruencia se buscan enteros. El error más común es dar por buena la primera solución que aparece: la tabla de los ocho candidatos dice cuántas hay.\n\nCaso propio. La división con el máximo común divisor está en Oscar Levin, [Discrete Mathematics: An Open Introduction, §6.2](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html), *Congruence and Division*, que solo se enlaza."
+    }
+  ]
+}

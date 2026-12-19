@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Hoy es jueves. ¿Qué día de la semana va a ser dentro de 10⁶ días?",
+      "opciones": [
+        "Jueves: 10⁶ − 1 = 999 999 es múltiplo de 7, así que se vuelve al mismo día",
+        "Viernes: 10 ≡ 3 (mod 7), 3⁶ = 729 ≡ 1, y un día después del jueves es viernes",
+        "Lunes: 10 ≡ 3 (mod 7), así que 10⁶ ≡ 3 · 6 = 18 ≡ 4, y cuatro días después del jueves es lunes"
+      ],
+      "correcta": 1,
+      "explicacion": "Lo que importa es el resto de 10⁶ al dividir por 7. Como 10 ≡ 3, 10⁶ ≡ 3⁶, y 3⁶ = 729 = 7 · 104 + 1. Avanzar 10⁶ días es avanzar un múltiplo de 7 más un día: viernes. La primera opción hace bien la cuenta y se equivoca al leerla: si 999 999 es múltiplo de 7, entonces 10⁶ = 999 999 + 1 deja resto 1, no 0. La tercera confunde la potencia con un producto: 3⁶ es 3 multiplicado seis veces por sí mismo, no 3 · 6. Comprobá siempre qué representa el resto que calculaste: acá, cuántos días de más hay después de las semanas completas.\n\nCaso propio a partir de colaboradores de Wikipedia, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291), sección «Proposiciones básicas», proposición 3, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Sean g: {0, 1, …, 6} → {0, 1, …, 6} la función que a cada z le asigna el resto de 3z al dividir por 7, y h: {0, 1, …, 5} → {0, 1, …, 5} la que le asigna el resto de 2z al dividir por 6. ¿Cuáles son biyectivas?",
+      "opciones": [
+        "Solo g: da 0, 3, 6, 2, 5, 1, 4, todos distintos; h da 0, 2, 4, 0, 2, 4",
+        "Las dos: multiplicar por un número distinto de 0 nunca junta dos valores distintos en uno",
+        "Ninguna: un resto de una división no puede ser una función biyectiva"
+      ],
+      "correcta": 0,
+      "explicacion": "g toma cada valor de 0 a 6 una sola vez, así que es inyectiva y sobreyectiva. h junta 0 y 3, porque 2 · 3 = 6 ≡ 0, y no alcanza 1, 3 ni 5. La diferencia está en el factor: 3 no comparte divisores con 7, y si 3z ≡ 3u (mod 7) entonces z ≡ u; 2 sí comparte el 2 con 6, y 2 · 0 ≡ 2 · 3. Es la misma razón por la que en una congruencia no siempre se puede cancelar. La segunda opción traslada a los restos una regla de los enteros. La tercera confunde cómo se define una función con lo que hace: una función definida con restos puede ser biyectiva, como g. Para decidir con un dominio chico, escribí la tabla, como en la clase 06.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2, definiciones 3.8 y 3.9, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-3",
+      "tipo": "abierta",
+      "enunciado": "Demostrá por inducción que, para todo n ≥ 0, n³ − n es múltiplo de 3. Señalá el renglón donde usás la hipótesis. Después, demostralo de otra manera, con las clases módulo 3.",
+      "respuesta_modelo": "Caso base: 0³ − 0 = 0 = 3 · 0. Paso: si k³ − k = 3j para un k ≥ 0, entonces (k + 1)³ − (k + 1) = k³ + 3k² + 3k + 1 − k − 1 = (k³ − k) + 3k² + 3k = 3j + 3(k² + k) = 3(j + k² + k). La hipótesis se usa al cambiar k³ − k por 3j. Con las clases: n³ − n depende solo de la clase de n módulo 3, y con n = 0, 1 y 2 da 0, 0 y 6, los tres múltiplos de 3.",
+      "explicacion": "En el paso, lo que cuesta es desarrollar (k + 1)³ y reconocer k³ − k adentro: lo que sobra, 3k² + 3k, ya es múltiplo de 3 sin la hipótesis. La segunda demostración usa que n³ − n se arma con productos y restas, así que se puede cambiar n por su resto, y alcanzan tres candidatos. Además vale para los negativos, que la inducción desde 0 no cubre. El error más común es escribir (k + 1)³ = k³ + 1, que olvida los términos del medio. Otro es comprobar n = 1, 2, 3 y dar el resto por visto.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-4",
+      "tipo": "opcion",
+      "enunciado": "¿Qué enteros z cumplen 5z ≡ 3 (mod 7)?",
+      "opciones": [
+        "Ninguno: 3 / 5 no es un entero, así que no hay z que sirva",
+        "Los de la clase del 1: 3 · 5 = 15 ≡ 1 (mod 7)",
+        "Los de la clase del 2: 5 · 2 = 10 ≡ 3 (mod 7)"
+      ],
+      "correcta": 2,
+      "explicacion": "Con z de 0 a 6, 5z vale 0, 5, 10, 15, 20, 25 y 30, que dejan restos 0, 5, 3, 1, 6, 4 y 2: solo z = 2 da 3. Las soluciones son z = 2 + 7k para todo entero k. La primera opción busca una solución entre los racionales, pero en una congruencia se buscan enteros, y el 7 deja sumar múltiplos: 3 + 7 = 10 = 5 · 2. La segunda multiplica por 5 en lugar de despejarlo: con z = 1, 5 · 1 = 5, no 3. Comprobá siempre la solución en la congruencia original.\n\nCaso propio. Que con un módulo chico se pueden probar todos los valores está en Oscar Levin, [Discrete Mathematics: An Open Introduction, §6.2](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html), *Solving Congruences*, que solo se enlaza."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Afirmación: para todo entero n, n² deja resto 0, 1 o 4 al dividir por 5. ¿Cuál de estos trabajos la demuestra?",
+      "opciones": [
+        "Calcular n² para todos los n de 1 a 30 y comprobar que ningún resto da 2 ni 3",
+        "Probar n de 0 a 4: todo entero es congruente con uno de ellos, y n² ≡ r² si n ≡ r",
+        "Una inducción desde n = 0, porque una afirmación «para todo» solo se demuestra por inducción"
+      ],
+      "correcta": 1,
+      "explicacion": "Si n ≡ r (mod 5), la regla del producto da n² ≡ r², y r es 0, 1, 2, 3 o 4. Como 0² = 0, 1² = 1, 2² = 4, 3² = 9 ≡ 4 y 4² = 16 ≡ 1, el resto de n² es 0, 1 o 4 para todo entero, también los negativos. La primera opción junta ejemplos: treinta casos no demuestran un «para todo» sobre infinitos enteros, aunque acá todos cumplan. La tercera exige un método que no es el único, y además una inducción desde 0 deja afuera los negativos. Elegí el método por lo que pide la afirmación: si depende solo de la clase, alcanzan los candidatos.\n\nCaso propio a partir de colaboradores de Wikipedia, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291), sección «Proposiciones básicas», proposición 2, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    }
+  ]
+}

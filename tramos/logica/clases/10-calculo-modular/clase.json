@@ -1,0 +1,175 @@
+{
+  "id": "logica/10",
+  "titulo": "Cálculo modular",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 09, recuperá cómo se escribe la división entera a = q · n + r con 0 ≤ r < n, también con un a negativo, y que a ≡ b (mod n) quiere decir que n divide a a − b.",
+    "De Lógica 07, recuperá cómo se arma una demostración por inducción: el caso base, la hipótesis para un k cualquiera y el renglón del paso donde se usa."
+  ],
+  "entender": [
+    "Por qué en una cuenta con sumas, restas y productos se puede cambiar cada número por otro congruente, como su resto, sin cambiar el resto del resultado, y por qué con un exponente no se puede hacer lo mismo.",
+    "Por qué una congruencia az ≡ b (mod n) se resuelve probando solo n candidatos, y por qué no siempre se puede cancelar un factor de los dos lados."
+  ],
+  "construir": {
+    "que": "Una tabla de las potencias de 2 módulo 11, calculada solo con restos, y una regla para el resto de 2 elevado a un exponente grande.",
+    "comprobar": "Cotejá cada fila con la potencia calculada entera, en Python con 2 ** k % 11, que no usa tu tabla. Probá tu regla con 2¹⁰⁰: tiene que dar 1, porque 2¹⁰ deja resto 1 y 100 = 10 · 10. Si tu regla cambia el exponente por su resto módulo 11 (100 ≡ 1) y da 2, no sirve."
+  },
+  "objetivos": [
+    "Calcular el resto de sumas, productos y potencias grandes módulo n cambiando cada número por su resto, o por otro congruente, en cada paso.",
+    "Justificar con la definición por la diferencia que la congruencia se conserva al sumar, restar y multiplicar, y explicar por qué un exponente no se puede cambiar por su resto módulo n.",
+    "Resolver congruencias pequeñas az ≡ b (mod n) probando los n candidatos, decidir cuándo no tienen solución y detectar una cancelación que pierde soluciones.",
+    "Demostrar por inducción una congruencia que vale para todo n, como que 10ⁿ − 1 es múltiplo de 9, y compararla con la demostración por las reglas de la congruencia.",
+    "Explicar con 10 ≡ 1 (mod 9) por qué un número es congruente con la suma de sus cifras, y decir qué no demuestra una prueba del nueve que da bien."
+  ],
+  "requiere": [
+    "logica/09"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "discreta",
+      "grupo": "base",
+      "para_que": "En inglés. En §6.2, en *Properties of Congruence*, están *Congruence and Arithmetic*, los ejemplos 6.2.3 y 6.2.4 y *Congruence and Division*; en *Solving Congruences*, el ejemplo 6.2.6 y *Congruences with No Solutions*. Practicá con los ejercicios 6, 8, 11 y 14 de la sección. El apéndice B trae las soluciones de los ejercicios 6, 8 y 14; la del ejercicio 11 no está publicada. Para el repaso, §1.2, *Related Statements*."
+    },
+    {
+      "ref": "matematica",
+      "grupo": "base",
+      "para_que": "En inglés, del mismo curso que el video. En §8.6 está el lema 8.6.4 (*Congruence*), con su demostración, y en §8.7 el *General Principle of Remainder Arithmetic*, el ejemplo de las potencias de 3 módulo 36 y la advertencia de no cambiar un exponente por su resto. Después de la clase, leé en §8.9 por qué no siempre se puede cancelar un factor y qué es un inverso modular."
+    },
+    {
+      "ref": "congruencia-mit",
+      "grupo": "base",
+      "para_que": "En inglés, con subtítulos en inglés. De 8:11 al final, Albert Meyer muestra que la congruencia se conserva al sumar y al multiplicar y calcula el resto de 287⁹ al dividir por 4 sin calcular la potencia."
+    },
+    {
+      "ref": "aritmetica-modular",
+      "grupo": "base",
+      "para_que": "En castellano; en inglés está como «Modular arithmetic». En la sección «Proposiciones básicas», la proposición 2 da las reglas de la suma y el producto, con la demostración de la lectura 1; la proposición 3, las potencias por inducción de la lectura 2, y la proposición 7, la cancelación que divide el módulo. La regla de la suma de cifras sale de «Teorema (Criterios de divisibilidad)»."
+    },
+    {
+      "ref": "division-euclidea",
+      "grupo": "base",
+      "para_que": "En castellano; en inglés está como «Euclidean division». Para el repaso: la condición 0 ≤ r < |b|, también con números negativos, sale de la sección «División euclídea con números enteros»."
+    },
+    {
+      "ref": "prueba-del-nueve",
+      "grupo": "base",
+      "para_que": "Solo en castellano. Que la prueba del nueve asegura un error cuando da mal, y no asegura que la cuenta esté bien cuando da bien, sale de la introducción y de la sección «Prueba del nueve en la multiplicación»."
+    },
+    {
+      "ref": "slc",
+      "grupo": "base",
+      "para_que": "En inglés. Para el repaso y la autoevaluación: la inducción del apéndice B, §B.2, y las definiciones 3.8 y 3.9 de §3.2, sobre funciones inyectivas y sobreyectivas. El libro no publica soluciones de sus problemas."
+    },
+    {
+      "ref": "criterio-divisibilidad",
+      "grupo": "profundizar",
+      "para_que": "En castellano. Después de la clase, leé los criterios del 3, del 4 y del 9 en «Criterio de divisibilidad en base 10» y explicá cada uno con lo que 10 o 100 dejan de resto, como en la lectura 2."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-2"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Una multiplicación que pasa dos controles · 10 min",
+      "texto": "Caso ficticio. En una planilla de inventario de prueba alguien multiplicó 3721 · 418 a mano y anotó 1 555 738. Una colega revisa con la última cifra: 1 · 8 = 8, y el resultado termina en 8. Otro colega revisa con la suma de las cifras, como en la «prueba del nueve», y también le da bien. Sin hacer la multiplicación completa, ¿podés decir si la cuenta está bien? ¿Qué te asegura cada control cuando da bien, y qué cuando da mal? ¿Se te ocurre un control que encuentre un error como este? Guardá tu respuesta.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Volvé a los restos, la inducción y los condicionales sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "apertura",
+      "tipo": "recurso",
+      "titulo": "Sumar y multiplicar con restos · 5 min",
+      "ref": "congruencia-mit",
+      "desde": "8:11",
+      "hasta": "13:11",
+      "para_que": "En inglés, con subtítulos en inglés (⚙). De 8:11 al final, anotá qué dos operaciones dice Albert Meyer que respetan la congruencia y con qué frase sobre la igualdad lo resume. Después, anotá cada paso con el que calcula el resto de 287⁹ al dividir por 4: qué número cambia por cuál y por qué puede hacerlo."
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Cambiar un número por su resto · 6 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Potencias, inducción y la suma de cifras · 5 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "¿Se puede despejar? · 5 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 4 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Cuentas con restos en papel · 165 min",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "archivo": "practica.md"
+    },
+    {
+      "id": "contraste",
+      "tipo": "autoevaluacion",
+      "titulo": "Contrastá tus predicciones · 10 min",
+      "sin_ia": true,
+      "archivo": "contraste.json"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá las notas de estudio · 20 min",
+      "solucion": "error-solucion.md",
+      "archivo": "error.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y su prueba · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
