@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "En los turnos de guardia ficticios, antes de los cambios, ¿qué es la planilla turno, de {Inés, Joel, Lía, Mora} en {lun, mar, mié, jue, vie}?",
+      "opciones": [
+        "Una función que no es inyectiva ni sobreyectiva",
+        "Una relación que no es función, porque el martes tiene dos personas",
+        "Una función inyectiva que no es sobreyectiva"
+      ],
+      "correcta": 0,
+      "explicacion": "Cada persona tiene un solo día, así que turno es una función. No es inyectiva: turno⁻¹(mar) = {Inés, Mora}, un choque. No es sobreyectiva: turno⁻¹(mié) = ∅ y turno⁻¹(vie) = ∅. Si marcaste que no es función por el martes, miraste una columna: un día con dos personas no le quita a nadie su único día. Si la marcaste inyectiva, revisaste los días que tienen a alguien sin contar cuántos tiene cada uno.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "abierta",
+      "enunciado": "Después de los dos cambios, Mora al miércoles y la semana de lunes a jueves, ¿es turno biyectiva? Si tiene inversa, escribila como conjunto de pares. ¿Y si Mora pasara al miércoles pero el viernes siguiera en la semana?",
+      "respuesta_modelo": "Sí: turno = {(Inés, mar), (Joel, lun), (Lía, jue), (Mora, mié)} y cada día de {lun, mar, mié, jue} tiene exactamente una persona. Su inversa es {(mar, Inés), (lun, Joel), (jue, Lía), (mié, Mora)}. Con el viernes en la semana, turno sería inyectiva pero no sobreyectiva, porque turno⁻¹(vie) = ∅, y no tendría inversa.",
+      "explicacion": "El cambio de Mora arregla el choque del martes y sacar el viernes arregla la columna vacía. Hacían falta los dos. Con solo el primero, la inversa fallaría en la existencia: el viernes no tendría a quién asignarle. Fijate que cuatro personas en cinco días nunca pueden ser una biyección, aunque nadie choque.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2 y §3.4, definición 3.15, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "Volvé a la planilla después de los cambios, pero con el viernes otra vez en la semana. Si Joel toma también el viernes, además del lunes, ¿qué pasa con turno?",
+      "opciones": [
+        "Pasa a ser sobreyectiva, y con eso, biyectiva",
+        "Deja de ser función: Joel tiene dos imágenes",
+        "Sigue siendo función, pero deja de ser inyectiva"
+      ],
+      "correcta": 1,
+      "explicacion": "Ahora la fila de Joel tiene dos ✓, lunes y viernes, y la unicidad falla. Ya no es una función, así que no tiene sentido preguntar si es inyectiva o sobreyectiva. Es cierto que todos los días quedan cubiertos, pero eso cuenta solo si antes se comprobó que es función. Para cubrir el viernes sin romper la función habría que sumar una persona nueva, no darle un segundo día a alguien.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.3, proposición 3.13, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

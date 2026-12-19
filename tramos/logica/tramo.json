@@ -59,6 +59,7 @@
     {
       "numero": 6,
       "titulo": "Cuándo una relación es función",
+      "carpeta": "06-funciones",
       "practica": "Buscar la definición de función en Discrete Mathematics de Levin en inglés, §5.2. Verificar que cada entrada tenga una única imagen y revisar el resultado con autocorrección."
     },
     {

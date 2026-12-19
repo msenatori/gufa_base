@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "En el video, Tom Scott habla de palomas y palomares. ¿Qué concluye sobre los archivos que tienen el mismo código?",
+      "opciones": [
+        "Que un buen algoritmo de hash logra que dos archivos distintos nunca tengan el mismo código",
+        "Que si cambia un solo bit el código cambia entero, así que dos archivos distintos no coinciden",
+        "Que siempre hay archivos distintos con el mismo código, y que el problema es poder fabricarlos"
+      ],
+      "correcta": 2,
+      "explicacion": "Con 50 palomas y 25 palomares, alguno tiene que alojar dos palomas. Con los archivos pasa lo mismo: hay muchísimos más documentos posibles que códigos, así que tiene que haber archivos distintos con el mismo código. Tom dice que eso no preocupa mientras sea muy improbable que pase por azar. El problema de seguridad aparece si alguien puede crear a propósito un archivo con el código que quiere. Que un bit cambie todo el código es el segundo requisito, el efecto avalancha: dice que un cambio chico se nota, no que dos archivos muy distintos no puedan coincidir.\n\nEl argumento de las palomas es el del video de Computerphile, que solo se enlaza."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un sistema pide, al crear una cuenta, un correo para recuperar la contraseña. Gala y su hijo pusieron el mismo correo en sus dos cuentas. Para recuperar una contraseña, el sistema pide el correo y busca la cuenta. ¿Qué podés asegurar de las dos búsquedas, de cuenta a correo y de correo a cuenta?",
+      "opciones": [
+        "Las dos dan una sola respuesta: cada cuenta tiene su correo y cada correo es de alguna cuenta",
+        "De cuenta a correo hay una sola respuesta; de correo a cuenta no, porque ese correo da dos cuentas",
+        "Ninguna da una sola respuesta: con un correo repetido ya no se sabe qué correo tiene cada cuenta"
+      ],
+      "correcta": 1,
+      "explicacion": "De cuenta a correo es una función: cada cuenta tiene un solo correo. Que dos cuentas compartan el correo no la refuta, porque la unicidad se revisa desde cada cuenta, no desde cada correo. Al revés no: el correo de Gala está en dos pares, con su cuenta y con la de su hijo, y la búsqueda no sabe cuál devolver. Que cada correo sea de alguna cuenta asegura que la búsqueda encuentra algo, pero no que encuentre una sola cosa. El error más común es pensar que una imagen repetida rompe la función.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.3, proposición 3.13, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. El dominio es {nico, olga, pía, uma} y el codominio, {s1, s2, s3}. La relación tiene los pares (nico, s1), (olga, s2), (pía, s1), (olga, s3) y (uma, s2). ¿Es una función? Nombrá cada elemento que lo impide, si hay alguno.",
+      "respuesta_modelo": "No es una función. La unicidad falla en olga, que tiene dos imágenes, s2 y s3. Ningún otro elemento la impide: nico y pía comparten s1, y uma comparte s2 con olga, pero cada uno tiene una sola imagen.",
+      "explicacion": "Hay que recorrer los elementos del dominio, uno por uno: nico, olga, pía y uma tienen al menos un par, así que la existencia se cumple. La unicidad falla en olga y en nadie más. Si sacás el par (olga, s3), la relación pasa a ser una función con recorrido {s1, s2}, y que s3 no sea imagen de nadie no la refuta. Si nombraste a nico y pía, miraste las columnas: dos elementos con la misma imagen no rompen la función.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.1 y §3.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}
