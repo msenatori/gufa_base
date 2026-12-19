@@ -10,7 +10,7 @@ $$
 a = q \cdot n + r \qquad \text{con} \qquad 0 \le r < n
 $$
 
-Para cada a y cada n hay un solo cociente q y un solo resto r que cumplen las dos condiciones. Es la **división entera**, o [división euclídea](https://es.wikipedia.org/wiki/Divisi%C3%B3n_eucl%C3%ADdea) (*Euclidean division*). En Levin se llama *division algorithm*. El cociente es el entero más grande q con q · n ≤ a, y el resto es lo que falta para llegar a a.
+Para cada a y cada n hay un solo cociente q y un solo resto r que cumplen las dos condiciones. Es la **división entera**, o [división euclídea](https://es.wikipedia.org/w/index.php?title=Divisi%C3%B3n_eucl%C3%ADdea&oldid=166428543) (*Euclidean division*). En Levin se llama *division algorithm*. El cociente es el entero más grande q con q · n ≤ a, y el resto es lo que falta para llegar a a.
 
 ## Con números negativos
 
@@ -49,4 +49,4 @@ flowchart LR
   J["15 · resto 3"] --> K["19"] --> L["23"]
 ```
 
-> **Fuentes.** Adaptación de colaboradores de Wikipedia, [División euclídea](https://es.wikipedia.org/wiki/Divisi%C3%B3n_eucl%C3%ADdea), sección «División euclídea con números enteros» (la condición 0 ≤ r < |b| y que con ella el cociente y el resto son únicos), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), y de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.3, ejemplo 2.13 (las n clases módulo n), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cambios: traducción; los ejemplos, la tabla, el diagrama y la regla para los restos negativos son propios. Las clases módulo 5 con números negativos están en Oscar Levin, [Discrete Mathematics: An Open Introduction, §6.2](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html), *Remainder Classes*, ejemplo 6.2.2, que solo se enlaza.
+> **Fuentes.** Adaptación de colaboradores de Wikipedia, [División euclídea](https://es.wikipedia.org/w/index.php?title=Divisi%C3%B3n_eucl%C3%ADdea&oldid=166428543), sección «División euclídea con números enteros» (la condición 0 ≤ r < |b| y que con ella el cociente y el resto son únicos), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), y de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.3, ejemplo 2.13 (las n clases módulo n), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cambios: traducción; los ejemplos, la tabla, el diagrama y la regla para los restos negativos son propios. Las clases módulo 5 con números negativos están en Oscar Levin, [Discrete Mathematics: An Open Introduction, §6.2](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html), *Remainder Classes*, ejemplo 6.2.2, que solo se enlaza.

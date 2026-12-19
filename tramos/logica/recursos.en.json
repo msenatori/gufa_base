@@ -1,5 +1,5 @@
 {
-  "original": "a213fd6486b2",
+  "original": "31791e7b3430",
   "recursos": {
     "forallx": {
       "titulo": "forall x: Calgary (fall 2025)",
@@ -72,6 +72,22 @@
     "induccion-fuerte-mit": {
       "titulo": "1.8.4 Strong Induction: Video",
       "por_que": "Follow the game of taking apart a stack of blocks and decide why, to prove that every strategy ties, you need to assume the claim for stacks of any smaller size."
+    },
+    "congruencia-mit": {
+      "titulo": "2.2.1 Congruence mod n: Video",
+      "por_que": "Compare the two ways of defining congruence that the video gives and decide why they say the same thing."
+    },
+    "division-euclidea": {
+      "titulo": "División euclídea",
+      "por_que": "Check why, by requiring the remainder to satisfy 0 ≤ r < |b|, the quotient and the remainder of a division between integers are unique, with negative numbers too."
+    },
+    "aritmetica-modular": {
+      "titulo": "Aritmética modular",
+      "por_que": "Follow the example of the 12-hour clock and compare the two ways of defining congruence: by the remainder and by the difference."
+    },
+    "modulo-wikipedia": {
+      "titulo": "Modulo",
+      "por_que": "Compare how each programming language’s operator computes the remainder with negative numbers and why that causes bugs."
     }
   }
 }

@@ -22,7 +22,7 @@
         "Al 2: −13 = 5 · (−3) + 2, y el resto tiene que estar entre 0 y 4"
       ],
       "correcta": 2,
-      "explicacion": "En la división entera el resto cumple 0 ≤ r < 5. El múltiplo de 5 más grande que no pasa de −13 es −15 = 5 · (−3), y de −15 a −13 faltan 2. Por eso −13 = 5 · (−3) + 2 y va al servidor 2. La segunda opción escribe una igualdad verdadera, pero con un «resto» negativo: sumándole 5 queda 2, el mismo servidor. La primera olvida el signo: 13 y −13 están en clases distintas, porque su diferencia, 26, no es múltiplo de 5. El error más común es tratar −13 como 13 con un signo adelante.\n\nCaso propio y ficticio a partir de colaboradores de Wikipedia, [División euclídea](https://es.wikipedia.org/wiki/Divisi%C3%B3n_eucl%C3%ADdea), sección «División euclídea con números enteros», [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+      "explicacion": "En la división entera el resto cumple 0 ≤ r < 5. El múltiplo de 5 más grande que no pasa de −13 es −15 = 5 · (−3), y de −15 a −13 faltan 2. Por eso −13 = 5 · (−3) + 2 y va al servidor 2. La segunda opción escribe una igualdad verdadera, pero con un «resto» negativo: sumándole 5 queda 2, el mismo servidor. La primera olvida el signo: 13 y −13 están en clases distintas, porque su diferencia, 26, no es múltiplo de 5. El error más común es tratar −13 como 13 con un signo adelante.\n\nCaso propio y ficticio a partir de colaboradores de Wikipedia, [División euclídea](https://es.wikipedia.org/w/index.php?title=Divisi%C3%B3n_eucl%C3%ADdea&oldid=166428543), sección «División euclídea con números enteros», [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
     },
     {
       "id": "c1-3",

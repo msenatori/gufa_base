@@ -10,7 +10,7 @@
         "En la clase de n − 1, porque −1 = n · (−1) + (n − 1) y 0 ≤ n − 1 < n"
       ],
       "correcta": 2,
-      "explicacion": "El múltiplo de n más grande que no pasa de −1 es −n, y de −n a −1 faltan n − 1. Con números: módulo 7, −1 = 7 · (−1) + 6; módulo 10, −1 = 10 · (−1) + 9. Solo con n = 2 coincide con la clase del 1, porque ahí n − 1 = 1. La segunda opción confunde el número con su resto: −1 no es un resto, pero tiene uno, como todo entero. Es la misma idea que hace que, en un reloj de 12 horas, una hora antes de las 0 sean las 11.\n\nCaso propio a partir de colaboradores de Wikipedia, [División euclídea](https://es.wikipedia.org/wiki/Divisi%C3%B3n_eucl%C3%ADdea), sección «División euclídea con números enteros», [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+      "explicacion": "El múltiplo de n más grande que no pasa de −1 es −n, y de −n a −1 faltan n − 1. Con números: módulo 7, −1 = 7 · (−1) + 6; módulo 10, −1 = 10 · (−1) + 9. Solo con n = 2 coincide con la clase del 1, porque ahí n − 1 = 1. La segunda opción confunde el número con su resto: −1 no es un resto, pero tiene uno, como todo entero. Es la misma idea que hace que, en un reloj de 12 horas, una hora antes de las 0 sean las 11.\n\nCaso propio a partir de colaboradores de Wikipedia, [División euclídea](https://es.wikipedia.org/w/index.php?title=Divisi%C3%B3n_eucl%C3%ADdea&oldid=166428543), sección «División euclídea con números enteros», [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
     },
     {
       "id": "final-2",

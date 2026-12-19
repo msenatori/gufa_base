@@ -1,0 +1,28 @@
+{
+  "original": "bd0c93cc720b",
+  "preguntas": {
+    "c3-1": {
+      "enunciado": "In case A, the JavaScript program computes a record's file with d % 7, with 0 for Monday and 6 for Sunday. What does it compute for d = −10, and which day is it really?",
+      "opciones": [
+        "It computes 3, Thursday: 10 % 7 gives 3, and the sign of d doesn't change the result",
+        "It computes −3, which isn't any file; the real day is Friday, because −10 = 7 · (−2) + 4",
+        "It computes −3; the real day is Thursday, because you count three days back from Monday"
+      ],
+      "explicacion": "With truncated division, JavaScript computes 10 % 7 = 3 and gives it the sign of −10: −3. The remainder of division with remainder is 4, because −14 = 7 · (−2) is the largest multiple of 7 that doesn't go past −10, and there are 4 to go. File 4 is Friday. You can check it by counting: 7 days before the reference Monday is another Monday, and 3 days before that Monday is Friday. The third option counts back wrong: three days back from Monday are Sunday, Saturday, Friday. The first one treats −10 as if it were 10, and −10 and 10 aren't congruent modulo 7: the difference is 20.\n\nOur own fictional case. The behavior of % in JavaScript comes from Wikipedia contributors, [\"Modulo\"](https://en.wikipedia.org/w/index.php?title=Modulo&oldid=1391329789), section \"In programming languages,\" [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and was checked in Node.js."
+    },
+    "c3-2": {
+      "enunciado": "In case B, with 3- and 5-credit tokens, the step adds a 3-credit token and the base cases are 8 and 10. Which amounts are proved? Which class is missing, and how do you complete the proof for every n ≥ 8?",
+      "respuesta_modelo": "8 = 3 · 2 + 2 and 10 = 3 · 3 + 1, so the proved amounts are those in the class of 2 from 8 on (8, 11, 14, …) and those in the class of 1 from 10 on (10, 13, 16, …). The class of 0 is missing: 9, 12, 15, … aren't proved. You complete it with the base case 9 = 3 + 3 + 3. With 8, 9 and 10, the step holds for k + 1 ≥ 11, because it uses k + 1 − 3 ≥ 8.",
+      "explicacion": "The step adds 3, so it never changes class modulo 3. Two base cases in different classes cover two classes; for every n ≥ 8 you need one in each of the three. The most common mistake is counting two base cases and assuming everything is covered. Another is adding 11 as a base case: 11 is in the class of 2, which already had 8. The claim is true: 9 can be paid, and from 8 on every amount can be paid.\n\nOur own fictional case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Appendix B, §B.3, and §2.3, Example 2.13, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c3-3": {
+      "enunciado": "In the program from case A, which expression gives the correct file, from 0 to 6, for any integer d, positive or negative?",
+      "opciones": [
+        "((d % 7) + 7) % 7",
+        "Math.abs(d) % 7",
+        "d % 7 + 7"
+      ],
+      "explicacion": "With d = −10: −10 % 7 = −3, −3 + 7 = 4 and 4 % 7 = 4, Friday. With d = 3: 3 + 7 = 10 and 10 % 7 = 3. The last % leaves results that were already positive where they were. The third option gives 4 for −10, but 10 for d = 3, which isn't a file: adding 7 only works if the result was negative. The second one gives 3 for −10, Thursday, and it also sends two congruent days to different files: −10 and 4 are both Fridays, and they go to 3 and 4. The most common mistake is fixing only the case that failed and not trying a positive d.\n\nOur own fictional case, checked in Node.js with d from −21 to 21."
+    }
+  }
+}

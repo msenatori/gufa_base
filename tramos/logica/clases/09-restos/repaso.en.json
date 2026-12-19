@@ -1,0 +1,20 @@
+{
+  "original": "bdceeb4fa525",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "With 4- and 5-credit tokens, the step of the proof adds a 4-credit token. Why are exactly four base cases needed, from 12 to 15? What do they have to do with the remainders of dividing by 4?",
+      "respuesta_modelo": "The step jumps by 4, so each base case starts a chain of numbers with the same remainder when divided by 4: 12, 16, 20, … (remainder 0); 13, 17, 21, … (remainder 1); 14, 18, 22, … (remainder 2); and 15, 19, 23, … (remainder 3). With the four remainders covered, every n ≥ 12 is in one of the chains. With three base cases, the numbers with one of the remainders would be left unproved.",
+      "explicacion": "Adding 4 doesn't change the remainder of dividing by 4: 13 = 4 · 3 + 1 and 17 = 4 · 4 + 1. That's why the step never goes from one chain to another, and each chain needs its own start. If 14 were missing, 14, 18, 22, … would be left unproved, even though they can be paid. The most common mistake is thinking that the strong hypothesis fills the gaps: it only lets you use cases that are already covered. In this class you'll see that those four chains are the remainder classes modulo 4.\n\nOur own fictional case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Appendix B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "rep-2": {
+      "enunciado": "A fictional case. On a test server, each file has exactly one owner. Which of the reflexive, symmetric and transitive properties does the relation \"a has the same owner as b\" between files have? And the relation \"a has a different owner from b\"?",
+      "respuesta_modelo": "\"Same owner\" has all three: each file has the same owner as itself, the sentence can be turned around and, if a and b have the same owner, and b and c do too, then a and c do. It's an equivalence relation. \"Different owner\" is symmetric, but it isn't reflexive, because no file has a different owner from itself, nor transitive: if a and c belong to ana and b belongs to luis, a has a different owner from b, b has a different owner from c, and a and c have the same one.",
+      "explicacion": "Each property is a \"for every\": to refute it, one element, one pair or one two-step path is enough, as in class 05. Transitivity of \"different owner\" fails with three files and two owners. \"Same owner\" groups the files by owner, and each file ends up in exactly one group: that's how an equivalence relation works. If you said \"different owner\" is transitive, you only tried paths with three different owners. In this class you'll see another equivalence relation, one that groups the integers.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, Definitions 2.3 to 2.5, and §2.3, Definition 2.10, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "rep-3": {
+      "enunciado": "Is the claim \"every natural number that ends in 6 is a multiple of 4\" true? What does it take to decide?",
+      "respuesta_modelo": "It's false. 16, 36 and 56 are multiples of 4, but 26 isn't: 26 = 4 · 6 + 2. 6 also works as a counterexample. To refute a \"for every\" one counterexample is enough; to prove it, the examples that satisfy it aren't enough.",
+      "explicacion": "The first ones people usually try are 16 and 36, and both satisfy it. That doesn't prove anything: a \"for every\" is refuted with a single case that doesn't satisfy it, as in classes 02 and 03. Dividing 26 by 4 leaves 2, so it isn't a multiple. If you answered \"true,\" you generalized from examples. What decides it is the remainder of dividing by 4, and in this class you'll work with those remainders.\n\nOur own case. That one counterexample is enough to refute a \"for every\" is in Oscar Levin, [Discrete Mathematics: An Open Introduction, §1.1](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html), in the solution to Practice Problem 7 in Appendix B, which is only linked."
+    }
+  }
+}
