@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "En el video del MIT, Albert Meyer da una definición de congruencia, la prueba con 30 y 12 módulo 9 y después presenta una formulación equivalente. ¿Cuáles son las dos, y qué atajo da para reconocer una congruencia módulo 10?",
+      "opciones": [
+        "Primero, que a y b dejan el mismo resto al dividir por n; después, que n divide a a + b. Módulo 10, mirar si la suma de los dos termina en 0",
+        "Primero, que n divide a a − b; después, que a y b dejan el mismo resto al dividir por n. Módulo 10, mirar si los dos terminan en la misma cifra",
+        "Primero, que n divide a a − b; después, que a y b tienen el mismo cociente al dividir por n. Módulo 10, mirar si tienen la misma cantidad de cifras"
+      ],
+      "correcta": 1,
+      "explicacion": "Con la definición, 30 ≡ 12 (mod 9) porque 30 − 12 = 18 y 9 divide a 18. Con la formulación equivalente, 30 = 9 · 3 + 3 y 12 = 9 · 1 + 3: los dos dejan resto 3. Los cocientes, 3 y 1, son distintos, y no importan. Para módulo 10, el video compara dos números largos que terminan en 3: al restarlos, la diferencia termina en 0, así que es múltiplo de 10. El error más común es cambiar la resta por la suma: 30 + 12 = 42 no es múltiplo de 9, y sin embargo 30 y 12 son congruentes.\n\nLo que dice el video de MIT OpenCourseWare, que solo se enlaza, con la cuenta de los restos escrita aparte."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Un balanceador reparte conexiones entre 5 servidores, numerados del 0 al 4: cada conexión va al servidor que indica el resto de dividir su número por 5. Por un error, llega la conexión número −13. ¿A qué servidor va?",
+      "opciones": [
+        "Al 3: 13 = 5 · 2 + 3, y el signo del número no cambia el resto",
+        "A ninguno: −13 = 5 · (−2) − 3, así que el resto es −3, que no es un servidor",
+        "Al 2: −13 = 5 · (−3) + 2, y el resto tiene que estar entre 0 y 4"
+      ],
+      "correcta": 2,
+      "explicacion": "En la división entera el resto cumple 0 ≤ r < 5. El múltiplo de 5 más grande que no pasa de −13 es −15 = 5 · (−3), y de −15 a −13 faltan 2. Por eso −13 = 5 · (−3) + 2 y va al servidor 2. La segunda opción escribe una igualdad verdadera, pero con un «resto» negativo: sumándole 5 queda 2, el mismo servidor. La primera olvida el signo: 13 y −13 están en clases distintas, porque su diferencia, 26, no es múltiplo de 5. El error más común es tratar −13 como 13 con un signo adelante.\n\nCaso propio y ficticio a partir de colaboradores de Wikipedia, [División euclídea](https://es.wikipedia.org/wiki/Divisi%C3%B3n_eucl%C3%ADdea), sección «División euclídea con números enteros», [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Escribí las clases de restos módulo 3, con al menos dos números negativos en cada una. ¿En qué clase está −1? ¿Por qué ningún entero puede estar en dos clases a la vez?",
+      "respuesta_modelo": "Resto 0: {…, −6, −3, 0, 3, 6, …}. Resto 1: {…, −5, −2, 1, 4, 7, …}. Resto 2: {…, −4, −1, 2, 5, 8, …}. −1 está en la clase del 2, porque −1 = 3 · (−1) + 2. Ningún entero está en dos clases porque el resto de la división entera, con 0 ≤ r < 3, es único.",
+      "explicacion": "Cada clase avanza de a 3 hacia los dos lados. Para ubicar un negativo, buscá el múltiplo de 3 más grande que no pasa de él: para −1 es −3, y de −3 a −1 faltan 2. El error más común es poner −1 en la clase del 1, como si el signo no importara. Otro es dar las clases solo con números positivos: entonces no se ve que la partición cubre todos los enteros. Si un número estuviera en dos clases, tendría dos restos entre 0 y 2, y la división entera da uno solo.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.3, ejemplo 2.13, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

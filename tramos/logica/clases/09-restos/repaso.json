@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Con fichas de 4 y de 5, el paso de la demostración agrega una ficha de 4. ¿Por qué hacen falta exactamente cuatro casos base, de 12 a 15? ¿Qué tienen que ver con los restos de dividir por 4?",
+      "respuesta_modelo": "El paso salta de a 4, así que cada caso base arranca una cadena de números con el mismo resto al dividir por 4: 12, 16, 20, … (resto 0); 13, 17, 21, … (resto 1); 14, 18, 22, … (resto 2); y 15, 19, 23, … (resto 3). Con los cuatro restos cubiertos, todo n ≥ 12 está en una de las cadenas. Con tres casos base, los números de un resto quedarían sin demostrar.",
+      "explicacion": "Sumar 4 no cambia el resto de dividir por 4: 13 = 4 · 3 + 1 y 17 = 4 · 4 + 1. Por eso el paso nunca pasa de una cadena a otra, y cada cadena necesita su propio comienzo. Si faltara el 14, quedarían sin demostrar 14, 18, 22, …, aunque se puedan pagar. El error más común es pensar que la hipótesis fuerte rellena los huecos: solo deja usar casos que ya están cubiertos. En esta clase vas a ver que esas cuatro cadenas son las clases de restos módulo 4.\n\nCaso propio y ficticio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Caso ficticio. En un servidor de prueba, cada archivo tiene un solo dueño. ¿Cuáles de las propiedades reflexiva, simétrica y transitiva tiene la relación «a tiene el mismo dueño que b» entre archivos? ¿Y la relación «a tiene distinto dueño que b»?",
+      "respuesta_modelo": "«Mismo dueño» tiene las tres: cada archivo tiene el mismo dueño que sí mismo, la frase se puede dar vuelta y, si a y b tienen el mismo dueño, y b y c también, entonces a y c lo tienen. Es una relación de equivalencia. «Distinto dueño» es simétrica, pero no es reflexiva, porque ningún archivo tiene distinto dueño que sí mismo, ni transitiva: si a y c son de ana y b es de luis, a tiene distinto dueño que b, b tiene distinto dueño que c, y a y c tienen el mismo.",
+      "explicacion": "Cada propiedad es un «para todo»: para refutarla alcanza un elemento, un par o un camino de dos pasos, como en la clase 05. La transitividad de «distinto dueño» cae con tres archivos y dos dueños. «Mismo dueño» agrupa los archivos por dueño, y cada archivo queda en un solo grupo: así funciona una relación de equivalencia. Si dijiste que «distinto dueño» es transitiva, probaste solo caminos con tres dueños distintos. En esta clase vas a ver otra relación de equivalencia, que agrupa los enteros.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, definiciones 2.3 a 2.5, y §2.3, definición 2.10, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "¿Es verdadera la afirmación «todo número natural que termina en 6 es múltiplo de 4»? ¿Qué hace falta para decidirlo?",
+      "respuesta_modelo": "Es falsa. 16, 36 y 56 son múltiplos de 4, pero 26 no: 26 = 4 · 6 + 2. También 6 sirve de contraejemplo. Para refutar un «para todo» alcanza un contraejemplo; para demostrarlo no alcanzan los ejemplos que cumplen.",
+      "explicacion": "Los primeros que se prueban suelen ser 16 y 36, y los dos cumplen. Eso no demuestra nada: un «para todo» se refuta con un solo caso que no cumple, como en las clases 02 y 03. Al dividir 26 por 4 sobran 2, así que no es múltiplo. Si contestaste «verdadera», generalizaste desde ejemplos. Lo que decide es el resto de dividir por 4, y en esta clase vas a trabajar con esos restos.\n\nCaso propio. Que un contraejemplo alcanza para refutar un «para todo» está en Oscar Levin, [Discrete Mathematics: An Open Introduction, §1.1](https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html), en la solución del problema de práctica 7 del apéndice B, que solo se enlaza."
+    }
+  ]
+}

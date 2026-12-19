@@ -209,6 +209,52 @@
       "embebible": true,
       "revisado": null,
       "por_que": "Seguí el juego de desarmar una pila de bloques y decidí por qué, para demostrar que todas las estrategias empatan, hace falta suponer la afirmación para pilas de cualquier tamaño menor."
+    },
+    {
+      "id": "congruencia-mit",
+      "titulo": "2.2.1 Congruence mod n: Video",
+      "autor": "Albert R. Meyer, para MIT OpenCourseWare",
+      "url": "https://www.youtube.com/watch?v=KvtLWgCTwn4",
+      "tipo": "video",
+      "licencia": "CC-BY-NC-SA-4.0",
+      "idioma": "en",
+      "subtitulos": ["en"],
+      "embebible": true,
+      "revisado": null,
+      "por_que": "Compará las dos maneras de definir la congruencia que da el video y decidí por qué dicen lo mismo."
+    },
+    {
+      "id": "division-euclidea",
+      "titulo": "División euclídea",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Divisi%C3%B3n_eucl%C3%ADdea",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Revisá por qué, al pedir que el resto cumpla 0 ≤ r < |b|, el cociente y el resto de una división entre enteros son únicos, también con números negativos.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "aritmetica-modular",
+      "titulo": "Aritmética modular",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Aritm%C3%A9tica_modular",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Seguí el ejemplo del reloj de 12 horas y compará las dos formas de definir la congruencia: por el resto y por la diferencia.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "modulo-wikipedia",
+      "titulo": "Modulo",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Modulo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "por_que": "Compará cómo calcula el resto con números negativos el operador de cada lenguaje de programación y por qué eso causa errores.",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "En el caso A, el programa en JavaScript calcula el archivo de un registro con d % 7, con 0 para el lunes y 6 para el domingo. ¿Qué calcula para d = −10, y qué día es en realidad?",
+      "opciones": [
+        "Calcula 3, el jueves: 10 % 7 da 3, y el signo de d no cambia el resultado",
+        "Calcula −3, que no es ningún archivo; el día real es el viernes, porque −10 = 7 · (−2) + 4",
+        "Calcula −3; el día real es el jueves, porque se cuentan tres días para atrás desde el lunes"
+      ],
+      "correcta": 1,
+      "explicacion": "Con la división truncada, JavaScript calcula 10 % 7 = 3 y le pone el signo de −10: −3. El resto de la división entera es 4, porque −14 = 7 · (−2) es el múltiplo de 7 más grande que no pasa de −10, y faltan 4. El archivo 4 es el viernes. Se comprueba contando: 7 días antes del lunes de referencia es otro lunes, y 3 días antes de ese lunes es viernes. La tercera opción cuenta mal hacia atrás: domingo, sábado, viernes. La primera trata −10 como si fuera 10, y −10 y 10 no son congruentes módulo 7: la diferencia es 20.\n\nCaso propio y ficticio. El comportamiento de % en JavaScript sale de colaboradores de Wikipedia, [«Modulo»](https://en.wikipedia.org/w/index.php?title=Modulo&oldid=1391329789), en inglés, sección «In programming languages», [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), y se comprobó en Node.js."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "abierta",
+      "enunciado": "En el caso B, con fichas de 3 y de 5, el paso agrega una ficha de 3 y los casos base son 8 y 10. ¿Qué montos quedan demostrados? ¿Qué clase falta y cómo se completa la demostración para todo n ≥ 8?",
+      "respuesta_modelo": "8 = 3 · 2 + 2 y 10 = 3 · 3 + 1, así que quedan demostrados los montos de la clase del 2 desde 8 (8, 11, 14, …) y los de la clase del 1 desde 10 (10, 13, 16, …). Falta la clase del 0: 9, 12, 15, … no quedan demostrados. Se completa con el caso base 9 = 3 + 3 + 3. Con 8, 9 y 10, el paso vale para k + 1 ≥ 11, porque usa k + 1 − 3 ≥ 8.",
+      "explicacion": "El paso suma 3, así que nunca cambia de clase módulo 3. Dos casos base de clases distintas cubren dos clases; para todo n ≥ 8 hace falta uno en cada una de las tres. El error más común es contar dos casos base y dar por cubierto todo. Otro es agregar 11 como caso base: 11 está en la clase del 2, que ya tenía el 8. La afirmación es verdadera: 9 se paga, y desde 8 se pagan todos los montos.\n\nCaso propio y ficticio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.3, y §2.3, ejemplo 2.13, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "En el programa del caso A, ¿qué expresión da el archivo correcto, de 0 a 6, para cualquier d entero, positivo o negativo?",
+      "opciones": [
+        "((d % 7) + 7) % 7",
+        "Math.abs(d) % 7, que calcula el resto de d sin su signo",
+        "d % 7 + 7"
+      ],
+      "correcta": 0,
+      "explicacion": "Con d = −10: −10 % 7 = −3, −3 + 7 = 4 y 4 % 7 = 4, el viernes. Con d = 3: 3 + 7 = 10 y 10 % 7 = 3. El último % deja en su lugar los resultados que ya eran positivos. La tercera opción da 4 para −10, pero 10 para d = 3, que no es un archivo: sumar 7 sirve solo si el resultado era negativo. La segunda da 3 para −10, el jueves, y además manda a archivos distintos dos días congruentes: −10 y 4 son los dos viernes, y van al 3 y al 4. El error más común es arreglar solo el caso que falló y no probar un d positivo.\n\nCaso propio y ficticio, comprobado en Node.js con d de −21 a 21."
+    }
+  ]
+}
