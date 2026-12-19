@@ -1,0 +1,28 @@
+{
+  "original": "004a08d2a7f8",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "In the video, Tom Scott sets three requirements for a hash algorithm and, for one of them, talks about pigeons and pigeonholes. Which requirement is it and what is the conclusion?",
+      "opciones": [
+        "The avalanche effect: since one bit changes the whole code, two different files never match",
+        "Speed: with a fast calculation you can compare every file and rule out the collisions",
+        "Avoiding collisions: some different files always share a code; the trouble is crafting them"
+      ],
+      "explicacion": "The three requirements are speed, the avalanche effect and avoiding collisions, two documents with the same hash. The pigeons go with the third: with 50 pigeons and 25 pigeonholes, one has to hold two. The same goes for files: there are vastly more possible documents than codes, so there have to be different files with the same code. Tom says that’s fine as long as it’s very unlikely to happen by chance. The security problem appears if someone can deliberately create a file with the code they want. The avalanche effect says a small change gets noticed, not that two very different files can’t match. Speed doesn’t prevent any collision: Tom asks for the calculation to be fast enough to get through a big file, and warns that if it’s too quick it’s easy to break.\n\nThe pigeon argument is the one in the Computerphile video, which is only linked. That collisions can’t be avoided is also in Wikipedia contributors, [Hash collision](https://en.wikipedia.org/w/index.php?title=Hash_collision&oldid=1381966608), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+    },
+    "c1-2": {
+      "enunciado": "Imagine a system that asks, when an account is created, for an email to recover the password. Gala and Gala’s son put the same email on their two accounts. To recover a password, the system asks for the email and looks up the account. What can you be sure of about the two lookups, from account to email and from email to account?",
+      "opciones": [
+        "Both give a single answer: each account has its email and each email belongs to some account",
+        "From account to email, a single answer; from email to account, no: that email gives two accounts",
+        "Neither gives a single answer: with a repeated email you no longer know which email each account has"
+      ],
+      "explicacion": "From account to email is a function: each account has a single email. Two accounts sharing the email doesn’t refute it, because uniqueness is checked from each account, not from each email. The other way around it isn’t: Gala’s email is in two pairs, with Gala’s account and with the son’s, and the lookup doesn’t know which one to return. That every email belongs to some account guarantees the lookup finds something, but not that it finds a single thing. The most common mistake is thinking that a repeated image breaks the function.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.3, Proposition 3.13, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c1-3": {
+      "enunciado": "Imagine the domain is {nico, olga, pía, uma} and the codomain, {s1, s2, s3}. The relation has the pairs (nico, s1), (olga, s2), (pía, s1), (olga, s3) and (uma, s2). Is it a function? Name each element that prevents it, if there is any.",
+      "respuesta_modelo": "It isn’t a function. Uniqueness fails at olga, who has two images, s2 and s3. No other element prevents it: nico and pía share s1, and uma shares s2 with olga, but each of them has a single image.",
+      "explicacion": "You have to go through the elements of the domain one by one: nico, olga, pía and uma each have at least one pair, so existence holds. Uniqueness fails at olga and nobody else. If you remove the pair (olga, s3), the relation becomes a function with range {s1, s2}, and s3 being nobody’s image doesn’t refute it. If you named nico and pía, you looked at the columns: two elements with the same image don’t break the function.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.1 and §3.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

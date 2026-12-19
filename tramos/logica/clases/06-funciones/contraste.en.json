@@ -1,0 +1,28 @@
+{
+  "original": "ee449b88c74e",
+  "preguntas": {
+    "con-1": {
+      "enunciado": "Look back at your user numbers block. What change was needed for the inverse relation to be a function from the numbers to the users?",
+      "opciones": [
+        "Give olivia 1003, which was the only number without a collision",
+        "Remove pablo from the spreadsheet, because pablo had no number assigned",
+        "Add a new number, like 1004, and give it to olivia or to mía"
+      ],
+      "explicacion": "With five users and four numbers, any assignment has a collision, so you have to add a number. Giving 1003 to olivia moves the collision: it’s now between olivia and pablo. Removing pablo leaves mía and olivia on 1001, and 1003 is also left with nobody, so the inverse would fail on both counts. With 1004, each number has exactly one user and the inverse is a function.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "con-2": {
+      "enunciado": "In your composition block, which users does name ∘ owner send files a1 and a4 to, and what does that say about the composition?",
+      "opciones": [
+        "Both to lucas: name ∘ owner isn’t injective, even though name is",
+        "To lucas and to olivia: name ∘ owner is injective, because name is bijective",
+        "To nobody: name ∘ owner can’t be worked out, because owner isn’t injective"
+      ],
+      "explicacion": "owner(a1) = owner(a4) = 1000, and name(1000) = lucas. The collision in owner passes to the composition, because name receives the same number twice. That name is bijective doesn’t fix it. To compose, neither needs to be injective: it’s enough for the images of owner to be in the domain of name. olivia is the image of a2, which has 1004.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.5, Definition 3.21, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "con-3": {
+      "enunciado": "In Levin’s Exercise 20, if g ∘ f is injective, what can you be sure of about f and what about g? Give the example you used.",
+      "respuesta_modelo": "f has to be injective: if f(x) = f(x'), then g(f(x)) = g(f(x')) and, since g ∘ f is injective, x = x'. g may not be: with f: {1} → {a, b}, f(1) = a, and g: {a, b} → {5}, g(a) = g(b) = 5, g ∘ f is injective and g isn’t.",
+      "explicacion": "The composition only uses the values of g at the images of f. If f doesn’t reach an element, like b in the example, g can collide there without the composition noticing. Any example where g collides only outside the range of f works. If you answered that both have to be injective, you tried only surjective functions.\n\nOur own case based on Exercise 20 of Oscar Levin, [Discrete Mathematics: An Open Introduction, §5.2](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html), which is only linked."
+    }
+  }
+}

@@ -42,6 +42,11 @@
       "para_que": "En inglés con subtítulos en inglés. Tom Scott explica qué hace un algoritmo de hash y por qué, con el principio del palomar, siempre hay archivos distintos con el mismo código."
     },
     {
+      "ref": "colision-hash",
+      "grupo": "base",
+      "para_que": "En castellano; en inglés está como «Hash collision». Si no seguís el inglés del video, la introducción y la sección «En criptografía» dicen por qué siempre hay choques y cuándo son un problema."
+    },
+    {
       "ref": "forallx",
       "grupo": "base",
       "para_que": "En inglés. Para el repaso y la autoevaluación final, §23.4 muestra cómo se niega un cuantificador."
@@ -78,7 +83,7 @@
       "ref": "hash-computerphile",
       "desde": "0:18",
       "hasta": "3:35",
-      "para_que": "En inglés con subtítulos en inglés (⚙). De 0:18 a 3:35, anotá cuáles son los tres requisitos que Tom Scott le pide a un algoritmo de hash. Anotá también qué ejemplo da con palomas y palomares y qué dice que pasa cuando hay muchos más documentos posibles que códigos. Por último, anotá cuándo dice que los choques se vuelven un problema de seguridad."
+      "para_que": "En inglés con subtítulos en inglés (⚙). De 0:18 a 3:35, anotá cuáles son los tres requisitos que Tom Scott le pide a un algoritmo de hash. Anotá también qué ejemplo da con palomas y palomares, a cuál de los tres requisitos se refiere y qué dice que pasa cuando hay muchos más documentos posibles que códigos. Por último, anotá cuándo dice que los choques se vuelven un problema de seguridad. Si no seguís el inglés, leé en castellano la introducción y «En criptografía» de «Colisión (hash)», en Wikipedia."
     },
     {
       "id": "lectura",

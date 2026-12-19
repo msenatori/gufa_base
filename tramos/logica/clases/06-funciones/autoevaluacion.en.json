@@ -1,0 +1,46 @@
+{
+  "original": "f6aa73038ed8",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "On {1, 2, 3, 4}, take “is less than” as a relation from {1, 2, 3, 4} to {1, 2, 3, 4}. Is it a function?",
+      "opciones": [
+        "Yes: each number is related to the numbers greater than it",
+        "No: 1 has three images, 2, 3 and 4, and 4 has none",
+        "No, because 4 is the image of three different numbers, 1, 2 and 3"
+      ],
+      "explicacion": "The pairs are (1, 2), (1, 3), (1, 4), (2, 3), (2, 4) and (3, 4). The row of 1 has three ✓, the row of 2 has two and the row of 4 is empty: uniqueness and existence fail. That 4 receives three arrows isn’t the problem: that’s read in a column, and a function can have repeated images. “Being related to several” is exactly what a function doesn’t allow.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.3, Proposition 3.13, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-2": {
+      "enunciado": "Let f: A → B be a function. On A, take the relation “has the same image as”: x is related to y if f(x) = f(y). Which properties does it have?",
+      "opciones": [
+        "It’s symmetric and transitive, but not reflexive: an element doesn’t share an image with itself",
+        "It’s reflexive and symmetric, but may not be transitive, like “is in some VLAN with”",
+        "It’s reflexive, symmetric and transitive: it’s an equivalence relation"
+      ],
+      "explicacion": "Reflexive: f(x) = f(x). Symmetric: if f(x) = f(y), then f(y) = f(x). Transitive: if f(x) = f(y) and f(y) = f(z), then f(x) = f(z). With the VLANs, transitivity failed because the printer was in two VLANs and linked computers that shared none. That can’t happen here: each element has a single image, by uniqueness. The groups of elements related to each other are the nonempty preimages, like {123, 132} in the toy hash.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, Definitions 2.3 to 2.5, §2.3, Definition 2.10, and §3.1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-3": {
+      "enunciado": "Write with quantifiers what it means for a function f: A → B not to be surjective. What would you have to show to prove it?",
+      "respuesta_modelo": "∃y ∈ B ∀x ∈ A f(x) ≠ y. You have to show an element y of the codomain and check the whole domain to see that no x arrives at y: that f⁻¹(y) = ∅.",
+      "explicacion": "“f is surjective” is ∀y ∈ B ∃x ∈ A f(x) = y. When you negate it, each quantifier switches and the negation goes all the way to the equality. “There is an x with f(x) ≠ y,” ∃y ∃x f(x) ≠ y, isn’t the negation: almost any function satisfies it, because one element going somewhere else is enough. A single y is enough, but for that y you have to check every x.\n\nOur own case based on P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), and on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2, Definition 3.8, both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-4": {
+      "enunciado": "Let g: {1, 2, 3} → {a, b} with g(1) = a, g(2) = b and g(3) = a. For a set C, g(C) is the set of the images of its elements. With M = {1, 2} and N = {2, 3}, what happens with g(M ∩ N) and g(M) ∩ g(N)?",
+      "opciones": [
+        "g(M ∩ N) = {b} and g(M) ∩ g(N) = {a, b}: the image of the intersection can be smaller",
+        "They’re equal, because applying g and intersecting give the same result in either order",
+        "g(M ∩ N) = {a, b} and g(M) ∩ g(N) = {b}: the intersection of the images can be smaller"
+      ],
+      "explicacion": "M ∩ N = {2}, so g(M ∩ N) = {b}. On the other hand, g(M) = {a, b} and g(N) = {b, a}, and their intersection is {a, b}. a is in both images because of different elements: it comes from 1, which is only in M, and from 3, which is only in N. It’s a collision, g(1) = g(3). If g were injective, both calculations would give the same result. It always holds that g(M ∩ N) ⊆ g(M) ∩ g(N). Zach writes g[C] for the image of a set; Levin writes g(C), like this question.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §1.4 and §3.3, Definition 3.14 (image of a set), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-5": {
+      "enunciado": "Imagine a server that gives each connected computer an address taken from a list of 254. An auditor checks that no two connected computers have the same address. What can they conclude about the number of connected computers?",
+      "opciones": [
+        "That there are exactly 254: if no address is repeated, all of them were used",
+        "That there are 254 or fewer: if there were more, two would have to share an address",
+        "Nothing about the number: whether they repeat depends on how they’re handed out"
+      ],
+      "explicacion": "What the auditor checked is that the function from computers to addresses is injective. With more than 254 computers, some address would have two, so there are at most 254. Exactly 254 would also require it to be surjective, with every address in use, and that wasn’t checked. It’s the pigeon argument read backwards: if there are no collisions, there can’t be more pigeons than pigeonholes.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2, Definitions 3.8 and 3.9, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

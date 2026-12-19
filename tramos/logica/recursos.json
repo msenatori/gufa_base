@@ -161,6 +161,17 @@
       "por_que": "Compará el argumento de las palomas con el de las funciones que no pueden ser inyectivas y probalo con los ejemplos del artículo.",
       "tipo": "articulo",
       "revisado": null
+    },
+    {
+      "id": "colision-hash",
+      "titulo": "Colisión (hash)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Colisi%C3%B3n_(hash)",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Leé por qué ninguna función de hash puede evitar los choques y qué se le pide a una en criptografía.",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }

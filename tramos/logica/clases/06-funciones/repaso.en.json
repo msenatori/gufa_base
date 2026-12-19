@@ -1,0 +1,20 @@
+{
+  "original": "cb1607afb608",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "On {a, b, c}, the relation is Q = {(a, b), (b, c), (c, b)}. Write Q⁻¹. Is Q symmetric? Which pair decides it?",
+      "respuesta_modelo": "Q⁻¹ = {(b, a), (c, b), (b, c)}. Q isn’t symmetric: (a, b) is in Q and (b, a) isn’t, so Q \\ Q⁻¹ = {(a, b)}.",
+      "explicacion": "The inverse turns each pair around: (a, b) becomes (b, a), (b, c) becomes (c, b) and (c, b) becomes (b, c). Q is symmetric only if Q ⊆ Q⁻¹, and a single pair of Q without its way back refutes it. The pairs between b and c have their way back, but (a, b) doesn’t, and one pair is enough. If you answered that it’s symmetric because b and c go back and forth, you checked only the pairs that comply.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, Definition 2.5, and §2.7, Definition 2.38, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "rep-2": {
+      "enunciado": "With U = {1, 2, 3, 4, 5, 6}, A = {1, 2, 3} and B = {2, 3, 4}, someone claims that U \\ (A ∩ B) = (U \\ A) ∩ (U \\ B). Is it true? Which element refutes it and what is the correct equality?",
+      "respuesta_modelo": "No. U \\ (A ∩ B) = {1, 4, 5, 6} and (U \\ A) ∩ (U \\ B) = {4, 5, 6} ∩ {1, 5, 6} = {5, 6}. 1 and 4 refute it. The correct one is (U \\ A) ∪ (U \\ B) = {1, 4, 5, 6}.",
+      "explicacion": "A ∩ B = {2, 3}, so outside the intersection are 1, 4, 5 and 6. To be outside an intersection, it’s enough to be missing from one of the two sets: 1 is missing from B and 4 is missing from A. That’s why the complement of an intersection is the union of the complements, not their intersection. If you got {5, 6} on both sides, you worked out only the right-hand side.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "rep-3": {
+      "enunciado": "In a fictional office, the claim is “Every computer has some printer assigned.” Write it with quantifiers, with A(x, y) for “y was assigned to x.” How would you say it fails without using “not every”?",
+      "respuesta_modelo": "∀x ∃y A(x, y). It fails if ∃x ∀y ¬A(x, y): there is a computer that has no printer assigned at all.",
+      "explicacion": "When negating, each quantifier switches: the universal becomes existential and the existential universal, and the negation goes all the way to A. “There is a computer without some printer,” ∃x ∃y ¬A(x, y), isn’t the negation: a computer with two printers, one assigned and one not, satisfies it, and the original claim can still be true. To refute it you have to show one computer and check every printer.\n\nOur own case based on P. D. Magnus, Tim Button, Robert Trueman and Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

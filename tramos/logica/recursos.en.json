@@ -1,5 +1,5 @@
 {
-  "original": "2ba79c562145",
+  "original": "448e7b7f7d54",
   "recursos": {
     "forallx": {
       "titulo": "forall x: Calgary (fall 2025)",
@@ -48,6 +48,18 @@
     "relacion-equivalencia": {
       "titulo": "Relación de equivalencia",
       "por_que": "See how a reflexive, symmetric and transitive relation splits a set into classes that don’t overlap."
+    },
+    "hash-computerphile": {
+      "titulo": "Hashing Algorithms and Security",
+      "por_que": "Follow what Tom Scott asks of a hash algorithm and decide why two different files can end up with the same code."
+    },
+    "palomar": {
+      "titulo": "Principio del palomar",
+      "por_que": "Compare the pigeon argument with the one for functions that can’t be injective, and try it with the article’s examples."
+    },
+    "colision-hash": {
+      "titulo": "Colisión (hash)",
+      "por_que": "Read why no hash function can avoid collisions and what cryptography asks of one."
     }
   }
 }
