@@ -1,0 +1,28 @@
+{
+  "original": "56ceb3332834",
+  "preguntas": {
+    "c1-1": {
+      "enunciado": "The MIT video plays a game of taking apart a stack of blocks. What happened when the students tried different strategies, and what score does the video claim?",
+      "opciones": [
+        "Always splitting in half gave more points than taking off one block at a time, so the score depends on how you play",
+        "Taking off one block at a time gave n − 1 points with n blocks, one per move, and the other strategies gave more",
+        "They all tied, and the video claims that, however you play, the score with n blocks is n(n − 1)/2"
+      ],
+      "explicacion": "In the video, each move splits a stack of a + b blocks into one of a and one of b, and gives a · b points. You play until only stacks of one block are left. Taking off one block at a time, a stack of 10 gives 9 + 8 + ⋯ + 1 points, and in general (n − 1) + (n − 2) + ⋯ + 1 = n(n − 1)/2. Splitting as evenly as possible seemed better, but the students tied, and that's what the video sets out to prove. Check it with 10 blocks: 10 → 5 and 5 gives 25. Each 5 → 3 and 2 gives 6, the 3 → 2 and 1 gives 2 and each 2 gives 1, so each 5 adds 6 + 2 + 1 + 1 = 10. Total: 25 + 10 + 10 = 45 = 10 · 9/2. The most common mistake is counting moves instead of points: there are always n − 1 moves, but each one gives a · b.\n\nThe game and the claim are those of the MIT OpenCourseWare video, which is only linked. The count with 10 blocks split in half is our own."
+    },
+    "c1-2": {
+      "enunciado": "You want to prove that every integer n ≥ 2 is prime or is a product of primes. You already know that every number from 2 to 89 satisfies it. To conclude that 90 also satisfies it, what helps you?",
+      "opciones": [
+        "That 89 satisfies it: in a proof by induction, each case is obtained from the one right before it",
+        "That 9 and 10 satisfy it, because 90 = 9 · 10 and both are smaller than 90 and greater than 1",
+        "Nothing you already know: 90 has to be factored from scratch, because 2 to 89 say nothing about it"
+      ],
+      "explicacion": "Since 9 = 3 · 3 and 10 = 2 · 5, putting them together gives 90 = 3 · 3 · 2 · 5. What you need are the cases of the factors, 9 and 10, which aren't the previous one. That 89 is prime says nothing about 90: there is no way to go from a prime number to the next number. The third option forgets that 9 and 10 are among the cases already proved. That's the strong hypothesis: assuming P(j) for all the previous j, because you don't know in advance which ones each number will need. For 98 = 7 · 14 they would be 7 and 14.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Appendix B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c1-3": {
+      "enunciado": "You want to prove the claim of the game by strong induction: with n ≥ 1 blocks, however you play, the score is n(n − 1)/2. A stack of k + 1 blocks is first split into one of a and one of b. What do you assume in the step, and why isn't it enough to assume only the case of k blocks? Check the count with a = 3 and b = 7.",
+      "explicacion": "By the strong hypothesis, the stack of a gives a(a − 1)/2 points and the stack of b gives b(b − 1)/2, however you play. Adding the first move, a · b + a(a − 1)/2 + b(b − 1)/2 = (a + b)(a + b − 1)/2 = (k + 1)k/2, which is the claim for k + 1. Only if you always took off one block at a time would ordinary induction be enough: there the stacks are of 1 and of k. The most common mistake is assuming the claim \"for every n,\" which is what you want to prove: you assume it for the j up to k. After this reading you can watch the rest of the video, from 7:03, where the proof is done.\n\nThe game is the one in the MIT OpenCourseWare video, which is only linked. Our own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Appendix B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).",
+      "respuesta_modelo": "You assume the claim for every stack of j blocks with 1 ≤ j ≤ k. Since a and b are at least 1 and add up to k + 1, both are between 1 and k, but they can be any pair: 1 and k, 5 and 5. With only the case of k blocks you don't know how much the stacks of a and of b give. The total score is a · b + a(a − 1)/2 + b(b − 1)/2. With a = 3 and b = 7: 21 + 3 + 21 = 45 = 10 · 9/2."
+    }
+  }
+}

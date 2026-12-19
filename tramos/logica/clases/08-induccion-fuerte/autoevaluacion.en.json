@@ -1,0 +1,46 @@
+{
+  "original": "684c85572782",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "Let y(1) = 1, y(2) = 5 and y(n) = y(n − 1) + 2y(n − 2) for n ≥ 3. You want to prove by strong induction that y(n) = 2ⁿ + (−1)ⁿ for every n ≥ 1. Which base cases do you need, and from which k + 1 on does the step have to hold?",
+      "opciones": [
+        "Only y(1), with the step from k + 1 = 2: the formula is right at n = 1 and the strong hypothesis covers the rest",
+        "y(1) and y(2), with the step from k + 1 = 3, because it uses y(k) and y(k − 1) and the rule holds from n = 3",
+        "y(1), y(2) and y(3), because the step works with three values: y(k + 1), y(k) and y(k − 1)"
+      ],
+      "explicacion": "The step uses y(k) and y(k − 1): it goes back two places, so you need two base cases. y(1) = 2 − 1 = 1 and y(2) = 4 + 1 = 5. From k + 1 = 3 on, by the hypothesis, y(k + 1) = 2ᵏ + (−1)ᵏ + 2(2ᵏ⁻¹ + (−1)ᵏ⁻¹) = 2ᵏ⁺¹ + (−1)ᵏ⁻¹(2 − 1) = 2ᵏ⁺¹ + (−1)ᵏ⁺¹. With numbers, y(3) = 5 + 2 = 7 = 8 − 1. The first option forgets that the rule doesn't give y(2): for k + 1 = 2 it would use y(0), which doesn't exist. The third counts y(k + 1) among the cases used, but that's the one you want to prove.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Appendix B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-2": {
+      "enunciado": "A function g: ℕ → ℕ satisfies g(0) = 0, g(1) = 1 and g(n) = g(n − 2) + 2 for every n ≥ 2. What can you prove?",
+      "opciones": [
+        "By strong induction, with base cases g(0) and g(1), that g(n) = n for every n; so g is a bijection from ℕ to ℕ",
+        "By ordinary induction, with base case g(0), that g(n) = n for every n, because g(k) = k gives g(k + 1) = k + 1",
+        "By induction, with base case g(0), that g(n) = n only for even n; for odd n, g isn't defined"
+      ],
+      "explicacion": "P(n) is \"g(n) = n.\" The step, for k + 1 ≥ 2, uses P(k − 1): g(k + 1) = g(k − 1) + 2 = (k − 1) + 2 = k + 1. It goes back two places, so you need g(0) = 0 and g(1) = 1. With g(n) = n, each value has exactly one preimage: g is injective and surjective, as in class 06. The second option uses a rule that isn't there: nothing relates g(k + 1) to g(k). The third forgets that g(1) is given: from g(1), the rule gives all the odd numbers.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2, Definitions 3.8 and 3.9, and Appendix B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-3": {
+      "enunciado": "Let Q be a relation on ℕ that is transitive and has the pair (k, k + 2) for every k ∈ ℕ. For which n ≥ 1 can you be sure that (0, n) ∈ Q?",
+      "opciones": [
+        "For every n ≥ 1: transitivity chains the pairs (k, k + 2) together and that way you reach any number",
+        "For none: without the pair (0, 1) the chain has nowhere to start, and transitivity doesn't add it",
+        "Only for even n: the chain 0, 2, 4, … moves forward by 2, and for odd n you can't be sure"
+      ],
+      "explicacion": "By induction, with P(m) = \"(0, 2m) ∈ Q\": (0, 2) is given, and if (0, 2m) ∈ Q, then with (2m, 2m + 2) and transitivity you get (0, 2m + 2) ∈ Q. It's a step that goes back two places with a single base case: it covers a single chain, like the tokens example with a single base case. For odd n you can't be sure: the relation \"i < j and j − i is even\" is transitive, has all the pairs (k, k + 2) and doesn't have (0, 1) or (0, 3). A counterexample like that shows it doesn't follow from the hypotheses. The second option forgets that (0, 2) is one of the given pairs.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, Definition 2.4, and Appendix B, §§B.2–B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-4": {
+      "enunciado": "Prove by strong induction that every integer n ≥ 1 can be written as 2ⁱ · m, with i ≥ 0 and m odd. Which previous case do you use in the step when k + 1 is even? Would ordinary induction, with hypothesis P(k), have been enough?",
+      "explicacion": "For 40, the step uses 20, which in turn uses 10 and then 5: 40 = 2³ · 5. Knowing how 39 is written doesn't help with 40. With k ≥ 1, j = (k + 1)/2 satisfies 1 ≤ j ≤ k, so it's always covered, and one base case is enough. The most common mistake is using P(k) in the even case. Another is forgetting the odd case, which doesn't use the hypothesis.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Appendix B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).",
+      "respuesta_modelo": "Base case: 1 = 2⁰ · 1. Step: let k ≥ 1 and suppose P(j) for every j with 1 ≤ j ≤ k. If k + 1 is odd, k + 1 = 2⁰ · (k + 1). If it's even, k + 1 = 2 · j with j = (k + 1)/2, which is between 1 and k. By the hypothesis, j = 2ⁱ · m with m odd, so k + 1 = 2ⁱ⁺¹ · m. It uses P((k + 1)/2), not P(k): ordinary induction wasn't enough this way."
+    },
+    "final-5": {
+      "enunciado": "A proof by strong induction of P(n) for every n ≥ 0 has a step that, for each k + 1 ≥ 1, uses only P(⌊(k + 1)/2⌋), half of k + 1 rounded down. Which base cases do you need?",
+      "opciones": [
+        "P(0) is enough: for every k + 1 ≥ 1, the rounded half is between 0 and k, so it's covered",
+        "P(0) and P(1): the step jumps to half, and with k + 1 = 1 the rounded half is 0, which can't be used",
+        "Base cases up to half of the largest n you want, because the step's jump grows with n"
+      ],
+      "explicacion": "What decides isn't how far back the step goes, but whether the case it uses is covered. For k + 1 = 1 it uses P(0), which is the base case. For k + 1 = 2 it uses P(1), which came from the step. For k + 1 = 7 it uses P(3). In general, 0 ≤ ⌊(k + 1)/2⌋ ≤ k for every k ≥ 0. The second option gets that wrong: P(0) can be used, because it's the base case. The third confuses how far back the step goes with how many base cases you need: with primes the step also went back further and further, and one was enough.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Appendix B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

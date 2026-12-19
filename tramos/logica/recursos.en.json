@@ -1,5 +1,5 @@
 {
-  "original": "4199c782cf24",
+  "original": "a213fd6486b2",
   "recursos": {
     "forallx": {
       "titulo": "forall x: Calgary (fall 2025)",
@@ -68,6 +68,10 @@
     "induccion-wikipedia": {
       "titulo": "Inducción matemática",
       "por_que": "Compare the structure of a proof by induction with the article’s examples and name in each one the base case, the hypothesis and the inductive thesis (“tesis inductiva”)."
+    },
+    "induccion-fuerte-mit": {
+      "titulo": "1.8.4 Strong Induction: Video",
+      "por_que": "Follow the game of taking apart a stack of blocks and decide why, to prove that every strategy ties, you need to assume the claim for stacks of any smaller size."
     }
   }
 }

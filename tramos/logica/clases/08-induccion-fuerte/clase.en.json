@@ -1,0 +1,85 @@
+{
+  "original": "0b8fd3f4ae21",
+  "titulo": "Strong induction",
+  "objetivos": [
+    "Identify which previous cases the step of a proof uses and decide whether ordinary induction is enough or strong induction is needed.",
+    "Determine how many base cases are needed and from which k + 1 on the step holds, according to which cases it uses.",
+    "Prove by strong induction claims about amounts, sequences with two previous terms and splits into smaller parts.",
+    "Spot in an incomplete proof the case the step uses that nobody proved, and say what is proved after the fix."
+  ],
+  "saber_antes": [
+    "From Logic 07, recall what a proof by induction looks like: the statement P(n), the base case, the inductive hypothesis for an arbitrary k and the step from P(k) to P(k + 1).",
+    "From Logic 03, recall that a “for every” over an empty set is true, and from Logic 02, how a conditional is proved by assuming the antecedent."
+  ],
+  "entender": [
+    "Why the step can assume all the previous cases, from the base case up to k, and why that doesn't prove more than ordinary induction.",
+    "Why every case the step uses has to be covered, and how that decides how many base cases you need and from which k + 1 on the step holds."
+  ],
+  "construir": {
+    "que": "A proof by strong induction that marks the previous cases the step uses, the base cases it needs and the line where the hypothesis is used.",
+    "comprobar": "Before proving, make a table with the first values. Write the step with the first k + 1 where you use it, with numbers, and check that each case it uses is one of your base cases or has already come from the step. If any case the step uses falls before the first n of the claim, a base case is missing."
+  },
+  "bibliografia": {
+    "slc": {
+      "para_que": "In English. The strong induction in the readings, why it's enough and why with k = 0 the step already includes the base case come from Appendix B, §B.3. For the review and the self-assessment, also §2.2, Definition 2.4, and §3.2, Definitions 3.8 and 3.9. The book doesn't publish solutions to its problems."
+    },
+    "discreta": {
+      "para_que": "In English. §4.6 has the structure of a proof by strong induction, Proposition 4.6.3 and Examples 4.6.2 and 4.6.4. Practice with Reading Question 1 and Practice Problems 1 and 2, which the book checks on the spot, and with Additional Exercises 1, 3 and 8. The book's Appendix B has the solution to Exercise 3, and only a hint for Exercises 1 and 8."
+    },
+    "induccion-fuerte-mit": {
+      "para_que": "In English, with English subtitles. Albert Meyer presents the game of taking apart a stack of blocks and claims that every strategy ties. After reading 1, watch the proof by strong induction from 7:03 and compare it with the one you wrote in the check. The start of the video has strong induction with 3- and 5-cent stamps, another case of amounts."
+    },
+    "induccion-wikipedia": {
+      "para_que": "In Spanish; the English edition is “Mathematical induction,” with the same content in its section “Complete (strong) induction.” The equivalence of strong and ordinary induction, the names “strong” and “weak” and the extra base cases in readings 1 and 2 come from the section “Inducción fuerte.” After the class, write with the structure of reading 1 how a strong proof is turned into an ordinary one there."
+    },
+    "matematica": {
+      "para_que": "In English, from the same course as the video. After the class, read §5.2: the rule for strong induction, products of primes, making change and, in §5.2.4, the stacking game with its Theorem 5.2.1. §5.3 explains why strong induction doesn't prove more than ordinary induction and why it's still worth saying which one you use. Compare its way of writing the hypothesis with the one in reading 1."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "4- and 5-credit tokens · 10 min",
+      "texto": "A fictional case. A test service charges in credits and only accepts tokens worth 4 and 5 credits, with no change given. One colleague checked two things: that you can pay exactly 12, 13, 14 and 15 credits, and that, if you can pay an amount, you can pay that amount plus 4, by adding a 4-credit token. Another colleague only checked that you can pay 12, and used the same rule. Whose work lets you be sure that you can pay 1000 credits? And 1001? Which amounts does each one guarantee? Save your answer."
+    },
+    "repaso": {
+      "titulo": "Back to induction, quantifiers and functions, without looking · 5 min"
+    },
+    "apertura": {
+      "titulo": "Taking apart a stack of blocks · 3 min",
+      "para_que": "In English, with English subtitles (⚙). From 4:32 to 7:03, write down what a move in the game is and how many points it gives. Also write down which two strategies are compared, what happened when the students tried them and what score the video claims for a stack of n blocks. The proof comes later: leave it for after reading 1."
+    },
+    "lectura": {
+      "titulo": "When the previous case isn't enough · 7 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "How many base cases? · 6 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-3": {
+      "titulo": "Ordinary or strong, and with which cases? · 5 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 4 min"
+    },
+    "practica": {
+      "titulo": "Strong induction on paper · 165 min"
+    },
+    "contraste": {
+      "titulo": "Compare your predictions · 10 min"
+    },
+    "error": {
+      "titulo": "Review the report on the proof · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Your decision and its evidence · 30 min"
+    }
+  }
+}
