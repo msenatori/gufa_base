@@ -15,14 +15,14 @@
     {
       "id": "c1-2",
       "tipo": "opcion",
-      "enunciado": "Querés demostrar que todo entero n ≥ 2 es primo o es un producto de primos. Ya sabés que lo cumplen todos los números del 2 al 59. Para concluir que 60 también lo cumple, ¿qué te sirve?",
+      "enunciado": "Querés demostrar que todo entero n ≥ 2 es primo o es un producto de primos. Ya sabés que lo cumplen todos los números del 2 al 89. Para concluir que 90 también lo cumple, ¿qué te sirve?",
       "opciones": [
-        "Que 59 lo cumpla: en una demostración por inducción, cada caso se obtiene del inmediatamente anterior",
-        "Que 6 y 10 lo cumplan, porque 60 = 6 · 10 y los dos son menores que 60 y mayores que 1",
-        "Nada de lo que ya sabés: 60 hay que factorizarlo de cero, porque lo de 2 a 59 no dice nada de él"
+        "Que 89 lo cumpla: en una demostración por inducción, cada caso se obtiene del inmediatamente anterior",
+        "Que 9 y 10 lo cumplan, porque 90 = 9 · 10 y los dos son menores que 90 y mayores que 1",
+        "Nada de lo que ya sabés: 90 hay que factorizarlo de cero, porque lo de 2 a 89 no dice nada de él"
       ],
       "correcta": 1,
-      "explicacion": "Como 6 = 2 · 3 y 10 = 2 · 5, juntando queda 60 = 2 · 3 · 2 · 5. Lo que hace falta son los casos de los factores, 6 y 10, que no son el anterior. Que 59 sea primo no dice nada de 60: no hay forma de pasar de un número primo al siguiente. La tercera opción olvida que 6 y 10 están entre los casos ya demostrados. Eso es la hipótesis fuerte: suponer P(j) para todos los j anteriores, porque no se sabe de antemano cuáles va a necesitar cada número. Para 91 = 7 · 13 serían 7 y 13.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+      "explicacion": "Como 9 = 3 · 3 y 10 = 2 · 5, juntando queda 90 = 3 · 3 · 2 · 5. Lo que hace falta son los casos de los factores, 9 y 10, que no son el anterior. Que 89 sea primo no dice nada de 90: no hay forma de pasar de un número primo al siguiente. La tercera opción olvida que 9 y 10 están entre los casos ya demostrados. Eso es la hipótesis fuerte: suponer P(j) para todos los j anteriores, porque no se sabe de antemano cuáles va a necesitar cada número. Para 98 = 7 · 14 serían 7 y 14.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.3, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
     },
     {
       "id": "c1-3",

@@ -1,0 +1,32 @@
+{
+  "original": "f0ec2dfbd6c4",
+  "preguntas": {
+    "con-1": {
+      "enunciado": "Go back to your block on the two forms in the book. In Levin's Example 4.6.2, with base cases P(0) and P(1) and a step that starts with \"Let k ≥ 2,\" which n is left unproved as written?",
+      "opciones": [
+        "None: with two base cases, the step that uses P(k) and P(k − 1) already covers everything from n = 2 on",
+        "n = 2: the step with k = 2 gives P(3), so P(2) is neither a base case nor follows from the step",
+        "n = 1: the step uses P(k − 1), and with k = 2 that asks for P(1), which isn't checked"
+      ],
+      "explicacion": "With k ≥ 2, the step proves P(k + 1) for k + 1 ≥ 3. The base cases are P(0) and P(1), so P(2) is left in between. It's fixed by starting the step at k ≥ 1, which uses P(1) and P(0), or by checking a₂ = 5 · 2 − 6 · 1 = 4 = 2² separately. P(1) is checked: it's one of the base cases. The first option is what would happen with \"Let k ≥ 1.\" To find these gaps, look at the first k + 1 the step gives and compare it with the last base case.\n\nBased on Example 4.6.2 of Oscar Levin, [Discrete Mathematics: An Open Introduction, §4.6](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html), which is only linked."
+    },
+    "con-2": {
+      "enunciado": "In your block on base cases and amounts, Levin's Exercise 1 asks you to prove that with plays worth 3 and 7 points you can get any total from 12 on. Which totals below 12 can't be obtained, and which base cases did you use?",
+      "opciones": [
+        "1, 2, 4, 5, 8 and 11 can't; base case 12 is enough, because from there the strong hypothesis covers the rest",
+        "1, 2, 4, 5 and 8 can't; the base cases are 12, 13, 14 and 15, because 3 + 7 makes 10 and four must be covered",
+        "1, 2, 4, 5, 8 and 11 can't; the base cases are 12, 13 and 14, because the step adds 3 and goes back three places"
+      ],
+      "explicacion": "With 3 and 7 you get 3, 6, 7, 9 and 10 below 12, and not 11: it isn't a multiple of 3 and neither is 11 − 7 = 4. That's why the claim starts at 12. The step adds 3 and uses k + 1 − 3, which is covered from k + 1 = 15 on. You need 12 = 3 + 3 + 3 + 3, 13 = 3 + 3 + 7 and 14 = 7 + 7. With a single base case you would prove 12, 15, 18, … and nothing else. The number of base cases is set by how far back the step goes, not by the sum of the plays.\n\nBased on Additional Exercise 1 of Oscar Levin, [Discrete Mathematics: An Open Introduction, §4.6](https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html), and its hint, which are only linked. The book doesn't publish the solution to this exercise."
+    },
+    "con-3": {
+      "enunciado": "In your verdict on the bit field, why is claim (iii), c(n) ≥ 1.7ⁿ, false if both base cases hold?",
+      "opciones": [
+        "Because the step needs 1 + 1.7 ≥ 1.7², and 2.7 < 2.89; the first n that fails is 4: c(4) = 8 and 1.7⁴ ≈ 8.35",
+        "Because a third base case is missing: the step uses three values, c(k + 1), c(k) and c(k − 1), and only two were checked",
+        "Because 1.7 is bigger than 1.5, and a bound that holds with 1.5 can't hold with a bigger number"
+      ],
+      "explicacion": "The base cases hold: c(1) = 2 ≥ 1.7 and c(2) = 3 ≥ 2.89. So does c(3) = 5 ≥ 4.913. But the step requires c(k) + c(k − 1) ≥ 1.7ᵏ⁺¹, and all the hypothesis gives is 1.7ᵏ + 1.7ᵏ⁻¹ = 2.7 · 1.7ᵏ⁻¹, which is less than 2.89 · 1.7ᵏ⁻¹. At n = 4 the claim is false. The third option isn't a reason: with 1.6, which is bigger than 1.5, the step does work, because 2.6 ≥ 2.56. The step uses two previous cases, so two base cases are enough.\n\nOur own fictional case, checked with the values of c(n) and the powers computed separately."
+    }
+  }
+}
