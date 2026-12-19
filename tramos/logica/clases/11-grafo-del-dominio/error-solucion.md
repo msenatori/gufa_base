@@ -1,0 +1,14 @@
+# Qué conservar de las notas
+
+1. **Conservar.** Las aristas son pares ordenados. En el dominio, (bruno, ventas) está y (ventas, bruno) no: ser miembro de ventas da sus privilegios, y tener los privilegios de ventas no da la cuenta de bruno.
+2. **Corregir.** Con bucles, cada uno de los n nodos puede tener una arista a cada uno de los n nodos, él incluido: hay n · n pares ordenados posibles. Con n = 2 y los nodos 0 y 1, las aristas (0, 0), (0, 1), (1, 0) y (1, 1) son 4, y 2 · (2 − 1) = 2. Lo correcto: a lo sumo n² aristas si se admiten bucles, y n(n − 1) si no.
+3. **Conservar.** Cada arista suma 1 al grado de entrada de su destino y de ningún otro nodo. En el dominio, la columna de entrada suma 14, los renglones de aristas.csv.
+4. **Corregir.** Con la fila como origen, los unos de la fila de un nodo son las aristas que salen de él: la suma de la fila es su grado de salida. En la matriz de la lectura 2, la fila de ventas tiene un solo 1, por (ventas, pc-01), y a ventas llegan dos aristas. Lo correcto: la suma de la fila es el grado de salida y la suma de la columna, el grado de entrada. Con la convención contraria, al revés.
+5. **Corregir.** De eli no sale ninguna arista, pero le llega una: (pc-01, eli). Tiene grado de salida 0 y no es un nodo aislado. Lo correcto: un nodo con grado de salida 0 es un sumidero; es aislado si además tiene grado de entrada 0, como pc-viejo.
+6. **Conservar.** Un bucle es una sola arista cuyo origen y destino son el mismo nodo: suma 1 a cada grado, y la cuenta de las dos sumas sigue cerrando.
+7. **Conservar.** Una casilla por cada par ordenado de nodos: 13 · 13 = 169. Como aristas.csv no tiene renglones repetidos, cada renglón pone un 1 en una casilla distinta, y hay 14.
+8. **Conservar.** La sesión va del equipo al usuario, porque la pregunta es qué se consigue al controlar el origen, no en qué orden se dice la frase.
+
+Fijate en lo que separa la 5 de la 6: las dos hablan de los grados de un solo nodo, pero la 5 saca una conclusión sobre las aristas que llegan mirando solo las que salen. La 3 y la 4 suman lo mismo de dos maneras, por columnas y por filas: la 3 está bien porque agrupa por destino, y la 4 confunde qué agrupa una fila. La 2 parece una regla conocida, y lo es, pero para grafos sin bucles: antes de usar una cota, fijate en qué definición se apoya.
+
+> **Fuente.** Aplicación propia de colaboradores de Wikipedia, [Grafo dirigido](https://es.wikipedia.org/w/index.php?title=Grafo_dirigido&oldid=161341339), sección «Propiedades», y [Directed graph](https://en.wikipedia.org/w/index.php?title=Directed_graph&oldid=1351816889), sección *Indegree and outdegree*, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), a las notas ficticias. El sentido de la arista de sesión sigue a SpecterOps, [HasSession](https://bloodhound.specterops.io/resources/edges/has-session), documentación con licencia Apache 2.0 que se enlaza.

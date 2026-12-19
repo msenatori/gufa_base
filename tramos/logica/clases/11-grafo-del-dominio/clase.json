@@ -1,0 +1,209 @@
+{
+  "id": "logica/11",
+  "titulo": "Del dominio de prueba al grafo",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 05, recuperá qué es una relación en un conjunto: un conjunto de pares ordenados, y que en un par ordenado importa cuál va primero.",
+    "De Lógica 10, recuperá cómo se calcula el resto de un producto, como 3k mod 7: el repaso arma un grafo con esa regla."
+  ],
+  "entender": [
+    "Por qué el sentido de cada flecha de un grafo de ataque sale de qué se consigue al controlar el origen, y no del orden de las palabras del dato.",
+    "Por qué la suma de los grados de entrada y la de los grados de salida dan las dos el número de aristas, y qué errores de un archivo de aristas esa cuenta no detecta."
+  ],
+  "construir": {
+    "que": "Una tabla con el grado de entrada y el de salida de cada nodo del grafo del dominio de prueba, armada a mano desde los archivos nodos.csv y aristas.csv.",
+    "comprobar": "Cotejá cada fila con el programa grados.py de la práctica, que lee los mismos archivos y no usa tu tabla. Las dos columnas tienen que sumar 14, los renglones de aristas.csv. Si en tu tabla falta pc-viejo, o si eli tiene grado de salida 1, leíste un nodo de menos o una flecha al revés."
+  },
+  "objetivos": [
+    "Traducir datos de un dominio de prueba (membresías, administración de equipos y sesiones abiertas) a aristas dirigidas, eligiendo el sentido por lo que se consigue al controlar el origen.",
+    "Escribir un grafo dirigido como G = (N, E), con E ⊆ N × N, y explicar por qué es una relación en el conjunto de nodos.",
+    "Calcular el grado de entrada y el de salida de cada nodo, y justificar que cada suma da el número de aristas.",
+    "Pasar un grafo de una lista de aristas a una lista de adyacencia y a una matriz de adyacencia, y leer los grados en las filas y las columnas.",
+    "Revisar un archivo de aristas buscando nodos aislados que no aparecen, renglones invertidos y cuentas que no cierran, y decir qué no detecta cada control."
+  ],
+  "requiere": [
+    "logica/10"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "matematica",
+      "grupo": "base",
+      "para_que": "En inglés, del mismo curso que el video. En el capítulo 9, la definición 9.0.1 (origen y destino de una arista, que el libro llama *tail* y *head*, y la notación ⟨u→z⟩), §9.1 con la definición 9.1.1 de los grados y el lema 9.1.2, y §9.3 con la matriz de adyacencia del grafo de la figura 9.1. Practicá con el problema 9.1. El libro no publica soluciones de sus problemas. Para la clase siguiente, §9.2."
+    },
+    {
+      "ref": "digrafos-mit",
+      "grupo": "base",
+      "para_que": "En inglés, con subtítulos en inglés. De 0:00 a 1:32, qué es un grafo dirigido y por qué es una relación binaria; de 2:47 al final, cómo se arma la matriz de adyacencia. El tramo del medio, sobre recorridos y caminos, es de la clase siguiente."
+    },
+    {
+      "ref": "aristas-bloodhound",
+      "grupo": "base",
+      "para_que": "En inglés. Que el sentido de cada arista indica el sentido del ataque o del privilegio sale de «About BloodHound Edges». Qué significa cada tipo de arista de la clase, y entre qué tipos de nodos va, sale de las páginas *MemberOf*, *AdminTo* y *HasSession*, sección *Edge Schema*."
+    },
+    {
+      "ref": "grafo-dirigido",
+      "grupo": "base",
+      "para_que": "En castellano; en inglés está como «Directed graph». La definición con pares ordenados sale de la sección «Definición formal», y la cantidad máxima de aristas, de «Propiedades»."
+    },
+    {
+      "ref": "directed-graph",
+      "grupo": "base",
+      "para_que": "En inglés. Los grados de entrada y de salida, las fuentes, los sumideros y la fórmula de la suma de grados salen de la sección *Indegree and outdegree*."
+    },
+    {
+      "ref": "matriz-adyacencia",
+      "grupo": "base",
+      "para_que": "En inglés; en castellano está como «Matriz de adyacencia», sin la parte de los grafos dirigidos. Las dos convenciones para la matriz de un grafo dirigido, y en qué filas y columnas se leen los grados con cada una, salen de la sección *Directed graphs*."
+    },
+    {
+      "ref": "lista-adyacencia",
+      "grupo": "base",
+      "para_que": "En inglés. Qué es una lista de adyacencia sale de la introducción y de *Implementation details*."
+    },
+    {
+      "ref": "discreta",
+      "grupo": "base",
+      "para_que": "En inglés. En §2.6, en *Relations Generally*, la definición 2.6.3 de relación binaria y el ejemplo 2.6.5, la relación «es múltiplo de» dibujada con aristas dirigidas."
+    },
+    {
+      "ref": "aritmetica-modular",
+      "grupo": "base",
+      "para_que": "En castellano; en inglés está como «Modular arithmetic». Para el repaso: la proposición 2 de «Proposiciones básicas», para calcular 3k mod 7 con restos."
+    },
+    {
+      "ref": "relacion-equivalencia",
+      "grupo": "base",
+      "para_que": "En castellano. Para el repaso: la congruencia módulo n como relación de equivalencia y sus clases, en la sección «Ejemplos»."
+    },
+    {
+      "ref": "slc",
+      "grupo": "base",
+      "para_que": "En inglés. Para el repaso y la autoevaluación: las definiciones 3.8 y 3.9 de §3.2, sobre funciones inyectivas y sobreyectivas. El libro no publica soluciones de sus problemas."
+    },
+    {
+      "ref": "forallx",
+      "grupo": "base",
+      "para_que": "En inglés. Para la autoevaluación: en §23.4, que «no todos» se puede escribir como «hay alguno que no»."
+    },
+    {
+      "ref": "algoritmos",
+      "grupo": "profundizar",
+      "para_que": "En inglés. Después de la clase, mirá en §4.2 el archivo de prueba tinyDG.txt, con el que el libro carga un grafo dirigido (primero la cantidad de nodos y de aristas, después un par por renglón), y compará qué guarda ese formato y qué guardan nodos.csv y aristas.csv."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-2"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Un mapa del dominio en un archivo · 10 min",
+      "texto": "Caso ficticio. Un equipo de seguridad tiene un dominio de prueba con usuarios, grupos y equipos, y un inventario con datos como estos: «ana es miembro del grupo ventas», «el grupo ventas es administrador de pc-01» y «bruno tiene una sesión abierta en pc-01». Quiere guardar todo en un archivo para que un programa busque, más adelante, por dónde podría avanzar alguien que robó una cuenta. ¿Cómo guardarías cada dato? ¿Importa en qué orden escribís los dos nombres? Con el dato de la sesión: si alguien controla pc-01, ¿qué consigue? ¿Y si controla la cuenta de bruno? ¿Hay algo del dominio que se perdería si guardás solo una lista de pares? Guardá tu respuesta.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Volvé a los restos, las relaciones y las funciones sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "apertura",
+      "tipo": "recurso",
+      "titulo": "Puntos, flechas y pares ordenados · 2 min",
+      "ref": "digrafos-mit",
+      "desde": "0:00",
+      "hasta": "1:32",
+      "para_que": "En inglés, con subtítulos en inglés (⚙). Hasta 1:32, anotá con qué dos conjuntos se describe un grafo dirigido y cómo se escribe una arista. Anotá también qué dice el video de una arista que va de un vértice a otro comparada con la que va al revés, y con qué objeto de las clases anteriores identifica un grafo dirigido."
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Del inventario a las aristas · 6 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Lo que entra y lo que sale · 5 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "matriz-video",
+      "tipo": "recurso",
+      "titulo": "La matriz de adyacencia · 1 min",
+      "ref": "digrafos-mit",
+      "desde": "2:47",
+      "hasta": "3:44",
+      "para_que": "En inglés, con subtítulos en inglés (⚙). Anotá qué representan las filas y qué las columnas de la matriz del video, y en qué casilla se pone el 1 por la arista que va del vértice negro al rojo. Compará con la convención de la lectura."
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Un grafo guardado en archivos · 5 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 6 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "El grafo del dominio de prueba · 165 min",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "archivo": "practica.md"
+    },
+    {
+      "id": "contraste",
+      "tipo": "autoevaluacion",
+      "titulo": "Contrastá tus predicciones · 10 min",
+      "sin_ia": true,
+      "archivo": "contraste.json"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá las notas de estudio · 20 min",
+      "solucion": "error-solucion.md",
+      "archivo": "error.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y su prueba · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

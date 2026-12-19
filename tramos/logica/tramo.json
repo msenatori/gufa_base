@@ -89,6 +89,7 @@
     {
       "numero": 11,
       "titulo": "Del dominio de prueba al grafo",
+      "carpeta": "11-grafo-del-dominio",
       "practica": "Revisar la notación de grafos dirigidos de Mathematics for Computer Science en inglés, capítulo 9. Leer en un archivo local el grafo de ataque dado del dominio de prueba e identificar nodos y aristas."
     },
     {

@@ -277,6 +277,74 @@
       "por_que": "Explicá cada criterio de divisibilidad en base 10 con el resto que dejan 10, 100 o 1000 al dividir por el número.",
       "tipo": "articulo",
       "revisado": null
+    },
+    {
+      "id": "digrafos-mit",
+      "titulo": "2.5.1 Digraphs: Walks & Paths: Video",
+      "autor": "MIT OpenCourseWare (6.042J, primavera de 2015)",
+      "url": "https://www.youtube.com/watch?v=MX-mBxt6huU",
+      "tipo": "video",
+      "licencia": "CC-BY-NC-SA-4.0",
+      "idioma": "en",
+      "subtitulos": ["en"],
+      "embebible": true,
+      "revisado": null,
+      "por_que": "Compará cómo se escribe una arista como par ordenado con cómo se pone en la matriz de adyacencia, y decidí por qué la arista de ida y la de vuelta son distintas."
+    },
+    {
+      "id": "aristas-bloodhound",
+      "titulo": "About BloodHound Edges",
+      "autor": "SpecterOps",
+      "url": "https://bloodhound.specterops.io/resources/edges/overview",
+      "tipo": "documento",
+      "licencia": "Apache-2.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Revisá por qué en un grafo de ataque el sentido de cada arista es el del ataque o el del privilegio, y entre qué tipos de nodos va cada clase de arista."
+    },
+    {
+      "id": "grafo-dirigido",
+      "titulo": "Grafo dirigido",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Grafo_dirigido",
+      "tipo": "articulo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "revisado": null,
+      "por_que": "Compará la definición de grafo dirigido con pares ordenados con la de grafo no dirigido, y contá cuántas aristas puede tener como máximo, con bucles y sin ellos."
+    },
+    {
+      "id": "directed-graph",
+      "titulo": "Directed graph",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Directed_graph",
+      "tipo": "articulo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Calculá grados de entrada y de salida, reconocé fuentes y sumideros y comprobá con la fórmula de la suma de grados."
+    },
+    {
+      "id": "matriz-adyacencia",
+      "titulo": "Adjacency matrix",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Adjacency_matrix",
+      "tipo": "articulo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Compará las dos convenciones para la matriz de un grafo dirigido y decidí, con cada una, en qué filas y columnas se leen los grados."
+    },
+    {
+      "id": "lista-adyacencia",
+      "titulo": "Adjacency list",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Adjacency_list",
+      "tipo": "articulo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "revisado": null,
+      "por_que": "Compará la lista de adyacencia con la matriz de adyacencia y decidí qué pregunta sobre un grafo contesta más rápido cada una."
     }
   ]
 }

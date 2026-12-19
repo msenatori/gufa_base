@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c3-1",
+      "tipo": "opcion",
+      "enunciado": "En el caso A, el compañero cuenta 12 nombres distintos en aristas.csv y concluye que nodos.csv, con 13 renglones, tiene uno repetido o un nodo que no existe. ¿Qué podés decir?",
+      "opciones": [
+        "Que no se sigue: un nodo sin aristas no aparece en aristas.csv; hay que buscar cuál falta y revisarlo",
+        "Que tiene razón: en un grafo de ataque todo nodo está en alguna arista, porque si no, no sería parte del dominio",
+        "Que tiene razón si la suma de los grados de entrada y la de salida dan los renglones de aristas.csv"
+      ],
+      "correcta": 0,
+      "explicacion": "La lista de aristas solo nombra los nodos que tienen alguna arista. Un nodo aislado, con grado de entrada y de salida 0, es parte del grafo y no aparece en ningún renglón de aristas.csv. La diferencia entre 12 y 13 dice que hay un nombre de nodos.csv que no está entre las aristas; para decidir si es un error, hay que buscar cuál es y comprobar en el inventario que de verdad no tiene aristas. La segunda opción confunde estar en el dominio con tener una arista. La tercera usa una cuenta que no mira los nodos sin aristas: un nodo aislado suma 0 a las dos columnas. Para contar nodos, contá en la lista de nodos.\n\nCaso propio y ficticio."
+    },
+    {
+      "id": "c3-2",
+      "tipo": "abierta",
+      "enunciado": "En el caso B, una compañera pega al final de aristas.csv los renglones de sesiones.csv, que tienen las columnas usuario,equipo, como si fueran origen,destino. ¿Qué aristas quedan con el renglón «bruno,pc-01»? ¿Cambia la suma de los grados? ¿Qué control lo detecta?",
+      "respuesta_modelo": "Queda la arista (bruno, pc-01), que dice que quien controla la cuenta de bruno consigue pc-01: es la arista de la sesión al revés, y el dato no la sostiene. Si además quedó el renglón correcto pc-01,bruno, el grafo tiene las dos. Las sumas no detectan nada: cada renglón suma 1 a una entrada y 1 a una salida, sea cual sea su sentido, así que las dos columnas siguen dando la cantidad de renglones. Lo detecta el control de los tipos: sesion_de tiene que ir de un equipo a un usuario, y bruno es un usuario. También el del sentido, leyendo el renglón en voz alta.",
+      "explicacion": "Invertir una arista cambia los grados de los dos nodos, pero no la suma: la salida que pierde pc-01 la gana bruno, y al revés con la entrada. Por eso la cuenta de grados controla el trabajo a mano y no el sentido de los renglones. El error más común es dar el archivo por bueno porque «las cuentas cierran». Lo que delata el renglón es el tipo de nodo en cada columna: una regla sobre qué tipo puede ir de origen y cuál de destino se puede comprobar renglón por renglón, a mano o con un programa.\n\nCaso propio y ficticio. Los tipos de cada relación siguen, simplificados, a SpecterOps, [HasSession](https://bloodhound.specterops.io/resources/edges/has-session), sección *Edge Schema*, documentación con licencia Apache 2.0 que se enlaza."
+    },
+    {
+      "id": "c3-3",
+      "tipo": "opcion",
+      "enunciado": "Con las reglas de tipos del dominio (miembro_de, de un usuario o un grupo a un grupo; admin_de, de un usuario o un grupo a un equipo; sesion_de, de un equipo a un usuario), ¿cuál de estos renglones de un archivo origen,destino,relacion está mal escrito?",
+      "opciones": [
+        "pc-02,diego,sesion_de",
+        "diego,admins-dominio,miembro_de",
+        "dc-01,admins-dominio,admin_de"
+      ],
+      "correcta": 2,
+      "explicacion": "admin_de tiene que terminar en un equipo, y admins-dominio es un grupo; además, el origen dc-01 es un equipo. El renglón tiene las columnas al revés: el dato es que el grupo admins-dominio administra dc-01, que se escribe admins-dominio,dc-01,admin_de. El primer renglón va de un equipo a un usuario, como pide sesion_de: quien controla pc-02 puede sacar las credenciales de diego. El segundo va de un usuario a un grupo, como pide miembro_de. El error más común es fiarse de que un renglón «suena bien» porque nombra cosas que están relacionadas; el control de tipos se hace columna por columna.\n\nCaso propio y ficticio, con las reglas de tipos simplificadas de SpecterOps, [AdminTo](https://bloodhound.specterops.io/resources/edges/admin-to), sección *Edge Schema*, documentación con licencia Apache 2.0 que se enlaza."
+    }
+  ]
+}
