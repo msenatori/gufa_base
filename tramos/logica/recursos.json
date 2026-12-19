@@ -241,7 +241,7 @@
       "url": "https://es.wikipedia.org/wiki/Aritm%C3%A9tica_modular",
       "licencia": "CC-BY-SA-4.0",
       "idioma": "es",
-      "por_que": "Seguí el ejemplo del reloj de 12 horas y compará las dos formas de definir la congruencia: por el resto y por la diferencia.",
+      "por_que": "Seguí el ejemplo del reloj de 12 horas y compará las dos formas de definir la congruencia: por el resto y por la diferencia. Usá sus proposiciones básicas para sumar, multiplicar y elevar con restos.",
       "tipo": "articulo",
       "revisado": null
     },
@@ -253,6 +253,28 @@
       "licencia": "CC-BY-SA-4.0",
       "idioma": "en",
       "por_que": "Compará cómo calcula el resto con números negativos el operador de cada lenguaje de programación y por qué eso causa errores.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "prueba-del-nueve",
+      "titulo": "Prueba del nueve",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Prueba_del_nueve",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Revisá qué asegura la prueba del nueve cuando da mal y por qué no asegura nada cuando da bien.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "criterio-divisibilidad",
+      "titulo": "Criterio de divisibilidad",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Criterio_de_divisibilidad",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Explicá cada criterio de divisibilidad en base 10 con el resto que dejan 10, 100 o 1000 al dividir por el número.",
       "tipo": "articulo",
       "revisado": null
     }

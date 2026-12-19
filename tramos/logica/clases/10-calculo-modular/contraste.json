@@ -1,0 +1,40 @@
+{
+  "preguntas": [
+    {
+      "id": "con-1",
+      "tipo": "opcion",
+      "enunciado": "Revisá tu bloque de Levin. En el ejercicio 6, ¿qué resto deja 3⁴⁵⁶ al dividir por 7, y por qué?",
+      "opciones": [
+        "1, porque 3⁶ deja resto 1 y 456 = 6 · 76",
+        "3, porque 456 deja resto 1 al dividir por 7, y 3¹ = 3",
+        "6, porque 3³ = 27 deja resto 6, es decir, −1"
+      ],
+      "correcta": 0,
+      "explicacion": "Las potencias de 3 módulo 7 tienen un ciclo de seis pasos, 3, 2, 6, 4, 5, 1, y 456 es múltiplo de 6: 3⁴⁵⁶ = (3⁶)⁷⁶ ≡ 1. La segunda opción cambia el exponente por su resto módulo 7, el error que advierte Mathematics for Computer Science. La tercera arranca bien, porque 3³ ≡ −1, pero se olvida de elevar: 3⁴⁵⁶ = (3³)¹⁵² ≡ (−1)¹⁵² = 1. Con cualquiera de los dos ciclos se llega a 1. Antes de cerrar, comprobá que el exponente quedó repartido entero en ciclos más lo que sobra.\n\nA partir del ejercicio 6 de Oscar Levin, [Discrete Mathematics: An Open Introduction, §6.2](https://discrete.openmathbooks.org/dmoi4/sec_addtops-numbth.html), que solo se enlaza; su solución está en el apéndice B del libro."
+    },
+    {
+      "id": "con-2",
+      "tipo": "opcion",
+      "enunciado": "En tu bloque de inducción, ¿con qué igualdad aparece la hipótesis 7ᵏ − 2ᵏ = 5j adentro de 7ᵏ⁺¹ − 2ᵏ⁺¹?",
+      "opciones": [
+        "7ᵏ⁺¹ − 2ᵏ⁺¹ = (7ᵏ − 2ᵏ) + 5, porque al subir el exponente cada término crece en lo mismo",
+        "7ᵏ⁺¹ − 2ᵏ⁺¹ = 7(7ᵏ − 2ᵏ) + 5 · 2ᵏ, sumando y restando 7 · 2ᵏ",
+        "7ᵏ⁺¹ − 2ᵏ⁺¹ = 5(7ᵏ − 2ᵏ), porque 7 − 2 = 5"
+      ],
+      "correcta": 1,
+      "explicacion": "7ᵏ⁺¹ − 2ᵏ⁺¹ = 7 · 7ᵏ − 7 · 2ᵏ + 7 · 2ᵏ − 2 · 2ᵏ = 7(7ᵏ − 2ᵏ) + 5 · 2ᵏ. Con la hipótesis queda 7 · 5j + 5 · 2ᵏ = 5(7j + 2ᵏ). La primera opción suma en lugar de multiplicar: con k = 1, 7² − 2² = 45 y 7 − 2 + 5 = 10. La tercera saca un factor que no está: con k = 1, 5(7 − 2) = 25, no 45. Para encontrar el caso anterior adentro del siguiente, sumá y restá el término que falta, y comprobá la igualdad con un k chico antes de seguir.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "con-3",
+      "tipo": "opcion",
+      "enunciado": "En tu dictamen, con pesos 1, 3, 1, 3, 1, 3 y el resto módulo 10, ¿qué intercambios de dos cifras vecinas deja pasar el verificador?",
+      "opciones": [
+        "Ninguno: como 3 no es múltiplo de 10, cualquier cambio en la suma se nota",
+        "Todos: intercambiar dos cifras no cambia la suma de las cifras",
+        "Los de dos cifras que difieren en 5, como el 1 y el 6 de 304162 y 304612"
+      ],
+      "correcta": 2,
+      "explicacion": "Al intercambiar las cifras a y b de dos posiciones vecinas, una pasa de peso 1 a peso 3 y la otra al revés: la suma cambia en 2(a − b) o en −2(a − b). Es múltiplo de 10 cuando a − b es múltiplo de 5, es decir, cuando las cifras difieren en 5. 304162 y 304612 llevan los dos el verificador 2. La segunda opción vale para la suma sin pesos, el método del informe, no para la de pesos 1 y 3. La primera es la razón del informe: sirve para los errores de una cifra, pero en un intercambio el factor es 2, que sí comparte un factor con 10.\n\nCaso propio y ficticio, comprobado con un programa sobre todos los legajos de 6 cifras."
+    }
+  ]
+}

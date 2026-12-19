@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "En el video del MIT, Albert Meyer calcula el resto de 287⁹ al dividir por 4 sin calcular la potencia. ¿Qué pasos usa?",
+      "opciones": [
+        "Cambia 287 por su resto, 3; como 3² = 9 deja resto 1, 3⁹ = ((3²)²)² · 3 queda en 3",
+        "Cambia el exponente 9 por su resto módulo 4, que es 1, y como 287¹ = 287 deja resto 3, el resultado es 3",
+        "Cambia 287 por 288, que es múltiplo de 4, y como 288⁹ ≡ 0, el resultado es 0"
+      ],
+      "correcta": 0,
+      "explicacion": "287 = 4 · 71 + 3, así que 287⁹ ≡ 3⁹ (mod 4): se cambia la base, que es un número que se multiplica. Después, 3⁹ = ((3²)²)² · 3, y como 3² = 9 ≡ 1, todo queda en 1 · 3 = 3. La segunda opción llega al mismo número por un camino que no vale: cambia el exponente por su resto, y eso falla con otros números, por ejemplo con 3²⁰ módulo 7. La tercera cambia 287 por un número que no es congruente con él: 288 − 287 = 1 no es múltiplo de 4. Antes de cambiar un número, comprobá que esté en la misma clase y que sea un factor o un sumando, no un exponente.\n\nLo que muestra el video de MIT OpenCourseWare, que solo se enlaza, con la comparación con 3²⁰ módulo 7 agregada."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "¿Qué resto deja 2¹⁰⁰ al dividir por 7?",
+      "opciones": [
+        "4, porque 100 deja resto 2 al dividir por 7, y 2² = 4",
+        "1, porque 2³ = 8 deja resto 1, así que todas las potencias de 2 dejan resto 1",
+        "2, porque 2³ = 8 deja resto 1, 100 = 3 · 33 + 1 y 2¹⁰⁰ = (2³)³³ · 2"
+      ],
+      "correcta": 2,
+      "explicacion": "Las potencias de 2 módulo 7 dan 2, 4, 1, 2, 4, 1, …: el ciclo tiene tres pasos. Como 100 = 3 · 33 + 1, 2¹⁰⁰ = (2³)³³ · 2 ≡ 1³³ · 2 = 2. La primera opción cambia el exponente por su resto módulo 7, y el exponente no es un número que se multiplique: cuenta cuántas veces se multiplica. El ciclo que manda es el de la tabla, de tres pasos, no el módulo. La segunda olvida lo que sobra después de los ciclos completos: solo las potencias con exponente múltiplo de 3 dejan resto 1. Para no equivocarte, escribí la tabla hasta que aparezca un 1 y dividí el exponente por el largo del ciclo.\n\nCaso propio a partir de colaboradores de Wikipedia, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291), sección «Proposiciones básicas», proposiciones 2 y 3, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "Sin calcular el producto, ¿qué resto deja 47 · 38 + 59 al dividir por 6? Escribí qué número cambiaste por cuál y por qué podés hacerlo.",
+      "respuesta_modelo": "47 = 6 · 7 + 5, 38 = 6 · 6 + 2 y 59 = 6 · 9 + 5, así que 47 · 38 + 59 ≡ 5 · 2 + 5 = 15 ≡ 3 (mod 6). Se puede porque la congruencia se conserva al multiplicar y al sumar. Con 5 ≡ −1 sale más corto: (−1) · 2 + (−1) = −3 ≡ 3. Entero: 47 · 38 + 59 = 1845 = 6 · 307 + 3.",
+      "explicacion": "Cada número se cambia por otro de su clase módulo 6, y los resultados intermedios también: 15 se cambia por 3. El error más común es tomar el resto solo al final, después de una cuenta grande hecha a mano, donde es fácil equivocarse; otro es cambiar 47 por 7, que es el cociente, no el resto. Si usaste −1, comprobá que el resultado final quede entre 0 y 5: −3 todavía no es un resto, y se le suma 6.\n\nCaso propio a partir de colaboradores de Wikipedia, [Aritmética modular](https://es.wikipedia.org/w/index.php?title=Aritm%C3%A9tica_modular&oldid=174699291), sección «Proposiciones básicas», proposición 2, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    }
+  ]
+}

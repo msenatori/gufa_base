@@ -83,6 +83,7 @@
     {
       "numero": 10,
       "titulo": "Cálculo modular",
+      "carpeta": "10-calculo-modular",
       "practica": "Consultar las operaciones modulares de Mathematics for Computer Science en inglés, §8.6. Resolver congruencias pequeñas con autocorrección y justificar una de ellas por inducción."
     },
     {
