@@ -1,0 +1,82 @@
+{
+  "original": "32d591f58469",
+  "titulo": "The inductive step",
+  "objetivos": [
+    "Write the statement P(n) of a claim “for every n ≥ a” and tell apart the base case, the inductive hypothesis and what has to be proved in the step.",
+    "Prove a sum identity by induction and mark the line where the hypothesis is used.",
+    "Spot what a wrong proof by induction is missing: the base case, a step that doesn’t hold for every k or a step written in the opposite direction.",
+    "Explain why checking many cases doesn’t prove a “for every n” and why the base case and the step together do."
+  ],
+  "saber_antes": [
+    "From Logic 02, recall how a conditional is proved: you assume the antecedent and reach the consequent. Also recall that a conditional with a false antecedent is true.",
+    "From Logic 03, recall what a “for every n” claims and why a single counterexample refutes it and many examples don’t prove it."
+  ],
+  "entender": [
+    "Why the base case and the inductive step together prove P(n) for every n from the base case on, and why neither of them is enough on its own.",
+    "Why assuming P(k) in the step isn’t assuming what you want to prove: it’s the antecedent of a conditional, for an arbitrary k, and the step has to hold for every k from the base case on."
+  ],
+  "construir": {
+    "que": "A proof by induction of a sum identity, with P(n) written out, the base case, the inductive hypothesis and the line of the step where the hypothesis is used.",
+    "comprobar": "Before proving, check the identity with n = 1, 2, 3 and 4. Then do your step with k = 3: with numbers, it has to take you from the sum up to the third term to the sum up to the fourth. If your step doesn’t use the hypothesis on any line, or if your base case isn’t the first n of the claim, something is missing."
+  },
+  "bibliografia": {
+    "slc": {
+      "para_que": "In English. The principle of induction, why the base case and the step are enough, the name inductive hypothesis and the dice theorem in the readings come from Appendix B, §§B.1–B.2. The proof of a conditional in the review is in Appendix A, §A.4, “Conditional Proof.” The book doesn’t publish solutions to its problems."
+    },
+    "discreta": {
+      "para_que": "In English. §4.5 has the same structure of a proof by induction, worked examples and warnings. Practice with Practice Problems 1 to 5, which the book checks on the spot, and with Additional Exercises 4, 10, 12, 14, 16 and 17. The book’s Appendix B has the solutions to Exercises 4, 12, 14 and 16, and not to Exercises 10 and 17."
+    },
+    "induccion-khan": {
+      "para_que": "In English, with English and Spanish subtitles. The video sets up the sum 1 + 2 + ⋯ + n and explains the two parts of a proof by induction and why they’re enough. After reading 1, watch the rest of the video, where the proof is done, and compare it with the one for n bits."
+    },
+    "induccion-wikipedia": {
+      "para_que": "In Spanish; the English edition is “Mathematical induction,” but it doesn’t have the same example or a name for what has to be proved in the step. After the class, read the section “Demostraciones por inducción” and Example 2 (“Ejemplo 2”). There the inductive hypothesis has that name, and what has to be proved in the step is called the “tesis inductiva” (inductive thesis). Write Example 2 with the structure from reading 1."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "The update passed from machine to machine · 10 min",
+      "texto": "Imagine a test network where the machines are numbered 0, 1, 2, 3, and so on without end. One colleague checked two things: that machine 0 received an update and that the configuration makes every machine that receives it forward it to the machine with the next number. Another colleague checked machines 0 to 50 by hand and they all had the update. Which of the two pieces of work lets you be sure that machine 1000 has it? And that any machine has it? What would happen to the first colleague’s work if one of the two checks were missing? Save your answer."
+    },
+    "repaso": {
+      "titulo": "Back to functions, relations and implications, without looking · 5 min"
+    },
+    "apertura": {
+      "titulo": "From the base case to the next one · 4 min",
+      "para_que": "In English, with English and Spanish subtitles (⚙). From 0:00 to 3:37, write down which sum the video defines, which two values are worked out by hand and which formula it wants to prove. Also write down the two parts of a proof by induction, what it says about the number you start from and how it explains that those two parts are enough for every positive integer. The rest of the video does the proof: leave it for after reading 1."
+    },
+    "lectura": {
+      "titulo": "One domino pushes the next · 6 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "Find P(k) inside P(k + 1) · 6 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-3": {
+      "titulo": "Review two proofs · 5 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 4 min"
+    },
+    "practica": {
+      "titulo": "Induction on paper · 165 min"
+    },
+    "contraste": {
+      "titulo": "Compare your predictions · 10 min"
+    },
+    "error": {
+      "titulo": "Review the report on the proof · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Your decision and its evidence · 30 min"
+    }
+  }
+}

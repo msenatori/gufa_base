@@ -1,0 +1,20 @@
+{
+  "original": "679af9053c8e",
+  "preguntas": {
+    "rep-1": {
+      "enunciado": "Let f: {1, 2, 3, 4} → {a, b, c} with f = {(1, a), (2, c), (3, a), (4, b)}. Is it injective? Is it surjective? Which preimage decides each answer?",
+      "respuesta_modelo": "It isn’t injective: f⁻¹(a) = {1, 3}. It’s surjective: f⁻¹(a) = {1, 3}, f⁻¹(b) = {4} and f⁻¹(c) = {2}, and none of them is empty.",
+      "explicacion": "For injectivity one preimage with two or more elements is enough: 1 and 3 collide at a. For surjectivity one isn’t enough: you have to go through the three columns and see that none is empty. The collision couldn’t be avoided: no function from a set of 4 elements to one of 3 can be injective, because there are more rows than columns. If you answered that it isn’t surjective because a repeats, you mixed up the two properties: one column having two ✓ doesn’t leave any other column empty.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2, Definitions 3.8 and 3.9, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "rep-2": {
+      "enunciado": "On {p, q}, the relation is {(p, q), (q, p)}. Is it transitive? If not, which pairs is it missing?",
+      "respuesta_modelo": "It isn’t transitive. The path p → q → p asks for the pair (p, p), and q → p → q asks for (q, q). With those two loops it has all four possible pairs and it’s transitive.",
+      "explicacion": "Transitivity says: if (x, y) and (y, z) are there, then (x, z) is too. Nothing requires x and z to be different. With x = p, y = q, z = p, the pairs (p, q) and (q, p) ask for (p, p), which isn’t there. If you answered that it’s transitive because there aren’t three different elements, you only looked for paths that don’t come back to the start.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, Definition 2.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "rep-3": {
+      "enunciado": "You want to prove that, for every integer m, if m is a multiple of 6, then m is a multiple of 3. What do you assume when you start and what do you have to reach? Once it’s proved, does it tell you whether 9 is a multiple of 6?",
+      "respuesta_modelo": "You assume the antecedent: m = 6j for some integer j. You have to reach the consequent: m = 6j = 3 · (2j), which is a multiple of 3. The conditional says nothing about whether 9 is a multiple of 6: 9 is a multiple of 3 and isn’t a multiple of 6.",
+      "explicacion": "To prove “if A, then B” you assume A and reach B. Assuming A isn’t claiming that A is true: the conditional only says what happens when it is. That’s why it can’t be used to conclude A, or to go from B to A: with 9 the consequent holds and the antecedent doesn’t, and the conditional is still true. If you said 9 would have to be a multiple of 6, you used the converse.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Appendix A, §A.4, “Conditional Proof,” [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}
