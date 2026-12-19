@@ -1,5 +1,5 @@
 {
-  "original": "448e7b7f7d54",
+  "original": "4199c782cf24",
   "recursos": {
     "forallx": {
       "titulo": "forall x: Calgary (fall 2025)",
@@ -27,7 +27,7 @@
     },
     "slc": {
       "titulo": "Sets, Logic, Computation (revision 17052d6, November 30, 2026)",
-      "por_que": "In Chapter 1, define set, subset, union, intersection and difference, and prove inclusions by following an arbitrary element. In Chapter 2, decide whether a relation is reflexive, symmetric or transitive."
+      "por_que": "In Chapter 1, define set, subset, union, intersection and difference, and prove inclusions by following an arbitrary element. In Chapter 2, decide whether a relation is reflexive, symmetric or transitive. In Appendix B, prove by induction."
     },
     "union-interseccion": {
       "titulo": "Intersection and union of sets",
@@ -60,6 +60,14 @@
     "colision-hash": {
       "titulo": "Colisión (hash)",
       "por_que": "Read why no hash function can avoid collisions and what cryptography asks of one."
+    },
+    "induccion-khan": {
+      "titulo": "Proof by induction | Sequences, series and induction | Precalculus",
+      "por_que": "Follow how a formula for the sum 1 + 2 + ⋯ + n is set up and decide what the base case and the step have to prove for it to hold for every n."
+    },
+    "induccion-wikipedia": {
+      "titulo": "Inducción matemática",
+      "por_que": "Compare the structure of a proof by induction with the article’s examples and name in each one the base case, the hypothesis and the inductive thesis (“tesis inductiva”)."
     }
   }
 }

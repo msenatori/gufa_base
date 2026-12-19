@@ -1,0 +1,28 @@
+{
+  "original": "fd4d1f286db8",
+  "preguntas": {
+    "con-1": {
+      "enunciado": "Go over your block of proofs that fail. In Levin’s Additional Exercise 14, the “proof” that n < 100 for every n ∈ ℕ, where does it fail?",
+      "opciones": [
+        "In the base case: it doesn’t check P(0) before assuming P(k) in the inductive step",
+        "In the hypothesis: assuming k < 100 is already assuming what has to be proved",
+        "In the step: it doesn’t hold for every k; with k = 99, k + 1 < 100 doesn’t follow from k < 100"
+      ],
+      "explicacion": "The base case is there: 0 < 100. The hypothesis is legitimate, because it’s assumed for one k, not for all of them. What fails is the step: it reasons with an example, 80, and not with an arbitrary k. With k = 99, the antecedent is true and the consequent, 100 < 100, is false. A single k like that breaks the chain. If you chose the base case, you mixed it up with Exercises 12 and 16, where it really is missing.\n\nBased on Additional Exercise 14 of Oscar Levin, [Discrete Mathematics: An Open Introduction, §4.5](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html), and on its solution published in the book’s Appendix B, which are only linked."
+    },
+    "con-2": {
+      "enunciado": "In your verdict on the bit field, for which k does the step in claim (iii) stop holding, and what shows it?",
+      "opciones": [
+        "For k = 3: there are two valid 3-bit strings ending in 1, 001 and 101",
+        "For k = 4: with 4 bits the formula gives 9, and the valid strings are 8",
+        "For none: the step is fine, and what fails is that the base case is n = 1"
+      ],
+      "explicacion": "The step uses that a single valid string of k bits ends in 1. With k = 1 that’s true (1) and with k = 2 too (01). With k = 3 there are two, 001 and 101, and the step that goes from 3 to 4 bits gives 2 · 5 − 1 = 9 instead of 8. The 9 in the second option is the consequence, at n = 4, of the step failing at k = 3. Telling apart where the step fails from where the error shows is what lets you fix the count: the ones ending in 1 are as many as the valid strings of k − 1 bits.\n\nOur own fictional case, checked by listing the strings."
+    },
+    "con-3": {
+      "enunciado": "In your block of identities, what formula did you find for 1/(1·2) + 1/(2·3) + ⋯ + 1/(n(n + 1)) and what does the step look like?",
+      "respuesta_modelo": "The sum is n/(n + 1). In the step, 1/((k + 1)(k + 2)) is added, and by the hypothesis it becomes k/(k + 1) + 1/((k + 1)(k + 2)) = (k(k + 2) + 1)/((k + 1)(k + 2)) = (k + 1)²/((k + 1)(k + 2)) = (k + 1)/(k + 2).",
+      "explicacion": "The first four values, 1/2, 2/3, 3/4 and 4/5, suggest the formula, but they don’t prove it: the step proves it. The term that’s added is the one for n = k + 1, which has (k + 1)(k + 2) at the bottom. A common mistake is adding 1/(k(k + 1)), which is the last term of P(k) and was already there. If your formula didn’t give 1/2 at n = 1, check the base case before the step.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Appendix B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

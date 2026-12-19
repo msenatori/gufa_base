@@ -1,0 +1,46 @@
+{
+  "original": "df4bc4ad3c88",
+  "preguntas": {
+    "final-1": {
+      "enunciado": "You want to prove by induction that 2 + 6 + 10 + ⋯ + (4n − 2) = 2n² for every n ≥ 1. You’ve already checked P(1). What do you have to prove in the step?",
+      "opciones": [
+        "That 2 + 6 + ⋯ + (4k − 2) + (4k − 2) = 2k² + 2k², assuming P(k)",
+        "That 2 + 6 + ⋯ + (4k − 2) + (4k + 2) = 2(k + 1)², assuming P(k)",
+        "That 2 + 6 + ⋯ + (4k − 2) = 2k² for every k ≥ 1, assuming P(k + 1)"
+      ],
+      "explicacion": "The term for n = k + 1 is 4(k + 1) − 2 = 4k + 2, and the right side of P(k + 1) is 2(k + 1)². With the hypothesis it comes out: 2k² + 4k + 2 = 2(k + 1)². The first option repeats the last term of P(k) instead of adding the next one. The third turns the conditional around and, on top of that, puts “for every k” in what has to be proved in the step.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Appendix B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-2": {
+      "enunciado": "Our own case. With n = 1, 2, …, 10, the number n² − n + 11 gives 11, 13, 17, 23, 31, 41, 53, 67, 83 and 101, all prime. What can you conclude about “for every n ≥ 1, n² − n + 11 is prime”?",
+      "opciones": [
+        "That it’s true: ten cases in a row without a failure are enough for a claim about numbers",
+        "That it holds for every n: each value comes from the previous one by adding 2n, and that’s already an inductive step",
+        "That it’s false: the cases didn’t prove it, and with n = 11 it gives 121 = 11 · 11, which isn’t prime"
+      ],
+      "explicacion": "Ten cases don’t prove a universal, and the eleventh refutes it: 121 − 11 + 11 = 121, which isn’t prime. The second option mixes up a rule for working out the next value with the step of a proof. The step would have to show that, if the value at k is prime, the value at k + 1 is too, and adding 2k to a prime doesn’t always give a prime. Before looking for a step, it pays to look for a counterexample.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Appendix B, §B.1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each value can be checked by hand."
+    },
+    "final-3": {
+      "enunciado": "A function f: ℕ → ℕ satisfies f(0) = 0 and f(k + 1) = f(k) + 2 for every k ∈ ℕ. What can you prove?",
+      "opciones": [
+        "By induction, f(n) = 2n for every n; so f is injective and isn’t surjective: 1 has no preimage",
+        "By induction, f(n) = 2n for every n; so it’s bijective onto the even numbers and, because of that, onto ℕ too",
+        "Nothing by induction: the rule gives f(k + 1) from f(k), but it doesn’t say what f is at a given n"
+      ],
+      "explicacion": "P(n) is “f(n) = 2n.” Base case: f(0) = 0 = 2 · 0. Step: if f(k) = 2k, then f(k + 1) = 2k + 2 = 2(k + 1). With the formula, if 2n = 2m, then n = m: f is injective. It isn’t surjective onto ℕ, because f⁻¹(1) = ∅, and the same goes for any odd number. With the even numbers as codomain it would be bijective: as in class 06, surjectivity depends on the codomain, and changing it doesn’t change what happens with ℕ. A rule that gives each value from the previous one is exactly the case where induction helps.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2, Definitions 3.8 and 3.9, and Appendix B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-4": {
+      "enunciado": "Let Q be a relation on ℕ that is transitive and that has the pair (k, k + 1) for every k ∈ ℕ. Prove by induction that (0, n) ∈ Q for every n ≥ 1. In which part do you use transitivity?",
+      "respuesta_modelo": "P(n) is “(0, n) ∈ Q.” Base case: (0, 1) ∈ Q, because Q has (k, k + 1) with k = 0. Step: let k ≥ 1 with (0, k) ∈ Q. Since (k, k + 1) ∈ Q, by transitivity, (0, k + 1) ∈ Q. Transitivity is used in the step, to join the pair from the hypothesis with the pair (k, k + 1).",
+      "explicacion": "It’s a chain 0 → 1 → 2 → ⋯, like a directed graph in a line: induction says precisely what “and so you reach any of them” means. Each time the step is used, transitivity adds a link. Without transitivity you can’t be sure that (0, 2) is in Q, even though (0, 1) and (1, 2) are. A common mistake is using transitivity in the base case: it isn’t needed there, because (0, 1) is one of the given pairs.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, Definition 2.4, and Appendix B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "final-5": {
+      "enunciado": "You want to prove by induction that a set of n elements has 2ⁿ subsets. You have a set A of k elements, which by the hypothesis has 2ᵏ subsets, and you add a new element, e. How do you get to 2ᵏ⁺¹?",
+      "opciones": [
+        "You add a single new subset, {e}, because all the others were already counted in A’s 2ᵏ",
+        "Each subset of A gives two: itself, without e, and itself with e added; none is counted twice",
+        "You add k + 1 subsets, one for each element of A plus the one for e, which is the one that was added"
+      ],
+      "explicacion": "The subsets of A ∪ {e} split into two groups: the ones without e, which are the 2ᵏ subsets of A, and the ones with it, which have the form S ∪ {e} with S ⊆ A, another 2ᵏ. Removing e from each of the latter is a bijection with the subsets of A, as in class 06. Total: 2 · 2ᵏ = 2ᵏ⁺¹. The base case is n = 0: ∅ has a single subset, ∅, and 2⁰ = 1. The first option forgets, for example, {a, e}. It’s the same argument as the one for bit strings: each subset matches a string that says, element by element, whether it’s in or not.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §1.2, Definition 1.10, and Appendix B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}

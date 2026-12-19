@@ -1,0 +1,28 @@
+{
+  "original": "ed883cea804e",
+  "preguntas": {
+    "c2-1": {
+      "enunciado": "Imagine someone “proves” by induction that, in any group of n ≥ 1 machines on a network, they all have the same version of the system. Base case: in a group of a single machine, they all have the same version. Step: in a group of k + 1 machines, the first k have the same version by the hypothesis, and so do the last k. Since the two groups overlap, all k + 1 have the same version. Where does it fail?",
+      "opciones": [
+        "In the step from k = 1 to k = 2: the two groups of one machine don’t share any machine, so nothing links them",
+        "In the base case: with a single machine it makes no sense to say they all have the same version",
+        "In the hypothesis: it assumes every group has the same version, which is what it wants to prove"
+      ],
+      "explicacion": "Try the step with k = 1. In a group of two machines, the first k are {m₁} and the last k are {m₂}. They don’t overlap, and the sentence “since the two groups overlap” is false exactly there. The argument of the step works from k = 2 on, and the chain breaks between P(1) and P(2). The base case is fine: a machine has the same version as itself. The hypothesis is about the groups of k machines, not about every group. The step has to hold for every k from the base case on, including the first one, and the way to check it is to do it with k equal to the base case.\n\nThe fallacy is a classic. Oscar Levin tells it with eye color in [Discrete Mathematics: An Open Introduction, §4.5](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html), subsection *A Warning*, which is only linked. The machines case is our own."
+    },
+    "c2-2": {
+      "enunciado": "Complete the dice step. With k + 1 dice, how do you throw each total between 6k + 2 and 6k + 6? Do you use the hypothesis in that part? Check it with k = 1: how do the totals from 8 to 12 come out with two dice?",
+      "respuesta_modelo": "The k dice show 6 each, which add up to 6k, and the extra die shows a value between 2 and 6: the total goes from 6k + 2 to 6k + 6. That part doesn’t use the hypothesis, because you can always put a 6 on every die. The hypothesis is used in the other part, the one from k + 1 to 6k + 1. With k = 1: 8 = 6 + 2, 9 = 6 + 3, 10 = 6 + 4, 11 = 6 + 5 and 12 = 6 + 6.",
+      "explicacion": "Together, the two parts cover k + 1 to 6k + 6 = 6(k + 1), with no gaps: the first reaches 6k + 1 and the second starts at 6k + 2. That’s P(k + 1). A common mistake is trying to use the hypothesis for the top totals: from 6k + 2 on, the k dice would have to add up to more than 6k, and the hypothesis doesn’t give that. Another is proving only the first part and calling the step done: without the totals from 6k + 2 to 6k + 6, P(k + 1) isn’t proved.\n\nAdapted from Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Appendix B, §B.2, Theorem B.1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    "c2-3": {
+      "enunciado": "To prove that 2 + 4 + ⋯ + 2n = n(n + 1) for every n ≥ 1, someone writes this step: “We start from 2 + 4 + ⋯ + 2k + 2(k + 1) = (k + 1)(k + 2). Subtracting 2(k + 1) from both sides gives 2 + 4 + ⋯ + 2k = (k + 1)(k + 2) − 2(k + 1) = k(k + 1), which is the hypothesis. So P(k + 1) holds.” Is it a valid step?",
+      "opciones": [
+        "Yes: it reached the hypothesis, which is true, so what it wrote at the start is true too",
+        "No: it used the hypothesis before checking the base case, and the order of the two parts is required",
+        "Not as written: it started from P(k + 1) and reached P(k); you have to go from P(k) to P(k + 1)"
+      ],
+      "explicacion": "What was written shows “if P(k + 1), then P(k),” which is the converse of the step. Reaching something true doesn’t prove where you started: from “1 = 2,” multiplying by 0, you reach “0 = 0,” which is true. Here every line can be turned around, so it’s fixed by writing it the right way: start from the hypothesis, 2 + 4 + ⋯ + 2k = k(k + 1), add 2(k + 1) to both sides and reach (k + 1)(k + 2). The order in which the base case and the step are written doesn’t matter: you need both.\n\nOur own case based on Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), Appendix A, §A.4, “Conditional Proof,” and Appendix B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  }
+}
