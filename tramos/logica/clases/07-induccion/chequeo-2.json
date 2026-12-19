@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Caso ficticio. Alguien «demuestra» por inducción que, en cualquier grupo de n ≥ 1 equipos de una red, todos tienen la misma versión del sistema. Caso base: en un grupo de un solo equipo, todos tienen la misma versión. Paso: en un grupo de k + 1 equipos, los primeros k tienen la misma versión por la hipótesis, y los últimos k también. Como los dos grupos se superponen, los k + 1 tienen la misma versión. ¿Dónde falla?",
+      "opciones": [
+        "En el paso de k = 1 a k = 2: los dos grupos de un equipo no comparten ninguno, así que nada los une",
+        "En el caso base: con un solo equipo no tiene sentido decir que todos tienen la misma versión",
+        "En la hipótesis: supone que todos los grupos tienen la misma versión, que es lo que quiere demostrar"
+      ],
+      "correcta": 0,
+      "explicacion": "Probá el paso con k = 1. En un grupo de dos equipos, los primeros k son {e₁} y los últimos k son {e₂}. No se superponen, y la frase «como los dos grupos se superponen» es falsa justo ahí. El argumento del paso funciona a partir de k = 2, y la cadena se corta entre P(1) y P(2). El caso base está bien: un equipo tiene la misma versión que sí mismo. La hipótesis habla de los grupos de k equipos, no de todos los grupos. El paso tiene que valer para todo k desde el caso base, incluido el primero, y la manera de comprobarlo es hacerlo con k igual al caso base.\n\nLa falacia es clásica. Oscar Levin la cuenta con el color de ojos en [Discrete Mathematics: An Open Introduction, §4.5](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html), subsección *A Warning*, que solo se enlaza. El caso de los equipos es propio."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "abierta",
+      "enunciado": "Completá el paso de los dados. Con k + 1 dados, ¿cómo se saca cada total entre 6k + 2 y 6k + 6? ¿Usás la hipótesis en esa parte? Comprobalo con k = 1: ¿cómo salen con dos dados los totales de 8 a 12?",
+      "respuesta_modelo": "Los k dados muestran 6 cada uno, que suman 6k, y el dado extra muestra un valor entre 2 y 6: el total va de 6k + 2 a 6k + 6. Esa parte no usa la hipótesis, porque siempre se puede poner un 6 en cada dado. La hipótesis se usa en la otra parte, la de k + 1 a 6k + 1. Con k = 1: 8 = 6 + 2, 9 = 6 + 3, 10 = 6 + 4, 11 = 6 + 5 y 12 = 6 + 6.",
+      "explicacion": "Las dos partes juntas cubren de k + 1 a 6k + 6 = 6(k + 1), sin huecos: la primera llega a 6k + 1 y la segunda empieza en 6k + 2. Eso es P(k + 1). Un error común es querer usar la hipótesis para los totales de arriba: de 6k + 2 en adelante, los k dados tendrían que sumar más de 6k, y la hipótesis no da eso. Otro es demostrar solo la primera parte y dar el paso por terminado: sin los totales de 6k + 2 a 6k + 6, P(k + 1) no está demostrada.\n\nAdaptación de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.2, teorema B.1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "Para demostrar que 2 + 4 + ⋯ + 2n = n(n + 1) para todo n ≥ 1, alguien escribe este paso: «Partimos de 2 + 4 + ⋯ + 2k + 2(k + 1) = (k + 1)(k + 2). Restando 2(k + 1) a los dos lados, queda 2 + 4 + ⋯ + 2k = (k + 1)(k + 2) − 2(k + 1) = k(k + 1), que es la hipótesis. Entonces vale P(k + 1).» ¿Es un paso válido?",
+      "opciones": [
+        "Sí: llegó a la hipótesis, que es verdadera, así que lo que escribió al principio también lo es",
+        "No: usó la hipótesis antes de comprobar el caso base, y el orden de las dos partes es obligatorio",
+        "No como está escrito: partió de P(k + 1) y llegó a P(k); hay que ir de P(k) a P(k + 1)"
+      ],
+      "correcta": 2,
+      "explicacion": "Lo que se escribió muestra «si P(k + 1), entonces P(k)», que es la recíproca del paso. Llegar a algo verdadero no prueba de dónde se partió: de «1 = 2», multiplicando por 0, se llega a «0 = 0», que es verdadero. Acá cada renglón se puede dar vuelta, así que se arregla escribiéndolo al derecho: partí de la hipótesis, 2 + 4 + ⋯ + 2k = k(k + 1), sumá 2(k + 1) a los dos lados y llegá a (k + 1)(k + 2). El orden en que se escriben el caso base y el paso no importa: hacen falta los dos.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice A, §A.4, «Conditional Proof», y apéndice B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

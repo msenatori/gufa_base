@@ -1,0 +1,154 @@
+{
+  "id": "logica/07",
+  "titulo": "El paso inductivo",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 02, recuperá cómo se demuestra un condicional: se supone el antecedente y se llega al consecuente. Recordá también que un condicional con antecedente falso es verdadero.",
+    "De Lógica 03, recuperá qué afirma un «para todo n» y por qué un solo contraejemplo lo refuta y muchos ejemplos no lo demuestran."
+  ],
+  "entender": [
+    "Por qué el caso base y el paso inductivo juntos demuestran P(n) para todo n desde el caso base, y por qué ninguno de los dos alcanza solo.",
+    "Por qué suponer P(k) en el paso no es suponer lo que se quiere demostrar: es el antecedente de un condicional, para un k cualquiera, y el paso tiene que valer para todo k desde el caso base."
+  ],
+  "construir": {
+    "que": "Una demostración por inducción de una identidad de sumas, con P(n) escrito, el caso base, la hipótesis inductiva y el renglón del paso donde se usa la hipótesis.",
+    "comprobar": "Antes de demostrar, comprobá la identidad con n = 1, 2, 3 y 4. Después hacé tu paso con k = 3: con números, tiene que llevarte de la suma hasta el tercer término a la suma hasta el cuarto. Si tu paso no usa la hipótesis en ningún renglón, o si tu caso base no es el primer n de la afirmación, algo falta."
+  },
+  "objetivos": [
+    "Escribir el enunciado P(n) de una afirmación «para todo n ≥ a» y distinguir el caso base, la hipótesis inductiva y lo que hay que demostrar en el paso.",
+    "Demostrar por inducción una identidad de sumas y marcar en qué renglón se usa la hipótesis.",
+    "Detectar qué le falta a una demostración por inducción equivocada: el caso base, un paso que no vale para todo k o un paso escrito en la dirección contraria.",
+    "Explicar por qué comprobar muchos casos no demuestra un «para todo n» y por qué el caso base y el paso juntos sí."
+  ],
+  "requiere": [
+    "logica/06"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "slc",
+      "grupo": "base",
+      "para_que": "En inglés. El principio de inducción, por qué alcanza con el caso base y el paso, el nombre de hipótesis inductiva y el teorema de los dados de las lecturas salen del apéndice B, §§B.1–B.2. La demostración de un condicional del repaso está en el apéndice A, §A.4, «Conditional Proof». El libro no publica soluciones de sus problemas."
+    },
+    {
+      "ref": "discreta",
+      "grupo": "base",
+      "para_que": "En inglés. En §4.5 están la misma estructura de una demostración por inducción, ejemplos resueltos y advertencias. Practicá con los problemas de práctica 1 a 5, que el libro corrige en el momento, y con los ejercicios adicionales 4, 10, 12, 14, 16 y 17. El apéndice B del libro trae la solución de los ejercicios 4, 12, 14 y 16, y no la de los ejercicios 10 y 17."
+    },
+    {
+      "ref": "induccion-khan",
+      "grupo": "base",
+      "para_que": "En inglés, con subtítulos en inglés y en castellano. El video plantea la suma 1 + 2 + ⋯ + n, explica las dos partes de una demostración por inducción y por qué alcanzan. Después de la lectura 1, mirá el resto del video, donde hace la demostración, y comparala con la de los n bits."
+    },
+    {
+      "ref": "induccion-wikipedia",
+      "grupo": "profundizar",
+      "para_que": "En castellano; en inglés está como «Mathematical induction». Después de la clase, leé la sección «Demostraciones por inducción» y el ejemplo 2. Ahí la hipótesis inductiva se llama así, y lo que hay que demostrar en el paso se llama «tesis inductiva». Escribí el ejemplo 2 con la estructura de la lectura 1."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-2"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "La actualización que pasa de equipo en equipo · 10 min",
+      "texto": "Caso ficticio. En una red de prueba, los equipos están numerados 0, 1, 2, 3, y así sin fin. Una colega comprobó dos cosas: que el equipo 0 recibió una actualización y que la configuración hace que todo equipo que la recibe se la reenvíe al equipo con el número siguiente. Otro colega revisó a mano los equipos del 0 al 50 y todos tenían la actualización. ¿Cuál de los dos trabajos te permite asegurar que el equipo 1000 la tiene? ¿Y que la tiene cualquier equipo? ¿Qué pasaría con el trabajo de la colega si faltara una de sus dos comprobaciones? Guardá tu respuesta.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Volvé a funciones, relaciones e implicaciones sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "apertura",
+      "tipo": "recurso",
+      "titulo": "Del caso base al siguiente · 4 min",
+      "ref": "induccion-khan",
+      "desde": "0:00",
+      "hasta": "3:37",
+      "para_que": "En inglés, con subtítulos en inglés y en castellano (⚙). De 0:00 a 3:37, anotá qué suma se define en el video, qué dos valores se calculan a mano y qué fórmula quiere demostrar. Anotá también cuáles son las dos partes de una demostración por inducción, qué dice sobre el número desde el que se empieza y cómo explica que con esas dos partes alcanza para todos los enteros positivos. El resto del video hace la demostración: dejalo para después de la lectura 1."
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Una ficha que empuja a la siguiente · 6 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "Encontrá P(k) adentro de P(k + 1) · 6 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Revisá dos demostraciones · 5 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 4 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Inducción en papel · 165 min",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "archivo": "practica.md"
+    },
+    {
+      "id": "contraste",
+      "tipo": "autoevaluacion",
+      "titulo": "Contrastá tus predicciones · 10 min",
+      "sin_ia": true,
+      "archivo": "contraste.json"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá el informe de la demostración · 20 min",
+      "solucion": "error-solucion.md",
+      "archivo": "error.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y su prueba · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}
