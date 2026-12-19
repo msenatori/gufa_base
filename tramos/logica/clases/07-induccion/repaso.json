@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "Sea f: {1, 2, 3, 4} → {a, b, c} con f = {(1, a), (2, c), (3, a), (4, b)}. ¿Es inyectiva? ¿Es sobreyectiva? ¿Qué preimagen decide cada respuesta?",
+      "respuesta_modelo": "No es inyectiva: f⁻¹(a) = {1, 3}. Es sobreyectiva: f⁻¹(a) = {1, 3}, f⁻¹(b) = {4} y f⁻¹(c) = {2}, y ninguna está vacía.",
+      "explicacion": "Para la inyectividad alcanza con una preimagen de dos o más elementos: 1 y 3 chocan en a. Para la sobreyectividad no alcanza con una: hay que recorrer las tres columnas y ver que ninguna esté vacía. El choque no se podía evitar: ninguna función de un conjunto de 4 elementos en uno de 3 puede ser inyectiva, porque hay más filas que columnas. Si contestaste que no es sobreyectiva porque a se repite, mezclaste las dos propiedades: que una columna tenga dos ✓ no deja vacía a ninguna otra.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2, definiciones 3.8 y 3.9, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "En {p, q}, la relación es {(p, q), (q, p)}. ¿Es transitiva? Si no, ¿qué pares le faltan?",
+      "respuesta_modelo": "No es transitiva. El camino p → q → p pide el par (p, p), y q → p → q pide (q, q). Con esos dos lazos tiene los cuatro pares posibles y es transitiva.",
+      "explicacion": "La transitividad dice: si (x, y) y (y, z) están, entonces (x, z) también. Nada obliga a que x y z sean distintos. Con x = p, y = q, z = p, los pares (p, q) y (q, p) piden (p, p), que no está. Si contestaste que es transitiva porque no hay tres elementos distintos, buscaste solo caminos que no vuelven al principio.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, definición 2.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "Querés demostrar que, para todo entero m, si m es múltiplo de 6, entonces m es múltiplo de 3. ¿Qué suponés al empezar y a qué tenés que llegar? Una vez demostrado, ¿te dice si 9 es múltiplo de 6?",
+      "respuesta_modelo": "Se supone el antecedente: m = 6j para algún entero j. Hay que llegar al consecuente: m = 6j = 3 · (2j), que es múltiplo de 3. El condicional no dice nada sobre si 9 es múltiplo de 6: 9 es múltiplo de 3 y no lo es de 6.",
+      "explicacion": "Para demostrar «si A, entonces B» se supone A y se llega a B. Suponer A no es afirmar que A sea verdadero: el condicional solo dice qué pasa cuando lo es. Por eso no sirve para concluir A, ni para ir de B hacia A: con 9 se cumple el consecuente y no el antecedente, y el condicional sigue siendo verdadero. Si dijiste que 9 tendría que ser múltiplo de 6, usaste la recíproca.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice A, §A.4, «Conditional Proof», [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

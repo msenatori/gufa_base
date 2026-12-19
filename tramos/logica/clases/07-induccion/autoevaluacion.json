@@ -1,0 +1,59 @@
+{
+  "preguntas": [
+    {
+      "id": "final-1",
+      "tipo": "opcion",
+      "enunciado": "Querés demostrar por inducción que 2 + 6 + 10 + ⋯ + (4n − 2) = 2n² para todo n ≥ 1. Ya comprobaste P(1). ¿Qué tenés que demostrar en el paso?",
+      "opciones": [
+        "Que 2 + 6 + ⋯ + (4k − 2) + (4k − 2) = 2k² + 2k², suponiendo P(k)",
+        "Que 2 + 6 + ⋯ + (4k − 2) + (4k + 2) = 2(k + 1)², suponiendo P(k)",
+        "Que 2 + 6 + ⋯ + (4k − 2) = 2k² para todo k ≥ 1, suponiendo P(k + 1)"
+      ],
+      "correcta": 1,
+      "explicacion": "El término de n = k + 1 es 4(k + 1) − 2 = 4k + 2, y la derecha de P(k + 1) es 2(k + 1)². Con la hipótesis sale: 2k² + 4k + 2 = 2(k + 1)². La primera opción repite el último término de P(k) en lugar de agregar el siguiente. La tercera da vuelta el condicional y, además, pone «para todo k» en lo que hay que demostrar en el paso.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-2",
+      "tipo": "opcion",
+      "enunciado": "Caso propio. Con n = 1, 2, …, 10, el número n² − n + 11 da 11, 13, 17, 23, 31, 41, 53, 67, 83 y 101, todos primos. ¿Qué podés concluir sobre «para todo n ≥ 1, n² − n + 11 es primo»?",
+      "opciones": [
+        "Que es verdadera: diez casos seguidos sin una falla bastan para una afirmación sobre números",
+        "Que vale para todo n: cada valor sale del anterior sumando 2n, y eso ya es un paso inductivo",
+        "Que es falsa: los casos no la demostraban, y con n = 11 da 121 = 11 · 11, que no es primo"
+      ],
+      "correcta": 2,
+      "explicacion": "Diez casos no demuestran un universal, y el undécimo lo refuta: 121 − 11 + 11 = 121, que no es primo. La segunda opción confunde una regla para calcular el valor siguiente con el paso de una demostración. El paso tendría que mostrar que, si el valor en k es primo, el valor en k + 1 también lo es, y sumarle 2k a un primo no da siempre un primo. Antes de buscar un paso, conviene buscar un contraejemplo.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.1, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cada valor se puede comprobar a mano."
+    },
+    {
+      "id": "final-3",
+      "tipo": "opcion",
+      "enunciado": "Una función f: ℕ → ℕ cumple f(0) = 0 y f(k + 1) = f(k) + 2 para todo k ∈ ℕ. ¿Qué podés demostrar?",
+      "opciones": [
+        "Por inducción, f(n) = 2n para todo n; entonces f es inyectiva y no es sobreyectiva: 1 no tiene preimagen",
+        "Por inducción, f(n) = 2n para todo n; entonces es biyectiva sobre los pares y, por eso, también sobre ℕ",
+        "Nada por inducción: la regla da f(k + 1) a partir de f(k), pero no dice cuánto vale f en un n dado"
+      ],
+      "correcta": 0,
+      "explicacion": "P(n) es «f(n) = 2n». Caso base: f(0) = 0 = 2 · 0. Paso: si f(k) = 2k, entonces f(k + 1) = 2k + 2 = 2(k + 1). Con la fórmula, si 2n = 2m, entonces n = m: f es inyectiva. No es sobreyectiva sobre ℕ, porque f⁻¹(1) = ∅, y lo mismo pasa con cualquier impar. Con codominio igual a los pares sí sería biyectiva: como en la clase 06, la sobreyectividad depende del codominio, y cambiarlo no cambia lo que pasa con ℕ. Una regla que da cada valor a partir del anterior es justo el caso en que la inducción sirve.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.2, definiciones 3.8 y 3.9, y apéndice B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-4",
+      "tipo": "abierta",
+      "enunciado": "Sea Q una relación en ℕ que es transitiva y que tiene el par (k, k + 1) para todo k ∈ ℕ. Demostrá por inducción que (0, n) ∈ Q para todo n ≥ 1. ¿En qué parte usás la transitividad?",
+      "respuesta_modelo": "P(n) es «(0, n) ∈ Q». Caso base: (0, 1) ∈ Q, porque Q tiene (k, k + 1) con k = 0. Paso: sea k ≥ 1 con (0, k) ∈ Q. Como (k, k + 1) ∈ Q, por la transitividad, (0, k + 1) ∈ Q. La transitividad se usa en el paso, para unir el par de la hipótesis con el par (k, k + 1).",
+      "explicacion": "Es una cadena 0 → 1 → 2 → ⋯, como un grafo dirigido en línea: la inducción dice con precisión qué significa «y así se llega a cualquiera». Cada vez que se usa el paso, la transitividad agrega un eslabón. Sin la transitividad no se puede asegurar que (0, 2) esté en Q, aunque estén (0, 1) y (1, 2). Un error común es usar la transitividad en el caso base: ahí no hace falta, porque (0, 1) es uno de los pares dados.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, definición 2.4, y apéndice B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "final-5",
+      "tipo": "opcion",
+      "enunciado": "Querés demostrar por inducción que un conjunto de n elementos tiene 2ⁿ subconjuntos. Tenés un conjunto A de k elementos, que por la hipótesis tiene 2ᵏ subconjuntos, y le agregás un elemento nuevo, e. ¿Cómo se pasa a 2ᵏ⁺¹?",
+      "opciones": [
+        "Se suma un solo subconjunto nuevo, {e}, porque todos los demás ya estaban contados en los 2ᵏ de A",
+        "Cada subconjunto de A da dos: él mismo, sin e, y él con e agregado; ninguno se cuenta dos veces",
+        "Se suman k + 1 subconjuntos, uno por cada elemento de A más el de e, que es el que se agregó"
+      ],
+      "correcta": 1,
+      "explicacion": "Los subconjuntos de A ∪ {e} se separan en dos grupos: los que no tienen a e, que son los 2ᵏ subconjuntos de A, y los que lo tienen, que son de la forma S ∪ {e} con S ⊆ A, otros 2ᵏ. Sacarle e a cada uno de los segundos es una biyección con los subconjuntos de A, como en la clase 06. Total: 2 · 2ᵏ = 2ᵏ⁺¹. El caso base es n = 0: ∅ tiene un solo subconjunto, ∅, y 2⁰ = 1. La primera opción se olvida, por ejemplo, de {a, e}. Es el mismo argumento que el de las cadenas de bits: cada subconjunto corresponde a una cadena que dice, elemento por elemento, si está o no.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §1.2, definición 1.10, y apéndice B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

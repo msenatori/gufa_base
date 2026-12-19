@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "con-1",
+      "tipo": "opcion",
+      "enunciado": "Revisá tu bloque de demostraciones que fallan. En el ejercicio adicional 14 de Levin, la «demostración» de que n < 100 para todo n ∈ ℕ, ¿dónde falla?",
+      "opciones": [
+        "En el caso base: no comprueba P(0) antes de suponer P(k) en el paso inductivo",
+        "En la hipótesis: suponer k < 100 ya es suponer lo que se quiere demostrar",
+        "En el paso: no vale para todo k; con k = 99, de k < 100 no sale k + 1 < 100"
+      ],
+      "correcta": 2,
+      "explicacion": "El caso base está: 0 < 100. La hipótesis es legítima, porque se supone para un k, no para todos. Lo que falla es el paso: razona con un ejemplo, 80, y no con un k cualquiera. Con k = 99, el antecedente es verdadero y el consecuente, 100 < 100, es falso. Un solo k así corta la cadena. Si elegiste el caso base, lo confundiste con los ejercicios 12 y 16, donde sí falta.\n\nA partir del ejercicio adicional 14 de Oscar Levin, [Discrete Mathematics: An Open Introduction, §4.5](https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html), y de su solución publicada en el apéndice B del libro, que solo se enlazan."
+    },
+    {
+      "id": "con-2",
+      "tipo": "opcion",
+      "enunciado": "En tu dictamen sobre el campo de bits, ¿para qué k deja de valer el paso de la afirmación (iii) y qué lo muestra?",
+      "opciones": [
+        "Para k = 3: hay dos cadenas válidas de 3 bits que terminan en 1, 001 y 101",
+        "Para k = 4: con 4 bits la fórmula da 9, y las cadenas válidas son 8",
+        "Para ninguno: el paso está bien, y lo que falla es que el caso base es n = 1"
+      ],
+      "correcta": 0,
+      "explicacion": "El paso usa que una sola cadena válida de k bits termina en 1. Con k = 1 es cierto (1) y con k = 2 también (01). Con k = 3 hay dos, 001 y 101, y el paso que va de 3 a 4 bits da 2 · 5 − 1 = 9 en lugar de 8. El 9 de la segunda opción es la consecuencia, en n = 4, de que el paso falló en k = 3. Distinguir dónde falla el paso de dónde se nota el error es lo que permite arreglar la cuenta: las que terminan en 1 son tantas como las válidas de k − 1 bits.\n\nCaso propio y ficticio, comprobado listando las cadenas."
+    },
+    {
+      "id": "con-3",
+      "tipo": "abierta",
+      "enunciado": "En tu bloque de identidades, ¿qué fórmula encontraste para 1/(1·2) + 1/(2·3) + ⋯ + 1/(n(n + 1)) y cómo es el paso?",
+      "respuesta_modelo": "La suma es n/(n + 1). En el paso se agrega 1/((k + 1)(k + 2)), y por la hipótesis queda k/(k + 1) + 1/((k + 1)(k + 2)) = (k(k + 2) + 1)/((k + 1)(k + 2)) = (k + 1)²/((k + 1)(k + 2)) = (k + 1)/(k + 2).",
+      "explicacion": "Los cuatro primeros valores, 1/2, 2/3, 3/4 y 4/5, sugieren la fórmula, pero no la demuestran: la demuestra el paso. El término que se agrega es el de n = k + 1, que tiene (k + 1)(k + 2) abajo. Un error común es sumar 1/(k(k + 1)), que es el último término de P(k) y ya estaba. Si tu fórmula no daba 1/2 en n = 1, revisá el caso base antes que el paso.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), apéndice B, §B.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

@@ -65,6 +65,7 @@
     {
       "numero": 7,
       "titulo": "El paso inductivo",
+      "carpeta": "07-induccion",
       "practica": "Distinguir el caso base de la hipótesis en Discrete Mathematics de Levin en inglés, §4.5. Demostrar una identidad de sumas."
     },
     {

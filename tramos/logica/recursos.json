@@ -75,7 +75,7 @@
       "url": "https://slc.openlogicproject.org/",
       "licencia": "CC-BY-4.0",
       "idioma": "en",
-      "por_que": "En el capítulo 1, definí conjunto, subconjunto, unión, intersección y diferencia, y demostrá inclusiones siguiendo un elemento cualquiera. En el capítulo 2, decidí si una relación es reflexiva, simétrica o transitiva.",
+      "por_que": "En el capítulo 1, definí conjunto, subconjunto, unión, intersección y diferencia, y demostrá inclusiones siguiendo un elemento cualquiera. En el capítulo 2, decidí si una relación es reflexiva, simétrica o transitiva. En el apéndice B, demostrá por inducción.",
       "tipo": "documento",
       "revisado": null
     },
@@ -170,6 +170,30 @@
       "licencia": "CC-BY-SA-4.0",
       "idioma": "es",
       "por_que": "Leé por qué ninguna función de hash puede evitar los choques y qué se le pide a una en criptografía.",
+      "tipo": "articulo",
+      "revisado": null
+    },
+    {
+      "id": "induccion-khan",
+      "titulo": "Proof by induction | Sequences, series and induction | Precalculus",
+      "autor": "Khan Academy",
+      "url": "https://www.youtube.com/watch?v=wblW_M_HVQ8",
+      "tipo": "video",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "subtitulos": ["en", "es"],
+      "embebible": true,
+      "revisado": null,
+      "por_que": "Seguí cómo se plantea una fórmula para la suma 1 + 2 + ⋯ + n y decidí qué tienen que demostrar el caso base y el paso para que valga para todo n."
+    },
+    {
+      "id": "induccion-wikipedia",
+      "titulo": "Inducción matemática",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Inducci%C3%B3n_matem%C3%A1tica",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Compará la estructura de una demostración por inducción con los ejemplos del artículo y nombrá en cada uno el caso base, la hipótesis y la tesis inductiva.",
       "tipo": "articulo",
       "revisado": null
     }
