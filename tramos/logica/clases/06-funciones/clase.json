@@ -1,0 +1,159 @@
+{
+  "id": "logica/06",
+  "titulo": "Cuándo una relación es función",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 05, recuperá cómo se escribe una relación como conjunto de pares y cómo se arma su inversa dando vuelta cada par.",
+    "De Lógica 04 y 03, recuperá qué elementos quedan afuera de una intersección y cómo se niega un universal que lleva adentro un existencial."
+  ],
+  "entender": [
+    "Por qué una relación es una función solo si cada elemento del dominio tiene exactamente una imagen: un elemento sin flecha o con dos flechas alcanza para refutarlo, y que dos elementos compartan imagen no lo refuta.",
+    "Por qué la inversa de una función es otra función solo cuando la función es inyectiva y sobreyectiva, y por qué con más entradas que salidas siempre hay dos entradas con la misma imagen."
+  ],
+  "construir": {
+    "que": "Un dictamen sobre la tabla de códigos de verificación de un servidor de descargas ficticio: si la tabla es una función, qué archivos comparten código y qué se puede asegurar cuando un código coincide.",
+    "comprobar": "Cotejá cada fila y cada columna de la tabla con lo que afirmás y después con la resolución. Probá con el código 17: si encontrás un solo archivo con ese código, miraste solo una fila y no toda la columna."
+  },
+  "objetivos": [
+    "Decidir si una relación finita es una función de un conjunto en otro y nombrar el elemento sin imagen o con dos imágenes que lo impide.",
+    "Decidir si una función es inyectiva, sobreyectiva o biyectiva, con la preimagen que lo refuta o con un recorrido de todo el codominio.",
+    "Explicar cuándo la inversa de una función es otra función y por qué una función de un conjunto más grande en uno más chico no puede ser inyectiva.",
+    "Calcular la composición de dos funciones finitas y decidir qué propiedades conserva."
+  ],
+  "requiere": [
+    "logica/05"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "slc",
+      "grupo": "base",
+      "para_que": "En inglés. Las definiciones de función, recorrido, función inyectiva, sobreyectiva y biyectiva, inversa y composición de las lecturas y la práctica salen de §§3.1–3.5. De ahí sale también la condición para que una relación sea una función, la proposición 3.13. El libro no publica soluciones de sus problemas."
+    },
+    {
+      "ref": "discreta",
+      "grupo": "base",
+      "para_que": "En inglés. En §5.2 está la misma definición con diagramas de flechas. Practicá con los ejercicios 1 a 3, que el libro corrige en el momento, y con la pregunta de lectura 2 y el ejercicio 20, que no traen solución."
+    },
+    {
+      "ref": "hash-computerphile",
+      "grupo": "base",
+      "para_que": "En inglés con subtítulos en inglés. Tom Scott explica qué hace un algoritmo de hash y por qué, con el principio del palomar, siempre hay archivos distintos con el mismo código."
+    },
+    {
+      "ref": "forallx",
+      "grupo": "base",
+      "para_que": "En inglés. Para el repaso y la autoevaluación final, §23.4 muestra cómo se niega un cuantificador."
+    },
+    {
+      "ref": "palomar",
+      "grupo": "profundizar",
+      "para_que": "En castellano; en inglés está como «Pigeonhole principle». Después de la clase, mirá los ejemplos del artículo y escribí cada uno como una función que no puede ser inyectiva."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-2"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "El código que coincide · 10 min",
+      "texto": "Caso ficticio. Un sitio publica un programa para descargar y, al lado, un código corto calculado a partir del archivo: el mismo archivo da siempre el mismo código. Bajás el programa, calculás su código y coincide con el publicado. ¿Podés asegurar que tenés exactamente el archivo que publicó el sitio? Escribí qué tendría que cumplir el cálculo para poder asegurarlo y si te parece posible con un código corto. Guardá tu respuesta.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Volvé a relaciones, conjuntos y cuantificadores sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "apertura",
+      "tipo": "recurso",
+      "titulo": "Un resumen que no se puede deshacer · 3 min",
+      "ref": "hash-computerphile",
+      "desde": "0:18",
+      "hasta": "3:35",
+      "para_que": "En inglés con subtítulos en inglés (⚙). De 0:18 a 3:35, anotá cuáles son los tres requisitos que Tom Scott le pide a un algoritmo de hash. Anotá también qué ejemplo da con palomas y palomares y qué dice que pasa cuando hay muchos más documentos posibles que códigos. Por último, anotá cuándo dice que los choques se vuelven un problema de seguridad."
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Una sola imagen · 6 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "La tabla leída por columnas · 6 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Decidí con los turnos de guardia · 6 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 4 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Funciones en papel · 165 min",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "archivo": "practica.md"
+    },
+    {
+      "id": "contraste",
+      "tipo": "autoevaluacion",
+      "titulo": "Contrastá tus predicciones · 10 min",
+      "sin_ia": true,
+      "archivo": "contraste.json"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá el informe de la función · 20 min",
+      "solucion": "error-solucion.md",
+      "archivo": "error.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y su prueba · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

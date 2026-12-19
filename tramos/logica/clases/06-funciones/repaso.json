@@ -1,0 +1,25 @@
+{
+  "preguntas": [
+    {
+      "id": "rep-1",
+      "tipo": "abierta",
+      "enunciado": "En {a, b, c}, la relación es Q = {(a, b), (b, c), (c, b)}. Escribí Q⁻¹. ¿Es simétrica Q? ¿Qué par lo decide?",
+      "respuesta_modelo": "Q⁻¹ = {(b, a), (c, b), (b, c)}. Q no es simétrica: (a, b) está en Q y (b, a) no, así que Q \\ Q⁻¹ = {(a, b)}.",
+      "explicacion": "La inversa da vuelta cada par: (a, b) pasa a (b, a), (b, c) a (c, b) y (c, b) a (b, c). Q es simétrica solo si Q ⊆ Q⁻¹, y la refuta un solo par de Q sin su vuelta. Los pares entre b y c tienen su vuelta, pero (a, b) no, y un par alcanza. Si contestaste que es simétrica porque b y c van y vuelven, revisaste solo los pares que cumplen.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, definición 2.5, y §2.7, definición 2.38, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "rep-2",
+      "tipo": "abierta",
+      "enunciado": "Con U = {1, 2, 3, 4, 5, 6}, A = {1, 2, 3} y B = {2, 3, 4}, alguien afirma que U \\ (A ∩ B) = (U \\ A) ∩ (U \\ B). ¿Es cierto? ¿Qué elemento lo refuta y cuál es la igualdad correcta?",
+      "respuesta_modelo": "No. U \\ (A ∩ B) = {1, 4, 5, 6} y (U \\ A) ∩ (U \\ B) = {4, 5, 6} ∩ {1, 5, 6} = {5, 6}. Lo refutan 1 y 4. Lo correcto es (U \\ A) ∪ (U \\ B) = {1, 4, 5, 6}.",
+      "explicacion": "A ∩ B = {2, 3}, así que fuera de la intersección quedan 1, 4, 5 y 6. Para salir de una intersección alcanza con faltar en uno de los dos conjuntos: 1 falta en B y 4 falta en A. Por eso el complemento de una intersección es la unión de los complementos, no su intersección. Si te dio {5, 6} en los dos lados, calculaste solo el lado derecho.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §1.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "rep-3",
+      "tipo": "abierta",
+      "enunciado": "En una oficina ficticia, la afirmación es «Todo equipo tiene alguna impresora asignada». Escribila con cuantificadores, con A(x, y) para «a x le asignaron y». ¿Cómo dirías que falla sin usar «no todo»?",
+      "respuesta_modelo": "∀x ∃y A(x, y). Falla si ∃x ∀y ¬A(x, y): hay un equipo que no tiene ninguna impresora asignada.",
+      "explicacion": "Al negar, cada cuantificador cambia: el universal pasa a existencial y el existencial a universal, y la negación llega hasta A. «Hay un equipo sin alguna impresora», ∃x ∃y ¬A(x, y), no es la negación: un equipo con dos impresoras, una asignada y otra no, la cumple, y la afirmación original puede seguir siendo verdadera. Para refutarla hay que mostrar un equipo y revisar todas las impresoras.\n\nCaso propio a partir de P. D. Magnus, Tim Button, Robert Trueman y Richard Zach, [forall x: Calgary, §23.4](https://forallx.openlogicproject.org/html/Ch23.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

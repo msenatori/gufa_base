@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "con-1",
+      "tipo": "opcion",
+      "enunciado": "Revisá tu bloque de números de usuario. ¿Qué cambio hizo falta para que la relación inversa fuera una función de los números en los usuarios?",
+      "opciones": [
+        "Darle a olivia el 1003, que era el único número sin choque",
+        "Sacar a pablo de la planilla, porque no tenía número asignado",
+        "Sumar un número nuevo, como 1004, y dárselo a olivia o a mía"
+      ],
+      "correcta": 2,
+      "explicacion": "Con cinco usuarios y cuatro números, cualquier asignación tiene un choque, así que hay que sumar un número. Darle el 1003 a olivia mueve el choque: pasa a ser entre olivia y pablo. Sacar a pablo deja a mía y olivia en el 1001, y además el 1003 queda sin nadie, así que la inversa fallaría por los dos lados. Con 1004, cada número tiene exactamente un usuario y la inversa es una función.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "con-2",
+      "tipo": "opcion",
+      "enunciado": "En tu bloque de composición, ¿a qué usuarios lleva nombre ∘ dueño los archivos a1 y a4, y qué dice eso de la composición?",
+      "opciones": [
+        "A lucas los dos: nombre ∘ dueño no es inyectiva, aunque nombre sí lo sea",
+        "A lucas y a olivia: nombre ∘ dueño es inyectiva, porque nombre es biyectiva",
+        "A ninguno: nombre ∘ dueño no se puede calcular, porque dueño no es inyectiva"
+      ],
+      "correcta": 0,
+      "explicacion": "dueño(a1) = dueño(a4) = 1000, y nombre(1000) = lucas. El choque de dueño pasa a la composición, porque nombre recibe el mismo número dos veces. Que nombre sea biyectiva no lo arregla. Para componer no hace falta que ninguna sea inyectiva: alcanza con que las imágenes de dueño estén en el dominio de nombre. olivia es la imagen de a2, que tiene el 1004.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §3.5, definición 3.21, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "con-3",
+      "tipo": "abierta",
+      "enunciado": "En el ejercicio 20 de Levin, si g ∘ f es inyectiva, ¿qué podés asegurar de f y qué de g? Dá el ejemplo que usaste.",
+      "respuesta_modelo": "f tiene que ser inyectiva: si f(x) = f(x'), entonces g(f(x)) = g(f(x')) y, como g ∘ f es inyectiva, x = x'. g puede no serlo: con f: {1} → {a, b}, f(1) = a, y g: {a, b} → {5}, g(a) = g(b) = 5, g ∘ f es inyectiva y g no.",
+      "explicacion": "La composición solo usa los valores de g en las imágenes de f. Si f no llega a un elemento, como b en el ejemplo, g puede chocar ahí sin que la composición se entere. Cualquier ejemplo donde g choque solo fuera del recorrido de f sirve. Si contestaste que las dos tienen que ser inyectivas, probaste solo con funciones sobreyectivas.\n\nCaso propio a partir del ejercicio 20 de Oscar Levin, [Discrete Mathematics: An Open Introduction, §5.2](https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html), que solo se enlaza."
+    }
+  ]
+}

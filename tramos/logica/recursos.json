@@ -137,6 +137,30 @@
       "por_que": "Revisá cómo una relación reflexiva, simétrica y transitiva reparte un conjunto en clases que no se superponen.",
       "tipo": "articulo",
       "revisado": null
+    },
+    {
+      "id": "hash-computerphile",
+      "titulo": "Hashing Algorithms and Security",
+      "autor": "Tom Scott, para Computerphile",
+      "url": "https://www.youtube.com/watch?v=b4b8ktEV4Bg",
+      "tipo": "video",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "subtitulos": ["en"],
+      "embebible": true,
+      "revisado": null,
+      "por_que": "Seguí qué le pide Tom Scott a un algoritmo de hash y decidí por qué dos archivos distintos pueden terminar con el mismo código."
+    },
+    {
+      "id": "palomar",
+      "titulo": "Principio del palomar",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Principio_del_palomar",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "por_que": "Compará el argumento de las palomas con el de las funciones que no pueden ser inyectivas y probalo con los ejemplos del artículo.",
+      "tipo": "articulo",
+      "revisado": null
     }
   ]
 }
