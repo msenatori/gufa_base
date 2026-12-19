@@ -1,0 +1,92 @@
+{
+  "original": "cac4b47e483c",
+  "titulo": "Remainders and congruences",
+  "objetivos": [
+    "Compute the quotient and the remainder of dividing an integer, negative ones included, by n, with 0 ≤ r < n, and write out the full division.",
+    "Decide whether two integers are congruent modulo n by comparing their remainders and by checking that n divides the difference.",
+    "Group integers into the remainder classes modulo n and justify that congruence is an equivalence relation whose classes partition the integers.",
+    "Use remainder classes to decide how many base cases an induction needs when its step moves forward by n.",
+    "Spot the mistake of using, with negative numbers, a remainder operator that keeps the sign, and fix it."
+  ],
+  "saber_antes": [
+    "From Logic 08, recall why, if the step of an induction goes back d places, you need d base cases.",
+    "From Logic 05, recall what a reflexive, symmetric and transitive relation is, and how an equivalence relation groups the elements."
+  ],
+  "entender": [
+    "Why dividing by n gives exactly n possible remainders, and why each integer, negative ones included, has only one.",
+    "Why \"having the same remainder\" and \"n divides the difference\" say the same thing, and why congruence groups the integers into n classes that don't overlap."
+  ],
+  "construir": {
+    "que": "A table of the remainder classes modulo a small n, with negative numbers, and a rule for computing the remainder that works with any integer.",
+    "comprobar": "For each pair of numbers in the same row, check separately that their difference is a multiple of n, and write the division with remainder of each number with 0 ≤ r < n. Try −7 and 5 modulo 4: they go in the same row, because −7 − 5 = −12. If your rule puts −7 in another row, or gives −3 like JavaScript's % operator, it doesn't work with negative numbers."
+  },
+  "bibliografia": {
+    "discreta": {
+      "para_que": "In English. §6.2, in *Divisibility* and *Remainder Classes*, has division with remainder (*The Division Algorithm*), Example 6.2.2 with the classes modulo 5 and the two definitions of congruence (*Congruence Modulo n* and *Congruence and Divisibility*). Practice with Exercises 1, 2 and 4 of the section. Appendix B has the solution to Exercise 1; those for Exercises 2 and 4 aren't published. For the review and the self-assessment, §1.1, with the solution to Practice Problem 7 in Appendix B, and §1.2, *Related Statements*."
+    },
+    "slc": {
+      "para_que": "In English. The equivalence relation, its classes, Proposition 2.12 and the remainder classes of Example 2.13 come from §2.3. For the review and the self-assessment, also §2.2, Definitions 2.3 to 2.5, and §3.2, Definitions 3.8 and 3.9. The book doesn't publish solutions to its problems."
+    },
+    "congruencia-mit": {
+      "para_que": "In English, with English subtitles. Albert Meyer defines congruence by the difference and shows that it's the same as having the same remainder. After the class, watch from 6:10 how he uses that to replace a number with its remainder in a calculation."
+    },
+    "division-euclidea": {
+      "para_que": "In Spanish; the English edition is “Euclidean division,” with the same content in its section “Division theorem.” The condition 0 ≤ r < |b| and why it makes the remainder unique come from the section “División euclídea con números enteros.”"
+    },
+    "aritmetica-modular": {
+      "para_que": "In Spanish; the English edition is “Modular arithmetic,” with the same content in its sections “Motivating example” and “Congruence.” The 12-hour clock and the two forms of the definition of congruence in reading 2 come from the introduction and the section “Relación de congruencia.”"
+    },
+    "modulo-wikipedia": {
+      "para_que": "In English. That Python gives the remainder of division with remainder and that JavaScript and C keep the sign of the number being divided comes from “Variants of the definition” and from the table in “In programming languages.” The mistake of checking whether a number is odd with n % 2 == 1 is in “Common pitfalls.”"
+    },
+    "matematica": {
+      "para_que": "In English. After the class, read Theorem 8.1.4 in §8.1.2, with its warning about the remainder operator in programming languages, and §8.6 up to Corollary 8.6.3: the remainder lemma and the partition modulo 3. Compare its proof of the lemma with the one in reading 2."
+    }
+  },
+  "pasos": {
+    "previa": {
+      "titulo": "One file per day · 10 min",
+      "texto": "A fictional case. A test system keeps its logs in seven files, one per day of the week: 0 for Monday, 1 for Tuesday and so on up to 6 for Sunday. Each log record has a number d, the number of days since a reference Monday, and goes to the file given by the remainder of dividing d by 7. One record has d = 40 and another, from before the reference Monday, has d = −30. Which file does each one go to? Do they go to the same one? Is there a way to know without computing both remainders? Save your answer."
+    },
+    "repaso": {
+      "titulo": "Back to base cases, relations and counterexamples, without looking · 5 min"
+    },
+    "apertura": {
+      "titulo": "Two ways of saying “congruent” · 3 min",
+      "para_que": "In English, with English subtitles (⚙). From 0:44 to 3:16, write down the definition of congruence that Albert Meyer gives and how he uses it to check that 30 is congruent to 12 modulo 9. Also write down which shortcut he gives to tell whether two numbers are congruent modulo 10 and which equivalent formulation he presents next. The proof that the two agree comes after this segment: you don't need it for this class."
+    },
+    "lectura": {
+      "titulo": "One number, n remainders · 7 min"
+    },
+    "chequeo-1": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-2": {
+      "titulo": "Same remainder, difference a multiple · 6 min"
+    },
+    "chequeo-2": {
+      "titulo": "Recall without looking · 5 min"
+    },
+    "lectura-3": {
+      "titulo": "Which class does it fall in? · 5 min"
+    },
+    "chequeo-3": {
+      "titulo": "Recall without looking · 4 min"
+    },
+    "practica": {
+      "titulo": "Remainders on paper and in code · 165 min"
+    },
+    "contraste": {
+      "titulo": "Compare your predictions · 10 min"
+    },
+    "error": {
+      "titulo": "Review the study notes · 20 min"
+    },
+    "final": {
+      "titulo": "New cases without help · 25 min"
+    },
+    "entrega": {
+      "titulo": "Your decision and its evidence · 30 min"
+    }
+  }
+}
