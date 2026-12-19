@@ -1,0 +1,164 @@
+{
+  "id": "logica/05",
+  "titulo": "Relaciones entre pares",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "saber_antes": [
+    "De Lógica 04, recuperá cómo se refuta una inclusión con un solo elemento y por qué A ⊆ B no dice nada sobre B ⊆ A.",
+    "De Lógica 03, recuperá cómo se niega un universal con flecha y por qué un universal con el antecedente vacío es verdadero."
+  ],
+  "entender": [
+    "Por qué ser reflexiva, simétrica o transitiva es un universal con flecha: un elemento, un par o un camino de dos flechas alcanza para refutarlo, y una relación sin caminos es transitiva.",
+    "Por qué una relación que no es transitiva puede llevar igual de un elemento a otro en varios pasos, y cómo se suman esos pasos hasta que no aparece ninguno nuevo."
+  ],
+  "construir": {
+    "que": "Un dictamen sobre las claves entre los servidores de una red de prueba ficticia: qué propiedades tiene la relación, a qué servidores llega quien controla uno y qué claves conviene borrar.",
+    "comprobar": "Cotejá cada par con la tabla de claves y cada camino con sus flechas, y después con la resolución. Probá con web: si la lista de servidores a los que llega tiene un solo elemento, seguiste solo las claves directas."
+  },
+  "objetivos": [
+    "Escribir una relación como conjunto de pares ordenados y representarla con una tabla y un grafo dirigido.",
+    "Decidir si una relación finita es reflexiva, simétrica o transitiva, y nombrar el elemento, el par o el camino que la refuta o explicar cómo se revisaron todos.",
+    "Calcular la inversa y los pares a dos pasos de una relación y usarlos para comprobar la simetría y la transitividad.",
+    "Sumar a una relación los pares que le faltan para ser transitiva y explicar qué dice el resultado sobre a dónde se puede llegar."
+  ],
+  "requiere": [
+    "logica/04"
+  ],
+  "minutos": 300,
+  "bibliografia": [
+    {
+      "ref": "slc",
+      "grupo": "base",
+      "para_que": "En inglés. Las definiciones de par ordenado, producto cartesiano, relación, sus propiedades, inversa y producto relativo de las lecturas salen de §1.5, §§2.1–2.3, §2.5 y §2.7. De ahí sale también el problema 2.2 de la práctica. El libro no publica sus soluciones."
+    },
+    {
+      "ref": "discreta",
+      "grupo": "base",
+      "para_que": "En inglés. En §2.6 practicá con la pregunta de lectura 1 y los problemas de práctica 2 a 4, que el libro corrige en el momento, y con los ejercicios adicionales 4 a 7, que no traen solución."
+    },
+    {
+      "ref": "dados-efron",
+      "grupo": "base",
+      "para_que": "En inglés con subtítulos en inglés. Kevin, de Vsauce2, muestra cuatro dados en los que A le gana a B, B a C y C a D, y aun así D le gana a A."
+    },
+    {
+      "ref": "dados-no-transitivos",
+      "grupo": "base",
+      "para_que": "En castellano; en inglés está como «Intransitive dice». Las caras de los dados de Efron de la lectura 1 salen de la sección «Dados de Efron»."
+    },
+    {
+      "ref": "forallx",
+      "grupo": "base",
+      "para_que": "En inglés. Para el repaso y la autoevaluación final, §23.4 muestra cómo se niega un cuantificador, §24.2 explica por qué un universal con el predicado vacío es verdadero y el capítulo 9 distingue un condicional de su recíproca."
+    },
+    {
+      "ref": "relacion-equivalencia",
+      "grupo": "profundizar",
+      "para_que": "En castellano; en inglés está como «Equivalence relation». Después de la clase, mirá cómo una relación reflexiva, simétrica y transitiva parte un conjunto en clases que no se superponen."
+    }
+  ],
+  "decision": {
+    "paso": "chequeo-1",
+    "pregunta": "c1-2"
+  },
+  "pasos": [
+    {
+      "id": "previa",
+      "tipo": "pregunta_previa",
+      "titulo": "Las claves de norte · 10 min",
+      "texto": "Caso ficticio. En una red de prueba, el servidor norte guarda una clave para entrar sin contraseña al servidor centro, y centro guarda una para entrar a sur. Norte no tiene ninguna clave para sur. Un auditor concluye: «Quien tome el control de norte no puede llegar a sur». ¿Firmarías su conclusión? Escribí cómo decidirías a qué servidores se puede llegar desde uno dado y qué revisarías para no dejar ninguno afuera. Guardá tu respuesta.",
+      "sin_ia": true
+    },
+    {
+      "id": "repaso",
+      "tipo": "autoevaluacion",
+      "titulo": "Volvé a conjuntos y cuantificadores sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "repaso.json"
+    },
+    {
+      "id": "apertura",
+      "tipo": "recurso",
+      "titulo": "Cuatro dados que no encadenan · 3 min",
+      "ref": "dados-efron",
+      "desde": "0:30",
+      "hasta": "3:13",
+      "para_que": "En inglés con subtítulos en inglés (⚙). De 0:30 a 3:13, anotá qué criterio prueba Kevin primero para elegir el mejor dado y qué dado elige ese criterio. Anotá también con qué ejemplo cotidiano explica la propiedad transitiva y qué dado elige él contra A. Si no seguís el inglés, mirá las caras y las tablas que muestra en pantalla. O leé «Dados de Efron» en «Dados no transitivos», en castellano, y sumá las caras de cada dado."
+    },
+    {
+      "id": "lectura",
+      "tipo": "lectura",
+      "titulo": "Quién le gana a quién · 6 min",
+      "archivo": "lectura-1.md"
+    },
+    {
+      "id": "chequeo-1",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-1.json"
+    },
+    {
+      "id": "lectura-2",
+      "tipo": "lectura",
+      "titulo": "La vuelta y el atajo · 6 min",
+      "archivo": "lectura-2.md"
+    },
+    {
+      "id": "chequeo-2",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 5 min",
+      "sin_ia": true,
+      "archivo": "chequeo-2.json"
+    },
+    {
+      "id": "lectura-3",
+      "tipo": "lectura",
+      "titulo": "Decidí con las VLAN · 6 min",
+      "archivo": "lectura-3.md"
+    },
+    {
+      "id": "chequeo-3",
+      "tipo": "autoevaluacion",
+      "titulo": "Recuperá sin mirar · 4 min",
+      "sin_ia": true,
+      "archivo": "chequeo-3.json"
+    },
+    {
+      "id": "practica",
+      "tipo": "practica",
+      "titulo": "Relaciones en papel · 165 min",
+      "entrega": true,
+      "solucion": "solucion-practica.md",
+      "archivo": "practica.md"
+    },
+    {
+      "id": "contraste",
+      "tipo": "autoevaluacion",
+      "titulo": "Contrastá tus predicciones · 10 min",
+      "sin_ia": true,
+      "archivo": "contraste.json"
+    },
+    {
+      "id": "error",
+      "tipo": "error_plantado",
+      "titulo": "Revisá el informe de la relación · 20 min",
+      "solucion": "error-solucion.md",
+      "archivo": "error.md"
+    },
+    {
+      "id": "final",
+      "tipo": "autoevaluacion",
+      "titulo": "Casos nuevos sin ayuda · 25 min",
+      "sin_ia": true,
+      "archivo": "autoevaluacion.json"
+    },
+    {
+      "id": "entrega",
+      "tipo": "entrega",
+      "titulo": "Tu decisión y su prueba · 30 min",
+      "plantilla": "entrega.md",
+      "va_a": "progreso"
+    }
+  ]
+}

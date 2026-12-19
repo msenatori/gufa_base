@@ -53,6 +53,7 @@
     {
       "numero": 5,
       "titulo": "Relaciones entre pares",
+      "carpeta": "05-relaciones",
       "practica": "Consultar las propiedades de las relaciones en Discrete Mathematics de Levin en inglés, §2.6. Decidir si una relación es simétrica o transitiva y justificarlo con pares concretos."
     },
     {

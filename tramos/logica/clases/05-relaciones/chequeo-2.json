@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c2-1",
+      "tipo": "opcion",
+      "enunciado": "Una relación en {a, b, c} tiene los pares (a, b) y (b, a), y ningún lazo. ¿Puede ser transitiva?",
+      "opciones": [
+        "No: el camino a → b → a pide el lazo (a, a)",
+        "Sí, si no tiene más pares: con dos elementos no se arma ningún camino",
+        "Sí, porque en esos dos pares ya es simétrica"
+      ],
+      "correcta": 0,
+      "explicacion": "En la definición de transitiva, x y z pueden ser el mismo elemento. Con x = a, y = b y z = a, los pares (a, b) y (b, a) piden (a, a). También b → a → b pide (b, b). Sin lazos, ya hay un contraejemplo, tenga los pares que tenga. Que sea simétrica no ayuda: la simetría pide vueltas, no atajos. El error más común es buscar solo caminos entre tres elementos distintos.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, definición 2.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c2-2",
+      "tipo": "abierta",
+      "enunciado": "Completá el caso de la red ficticia, con H = {(web, vpn), (vpn, web), (vpn, db), (web, db), (wiki, db)}. Escribí H ∘ H y (H ∘ H) \\ H. ¿Es transitiva? Si no, ¿qué pares le faltan?",
+      "respuesta_modelo": "H ∘ H = {(web, web), (web, db), (vpn, vpn), (vpn, db)}, de los caminos web → vpn → web, web → vpn → db, vpn → web → vpn y vpn → web → db. (H ∘ H) \\ H = {(web, web), (vpn, vpn)}. No es transitiva: le faltan los lazos de web y de vpn.",
+      "explicacion": "Los caminos que faltaban son los que vuelven al punto de partida: web → vpn → web y vpn → web → vpn. Piden lazos que H no tiene. Si sumás (web, web) y (vpn, vpn), la relación pasa a ser transitiva: revisá que los caminos nuevos, como web → web → db, ya tienen su atajo. Si contestaste que H es transitiva porque (web, db) y (vpn, db) están, revisaste solo los caminos entre elementos distintos.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2 y §2.7, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c2-3",
+      "tipo": "opcion",
+      "enunciado": "En el conjunto {p, q, r}, la relación tiene un solo par: (p, q). ¿Cuál de estas descripciones es correcta?",
+      "opciones": [
+        "No cumple ninguna de las tres propiedades: un solo par no alcanza para ninguna",
+        "Es transitiva porque no tiene caminos de dos flechas, y no es reflexiva ni simétrica",
+        "Es simétrica y transitiva, porque con un solo par ninguna de las dos puede fallar"
+      ],
+      "correcta": 1,
+      "explicacion": "Para refutar la transitividad hace falta un camino de dos flechas sin atajo, y con un solo par no hay caminos. Por eso es transitiva, como un universal con el antecedente vacío. La simetría sí tiene un caso: (p, q) está y (q, p) no, así que falla. Tampoco es reflexiva: falta, por ejemplo, (p, p). Un solo par alcanza para refutar una propiedad, pero no para que todas fallen.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}

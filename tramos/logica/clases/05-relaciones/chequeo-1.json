@@ -1,0 +1,35 @@
+{
+  "preguntas": [
+    {
+      "id": "c1-1",
+      "tipo": "opcion",
+      "enunciado": "En el video, el primer criterio que prueba Kevin para elegir el mejor dado es sumar sus caras. ¿Qué dado elige ese criterio y qué pasa cuando juega contra B?",
+      "opciones": [
+        "A, que encabeza la cadena, y le gana a B en 24 de los 36 resultados",
+        "C, que suma 20, y le gana a B en 24 de los 36 resultados",
+        "C, que suma 20, y B le gana en 24 de los 36 resultados"
+      ],
+      "correcta": 2,
+      "explicacion": "C suma 6 + 6 + 2 + 2 + 2 + 2 = 20, más que B y D (18) y que A (16). Pero contra B, que tiene todas las caras en 3, C gana solo cuando saca un 6: 12 de los 36 resultados. B gana en los otros 24. La suma no dice quién gana más veces, porque un 6 vale lo mismo que un 4 cuando el rival sacó 3. A sí le gana a B 24 a 12, pero A no es el dado que elige la suma: es el que encabeza la cadena A, B, C, D que Kevin muestra después.\n\nLas caras son las de los dados de Efron, de los colaboradores de Wikipedia, [Dados no transitivos](https://es.wikipedia.org/w/index.php?title=Dados_no_transitivos&oldid=172585134), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). El criterio de la suma es el del video de Vsauce2, que solo se enlaza."
+    },
+    {
+      "id": "c1-2",
+      "tipo": "opcion",
+      "enunciado": "Torneo ficticio de ajedrez. Ana le ganó a Beto y Beto le ganó a Caro. Ana y Caro todavía no jugaron. ¿Qué podés asegurar sobre ese partido?",
+      "opciones": [
+        "Que Ana gana, porque si es mejor que Beto y Beto es mejor que Caro, es mejor que Caro",
+        "Nada todavía: «le ganó a» puede no encadenar, y el resultado se sabe cuando jueguen",
+        "Que Caro no le puede ganar a Ana, aunque tal vez empaten cuando jueguen"
+      ],
+      "correcta": 1,
+      "explicacion": "Asegurar que Ana gana sería suponer que «le ganó a» es transitiva, y nada lo garantiza. Una relación es transitiva si cada camino de dos flechas tiene su atajo, y eso se comprueba, no se supone. Los dados de Efron lo muestran: A le gana a B, B le gana a C, y C le gana a A. «Caro no le puede ganar» es la misma suposición con otras palabras. La altura sí es transitiva: si Ana es más alta que Beto y Beto más alto que Caro, Ana es más alta que Caro. El error está en tratar «le gana a» como si fuera una altura.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.2, definición 2.4, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    },
+    {
+      "id": "c1-3",
+      "tipo": "abierta",
+      "enunciado": "En piedra, papel o tijera, papel le gana a piedra, piedra le gana a tijera y tijera le gana a papel. Escribí «le gana a» como conjunto de pares. ¿Es transitiva? Nombrá el camino que lo decide.",
+      "respuesta_modelo": "{(papel, piedra), (piedra, tijera), (tijera, papel)}. No es transitiva: papel → piedra → tijera, y papel no le gana a tijera.",
+      "explicacion": "Hay tres caminos de dos flechas y ninguno tiene atajo. Por ejemplo, papel → piedra → tijera pediría (papel, tijera), pero el par que está es (tijera, papel), al revés. Con un camino alcanza para refutarla. Si contestaste que es transitiva porque «cada uno le gana a alguno», revisaste otra cosa: que cada elemento tenga una flecha que sale no dice nada de los atajos.\n\nCaso propio a partir de Richard Zach, [Sets, Logic, Computation](https://slc.openlogicproject.org/), §2.1 y §2.2, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
+    }
+  ]
+}
